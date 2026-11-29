@@ -1,55 +1,71 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "source": "ESPN scoreboard at 4:00 AM",
   "note": "Picks post at 9:00 AM. No odds key.",
   "games": [
     {
-      "sport": "NBA",
-      "game": "Orlando Magic at Washington Wizards",
-      "start": "2026-11-28T22:00:00Z",
-      "location": "Capital One Arena, Washington, DC",
-      "away_record": "7-10",
-      "home_record": "7-12"
+      "sport": "CBB",
+      "game": "Memphis Tigers at Dayton Flyers",
+      "start": "2026-11-29T18:00:00Z",
+      "location": "Nationwide Arena, Columbus, OH",
+      "away_record": "6-1",
+      "home_record": "3-4"
     },
     {
       "sport": "NBA",
-      "game": "Brooklyn Nets at Charlotte Hornets",
-      "start": "2026-11-28T23:00:00Z",
-      "location": "Spectrum Center, Charlotte, NC",
-      "away_record": "4-14",
-      "home_record": "4-13"
+      "game": "Miami Heat at Cleveland Cavaliers",
+      "start": "2026-11-29T20:40:00Z",
+      "location": "Rocket Arena, Cleveland, OH",
+      "away_record": "11-7",
+      "home_record": "9-10"
     },
     {
       "sport": "NBA",
-      "game": "Indiana Pacers at Chicago Bulls",
-      "start": "2026-11-29T01:00:00Z",
-      "location": "United Center, Chicago, IL",
-      "away_record": "6-13",
-      "home_record": "6-12"
+      "game": "Boston Celtics at San Antonio Spurs",
+      "start": "2026-11-29T21:10:00Z",
+      "location": "Frost Bank Center, San Antonio, TX",
+      "away_record": "12-7",
+      "home_record": "16-4"
     },
     {
       "sport": "NBA",
-      "game": "Oklahoma City Thunder at Milwaukee Bucks",
-      "start": "2026-11-29T01:00:00Z",
-      "location": "Fiserv Forum, Milwaukee, WI",
-      "away_record": "10-9",
-      "home_record": "2-18"
-    },
-    {
-      "sport": "NBA",
-      "game": "Philadelphia 76ers at Houston Rockets",
-      "start": "2026-11-29T01:30:00Z",
-      "location": "Toyota Center, Houston, TX",
-      "away_record": "16-4",
-      "home_record": "14-5"
+      "game": "Los Angeles Lakers at Memphis Grizzlies",
+      "start": "2026-11-29T21:10:00Z",
+      "location": "FedExForum, Memphis, TN",
+      "away_record": "15-4",
+      "home_record": "15-5"
     },
     {
       "sport": "NHL",
-      "game": "Montreal Canadiens at Vegas Golden Knights",
-      "start": "2026-11-28T21:00:00Z",
-      "location": "T-Mobile Arena, Las Vegas, NV",
-      "away_record": "14-8-4",
-      "home_record": "15-7-5"
+      "game": "Minnesota Wild at Chicago Blackhawks",
+      "start": "2026-11-29T19:10:00Z",
+      "location": "United Center, Chicago, IL",
+      "away_record": "18-4-6",
+      "home_record": "10-14-2"
+    },
+    {
+      "sport": "NHL",
+      "game": "Vancouver Canucks at Boston Bruins",
+      "start": "2026-11-29T22:10:00Z",
+      "location": "TD Garden, Boston, MA",
+      "away_record": "6-21-1",
+      "home_record": "15-9-1"
+    },
+    {
+      "sport": "NFL",
+      "game": "Atlanta Falcons at Minnesota Vikings",
+      "start": "2026-11-29T18:00:00Z",
+      "location": "U.S. Bank Stadium, Minneapolis, MN",
+      "away_record": "3-7",
+      "home_record": "7-3"
+    },
+    {
+      "sport": "NFL",
+      "game": "Las Vegas Raiders at Cleveland Browns",
+      "start": "2026-11-30T01:20:00Z",
+      "location": "Huntington Bank Field, Cleveland, OH",
+      "away_record": "4-7",
+      "home_record": "6-4"
     }
   ],
   "passed": []
