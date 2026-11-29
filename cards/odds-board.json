@@ -1,52 +1,5 @@
 {
   "days": {
-    "2026-11-27": {
-      "h2h": [
-        {
-          "sport": "NBA",
-          "label": "Miami Heat at New York Knicks",
-          "start": "2026-11-28T00:00:00Z",
-          "books": {
-            "BetMGM": "+150 / -185",
-            "Caesars": "+148 / -175",
-            "DraftKings": "+146 / -174",
-            "Fanatics": "+145 / -175",
-            "FanDuel": "+140 / -166",
-            "HardRock": "+140 / -165"
-          }
-        }
-      ],
-      "spreads": [
-        {
-          "sport": "NBA",
-          "label": "Miami Heat at New York Knicks",
-          "start": "2026-11-28T00:00:00Z",
-          "books": {
-            "BetMGM": "+3.5 -105 / -3.5 -105",
-            "Caesars": "+3.5 -105 / -3.5 -115",
-            "DraftKings": "+3.5 -105 / -3.5 -115",
-            "Fanatics": "+3.5 -105 / -3.5 -115",
-            "FanDuel": "+3.5 -102 / -3.5 -120",
-            "HardRock": "+4.5 -115 / -4.5 -105"
-          }
-        }
-      ],
-      "totals": [
-        {
-          "sport": "NBA",
-          "label": "Miami Heat at New York Knicks",
-          "start": "2026-11-28T00:00:00Z",
-          "books": {
-            "BetMGM": "o224.5 -105 / u224.5 -115",
-            "Caesars": "o223.5 -115 / u223.5 -105",
-            "DraftKings": "o223.5 -115 / u223.5 -105",
-            "Fanatics": "o224 -110 / u224 -110",
-            "FanDuel": "-",
-            "HardRock": "o224.5 -105 / u224.5 -115"
-          }
-        }
-      ]
-    },
     "2026-11-28": {
       "h2h": [
         {
@@ -142,6 +95,105 @@
             "Fanatics": "o6.5 -105 / u6.5 -115",
             "FanDuel": "o6.5 +100 / u6.5 -122",
             "HardRock": "o6.5 -105 / u6.5 -120"
+          }
+        }
+      ]
+    },
+    "2026-11-29": {
+      "h2h": [
+        {
+          "sport": "NBA",
+          "label": "Miami Heat at Cleveland Cavaliers",
+          "start": "2026-11-29T20:40:00Z",
+          "books": {
+            "BetMGM": "+105 / -125",
+            "Caesars": "+105 / -125",
+            "DraftKings": "+105 / -124",
+            "Fanatics": "-",
+            "FanDuel": "+102 / -120",
+            "HardRock": "-"
+          }
+        },
+        {
+          "sport": "NBA",
+          "label": "Boston Celtics at San Antonio Spurs",
+          "start": "2026-11-29T21:10:00Z",
+          "books": {
+            "BetMGM": "+165 / -200",
+            "Caesars": "+162 / -195",
+            "DraftKings": "+167 / -200",
+            "Fanatics": "-",
+            "FanDuel": "+166 / -198",
+            "HardRock": "-"
+          }
+        },
+        {
+          "sport": "NHL",
+          "label": "Minnesota Wild at Chicago Blackhawks",
+          "start": "2026-11-29T19:10:00Z",
+          "books": {
+            "BetMGM": "-250 / +200",
+            "Caesars": "-265 / +215",
+            "DraftKings": "-250 / +205",
+            "Fanatics": "-260 / +210",
+            "FanDuel": "-275 / +220",
+            "HardRock": "-"
+          }
+        },
+        {
+          "sport": "NHL",
+          "label": "Vancouver Canucks at Boston Bruins",
+          "start": "2026-11-29T22:10:00Z",
+          "books": {
+            "BetMGM": "+230 / -295",
+            "Caesars": "+225 / -280",
+            "DraftKings": "+230 / -285",
+            "Fanatics": "+230 / -285",
+            "FanDuel": "+225 / -280",
+            "HardRock": "-"
+          }
+        }
+      ],
+      "spreads": [
+        {
+          "sport": "NBA",
+          "label": "Miami Heat at Cleveland Cavaliers",
+          "start": "2026-11-29T20:40:00Z",
+          "books": {
+            "BetMGM": "+1.5 -110 / -1.5 -110",
+            "Caesars": "+1.5 -110 / -1.5 -110",
+            "DraftKings": "+1.5 -110 / -1.5 -110",
+            "Fanatics": "-",
+            "FanDuel": "+1.5 -110 / -1.5 -110",
+            "HardRock": "-"
+          }
+        },
+        {
+          "sport": "NBA",
+          "label": "Boston Celtics at San Antonio Spurs",
+          "start": "2026-11-29T21:10:00Z",
+          "books": {
+            "BetMGM": "+5.5 -105 / -5.5 -115",
+            "Caesars": "+5 -110 / -5 -110",
+            "DraftKings": "+5.5 -105 / -5.5 -115",
+            "Fanatics": "-",
+            "FanDuel": "+5.5 -115 / -5.5 -105",
+            "HardRock": "-"
+          }
+        }
+      ],
+      "totals": [
+        {
+          "sport": "NBA",
+          "label": "Miami Heat at Cleveland Cavaliers",
+          "start": "2026-11-29T20:40:00Z",
+          "books": {
+            "BetMGM": "-",
+            "Caesars": "-",
+            "DraftKings": "-",
+            "Fanatics": "-",
+            "FanDuel": "-",
+            "HardRock": "-"
           }
         }
       ]
