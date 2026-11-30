@@ -214,8 +214,8 @@ PLACEHOLDER
 2026-11-27 | CFB |  | Utes ML -2100 | close
 2026-11-27 | CFB |  | Over 65.5 -110 | close
 2026-11-27 | CFB |  | Under 65.5 -110 | close
-2026-11-27 | CFB |  | Texas -10.0 | close
-2026-11-27 | CFB |  | Longhorns -10.0 | close
+2026-11-27 | CFB |  | Texas -10 | close
+2026-11-27 | CFB |  | Longhorns -10 | close
 2026-11-27 | CFB |  | Texas ML -410 | close
 2026-11-27 | CFB |  | Longhorns ML -410 | close
 2026-11-27 | CFB |  | Texas A&M ML 320 | close
@@ -292,8 +292,8 @@ PLACEHOLDER
 2026-11-27 | CFB |  | Spartans ML 320 | close
 2026-11-27 | CFB |  | Over 40.5 -115 | close
 2026-11-27 | CFB |  | Under 40.5 -105 | close
-2026-11-27 | CFB |  | New Mexico -7.0 | close
-2026-11-27 | CFB |  | Lobos -7.0 | close
+2026-11-27 | CFB |  | New Mexico -7 | close
+2026-11-27 | CFB |  | Lobos -7 | close
 2026-11-27 | CFB |  | Air Force ML 225 | close
 2026-11-27 | CFB |  | Falcons ML 225 | close
 2026-11-27 | CFB |  | New Mexico ML -278 | close
@@ -999,3 +999,521 @@ PLACEHOLDER
 2026-11-28 | CFB |  | Grizzlies ML -282 | close
 2026-11-28 | CFB |  | Over 66.5 -112 | close
 2026-11-28 | CFB |  | Under 66.5 -110 | close
+
+2026-11-29 | NBA |  | Cleveland -1.5 | close
+2026-11-29 | NBA |  | Cavaliers -1.5 | close
+2026-11-29 | NBA |  | Miami ML -101 | close
+2026-11-29 | NBA |  | Heat ML -101 | close
+2026-11-29 | NBA |  | Cleveland ML -117 | close
+2026-11-29 | NBA |  | Cavaliers ML -117 | close
+2026-11-29 | NBA |  | Over 241.5 -110 | close
+2026-11-29 | NBA |  | Under 241.5 -110 | close
+2026-11-29 | NBA |  | Los Angeles -4.5 | close
+2026-11-29 | NBA |  | Lakers -4.5 | close
+2026-11-29 | NBA |  | Memphis ML 169 | close
+2026-11-29 | NBA |  | Grizzlies ML 169 | close
+2026-11-29 | NBA |  | Los Angeles ML -203 | close
+2026-11-29 | NBA |  | Lakers ML -203 | close
+2026-11-29 | NBA |  | Over 228.5 -113 | close
+2026-11-29 | NBA |  | Under 228.5 -107 | close
+2026-11-29 | NBA |  | San Antonio -3.5 | close
+2026-11-29 | NBA |  | Spurs -3.5 | close
+2026-11-29 | NBA |  | Boston ML 146 | close
+2026-11-29 | NBA |  | Celtics ML 146 | close
+2026-11-29 | NBA |  | San Antonio ML -173 | close
+2026-11-29 | NBA |  | Spurs ML -173 | close
+2026-11-29 | NBA |  | Over 215.5 -115 | close
+2026-11-29 | NBA |  | Under 215.5 -106 | close
+2026-11-29 | NBA |  | Phoenix -4.5 | close
+2026-11-29 | NBA |  | Suns -4.5 | close
+2026-11-29 | NBA |  | Utah ML 160 | close
+2026-11-29 | NBA |  | Jazz ML 160 | close
+2026-11-29 | NBA |  | Phoenix ML -191 | close
+2026-11-29 | NBA |  | Suns ML -191 | close
+2026-11-29 | NBA |  | Over 221.5 -112 | close
+2026-11-29 | NBA |  | Under 221.5 -108 | close
+2026-11-29 | NBA |  | Detroit -3.5 | close
+2026-11-29 | NBA |  | Pistons -3.5 | close
+2026-11-29 | NBA |  | Orlando ML 140 | close
+2026-11-29 | NBA |  | Magic ML 140 | close
+2026-11-29 | NBA |  | Detroit ML -166 | close
+2026-11-29 | NBA |  | Pistons ML -166 | close
+2026-11-29 | NBA |  | Over 206.5 -107 | close
+2026-11-29 | NBA |  | Under 206.5 -113 | close
+2026-11-29 | NBA |  | New York -5.5 | close
+2026-11-29 | NBA |  | Knicks -5.5 | close
+2026-11-29 | NBA |  | Atlanta ML 170 | close
+2026-11-29 | NBA |  | Hawks ML 170 | close
+2026-11-29 | NBA |  | New York ML -204 | close
+2026-11-29 | NBA |  | Knicks ML -204 | close
+2026-11-29 | NBA |  | Over 217.5 -110 | close
+2026-11-29 | NBA |  | Under 217.5 -110 | close
+2026-11-29 | NBA |  | Denver -2.5 | close
+2026-11-29 | NBA |  | Nuggets -2.5 | close
+2026-11-29 | NBA |  | Toronto ML 121 | close
+2026-11-29 | NBA |  | Raptors ML 121 | close
+2026-11-29 | NBA |  | Denver ML -143 | close
+2026-11-29 | NBA |  | Nuggets ML -143 | close
+2026-11-29 | NBA |  | Over 224.5 -105 | close
+2026-11-29 | NBA |  | Under 224.5 -115 | close
+2026-11-29 | NBA |  | Portland -12.5 | close
+2026-11-29 | NBA |  | Trail Blazers -12.5 | close
+2026-11-29 | NBA |  | New Orleans ML 427 | close
+2026-11-29 | NBA |  | Pelicans ML 427 | close
+2026-11-29 | NBA |  | Portland ML -571 | close
+2026-11-29 | NBA |  | Trail Blazers ML -571 | close
+2026-11-29 | NBA |  | Over 228.5 -110 | close
+2026-11-29 | NBA |  | Under 228.5 -110 | close
+2026-11-29 | NBA |  | Golden State -3.5 | close
+2026-11-29 | NBA |  | Warriors -3.5 | close
+2026-11-29 | NBA |  | LA ML 130 | close
+2026-11-29 | NBA |  | Clippers ML 130 | close
+2026-11-29 | NBA |  | Golden State ML -154 | close
+2026-11-29 | NBA |  | Warriors ML -154 | close
+2026-11-29 | NBA |  | Over 215.5 -113 | close
+2026-11-29 | NBA |  | Under 215.5 -107 | close
+2026-11-29 | NBA |  | Minnesota -9.5 | close
+2026-11-29 | NBA |  | Timberwolves -9.5 | close
+2026-11-29 | NBA |  | Sacramento ML 312 | close
+2026-11-29 | NBA |  | Kings ML 312 | close
+2026-11-29 | NBA |  | Minnesota ML -396 | close
+2026-11-29 | NBA |  | Timberwolves ML -396 | close
+2026-11-29 | NBA |  | Over 217.5 -115 | close
+2026-11-29 | NBA |  | Under 217.5 -105 | close
+2026-11-29 | NHL |  | Minnesota -1.5 | close
+2026-11-29 | NHL |  | Wild -1.5 | close
+2026-11-29 | NHL |  | Chicago ML 195 | close
+2026-11-29 | NHL |  | Blackhawks ML 195 | close
+2026-11-29 | NHL |  | Minnesota ML -238 | close
+2026-11-29 | NHL |  | Wild ML -238 | close
+2026-11-29 | NHL |  | Over 5.5 -125 | close
+2026-11-29 | NHL |  | Under 5.5 105 | close
+2026-11-29 | NHL |  | Boston -1.5 | close
+2026-11-29 | NHL |  | Bruins -1.5 | close
+2026-11-29 | NHL |  | Vancouver ML 250 | close
+2026-11-29 | NHL |  | Canucks ML 250 | close
+2026-11-29 | NHL |  | Boston ML -310 | close
+2026-11-29 | NHL |  | Bruins ML -310 | close
+2026-11-29 | NHL |  | Over 6.5 -105 | close
+2026-11-29 | NHL |  | Under 6.5 -115 | close
+2026-11-29 | NFL |  | Cincinnati -8.5 | close
+2026-11-29 | NFL |  | Bengals -8.5 | close
+2026-11-29 | NFL |  | New Orleans ML 369 | close
+2026-11-29 | NFL |  | Saints ML 369 | close
+2026-11-29 | NFL |  | Cincinnati ML -475 | close
+2026-11-29 | NFL |  | Bengals ML -475 | close
+2026-11-29 | NFL |  | Over 47.5 -109 | close
+2026-11-29 | NFL |  | Under 47.5 -110 | close
+2026-11-29 | NFL |  | New York -3.5 | close
+2026-11-29 | NFL |  | Giants -3.5 | close
+2026-11-29 | NFL |  | Indianapolis ML 178 | close
+2026-11-29 | NFL |  | Colts ML 178 | close
+2026-11-29 | NFL |  | New York ML -213 | close
+2026-11-29 | NFL |  | Giants ML -213 | close
+2026-11-29 | NFL |  | Over 41.5 -111 | close
+2026-11-29 | NFL |  | Under 41.5 -108 | close
+2026-11-29 | NFL |  | New York -6.5 | close
+2026-11-29 | NFL |  | Jets -6.5 | close
+2026-11-29 | NFL |  | Miami ML 243 | close
+2026-11-29 | NFL |  | Dolphins ML 243 | close
+2026-11-29 | NFL |  | New York ML -300 | close
+2026-11-29 | NFL |  | Jets ML -300 | close
+2026-11-29 | NFL |  | Over 39.5 -107 | close
+2026-11-29 | NFL |  | Under 39.5 -112 | close
+2026-11-29 | NFL |  | Minnesota -6.5 | close
+2026-11-29 | NFL |  | Vikings -6.5 | close
+2026-11-29 | NFL |  | Atlanta ML 261 | close
+2026-11-29 | NFL |  | Falcons ML 261 | close
+2026-11-29 | NFL |  | Minnesota ML -323 | close
+2026-11-29 | NFL |  | Vikings ML -323 | close
+2026-11-29 | NFL |  | Over 41.5 -104 | close
+2026-11-29 | NFL |  | Under 41.5 -115 | close
+2026-11-29 | NFL |  | Jacksonville -13.5 | close
+2026-11-29 | NFL |  | Jaguars -13.5 | close
+2026-11-29 | NFL |  | Tennessee ML 650 | close
+2026-11-29 | NFL |  | Titans ML 650 | close
+2026-11-29 | NFL |  | Jacksonville ML -980 | close
+2026-11-29 | NFL |  | Jaguars ML -980 | close
+2026-11-29 | NFL |  | Over 47.5 -107 | close
+2026-11-29 | NFL |  | Under 47.5 -112 | close
+2026-11-29 | NFL |  | Houston -6.5 | close
+2026-11-29 | NFL |  | Texans -6.5 | close
+2026-11-29 | NFL |  | Baltimore ML 245 | close
+2026-11-29 | NFL |  | Ravens ML 245 | close
+2026-11-29 | NFL |  | Houston ML -301 | close
+2026-11-29 | NFL |  | Texans ML -301 | close
+2026-11-29 | NFL |  | Over 47.5 -113 | close
+2026-11-29 | NFL |  | Under 47.5 -106 | close
+2026-11-29 | NFL |  | New England -3 | close
+2026-11-29 | NFL |  | Patriots -3 | close
+2026-11-29 | NFL |  | Los Angeles ML 154 | close
+2026-11-29 | NFL |  | Chargers ML 154 | close
+2026-11-29 | NFL |  | New England ML -183 | close
+2026-11-29 | NFL |  | Patriots ML -183 | close
+2026-11-29 | NFL |  | Over 36.5 -104 | close
+2026-11-29 | NFL |  | Under 36.5 -116 | close
+2026-11-29 | NFL |  | Washington -6.5 | close
+2026-11-29 | NFL |  | Commanders -6.5 | close
+2026-11-29 | NFL |  | Arizona ML 257 | close
+2026-11-29 | NFL |  | Cardinals ML 257 | close
+2026-11-29 | NFL |  | Washington ML -317 | close
+2026-11-29 | NFL |  | Commanders ML -317 | close
+2026-11-29 | NFL |  | Over 42.5 -110 | close
+2026-11-29 | NFL |  | Under 42.5 -109 | close
+2026-11-29 | NFL |  | Seattle -1.5 | close
+2026-11-29 | NFL |  | Seahawks -1.5 | close
+2026-11-29 | NFL |  | San Francisco ML -101 | close
+2026-11-29 | NFL |  | 49ers ML -101 | close
+2026-11-29 | NFL |  | Seattle ML -117 | close
+2026-11-29 | NFL |  | Seahawks ML -117 | close
+2026-11-29 | NFL |  | Over 40.5 -112 | close
+2026-11-29 | NFL |  | Under 40.5 -107 | close
+2026-11-29 | NFL |  | Cleveland -6.5 | close
+2026-11-29 | NFL |  | Browns -6.5 | close
+2026-11-29 | NFL |  | Las Vegas ML 214 | close
+2026-11-29 | NFL |  | Raiders ML 214 | close
+2026-11-29 | NFL |  | Cleveland ML -259 | close
+2026-11-29 | NFL |  | Browns ML -259 | close
+2026-11-29 | NFL |  | Over 36.5 -113 | close
+2026-11-29 | NFL |  | Under 36.5 -106 | close
+2026-11-29 | CBB |  | Memphis -5.5 | close
+2026-11-29 | CBB |  | Tigers -5.5 | close
+2026-11-29 | CBB |  | Dayton ML 205 | close
+2026-11-29 | CBB |  | Flyers ML 205 | close
+2026-11-29 | CBB |  | Memphis ML -250 | close
+2026-11-29 | CBB |  | Tigers ML -250 | close
+2026-11-29 | CBB |  | Over 152.5 -108 | close
+2026-11-29 | CBB |  | Under 152.5 -112 | close
+2026-11-29 | CBB |  | Maine -2.5 | close
+2026-11-29 | CBB |  | Black Bears -2.5 | close
+2026-11-29 | CBB |  | Niagara ML 130 | close
+2026-11-29 | CBB |  | Purple Eagles ML 130 | close
+2026-11-29 | CBB |  | Maine ML -155 | close
+2026-11-29 | CBB |  | Black Bears ML -155 | close
+2026-11-29 | CBB |  | Over 136.5 -110 | close
+2026-11-29 | CBB |  | Under 136.5 -110 | close
+2026-11-29 | CBB |  | Merrimack -1.5 | close
+2026-11-29 | CBB |  | Warriors -1.5 | close
+2026-11-29 | CBB |  | Colgate ML -112 | close
+2026-11-29 | CBB |  | Raiders ML -112 | close
+2026-11-29 | CBB |  | Merrimack ML -108 | close
+2026-11-29 | CBB |  | Warriors ML -108 | close
+2026-11-29 | CBB |  | Over 128.5 -108 | close
+2026-11-29 | CBB |  | Under 128.5 -112 | close
+2026-11-29 | CBB |  | Loyola Chicago -2.5 | close
+2026-11-29 | CBB |  | Ramblers -2.5 | close
+2026-11-29 | CBB |  | Massachusetts ML 114 | close
+2026-11-29 | CBB |  | Minutemen ML 114 | close
+2026-11-29 | CBB |  | Loyola Chicago ML -135 | close
+2026-11-29 | CBB |  | Ramblers ML -135 | close
+2026-11-29 | CBB |  | Over 144.5 -113 | close
+2026-11-29 | CBB |  | Under 144.5 -107 | close
+2026-11-29 | CBB |  | UMass Lowell -1.5 | close
+2026-11-29 | CBB |  | River Hawks -1.5 | close
+2026-11-29 | CBB |  | Radford ML -108 | close
+2026-11-29 | CBB |  | Highlanders ML -108 | close
+2026-11-29 | CBB |  | UMass Lowell ML -112 | close
+2026-11-29 | CBB |  | River Hawks ML -112 | close
+2026-11-29 | CBB |  | Over 140.5 -110 | close
+2026-11-29 | CBB |  | Under 140.5 -110 | close
+2026-11-29 | CBB |  | App State -7.5 | close
+2026-11-29 | CBB |  | Mountaineers -7.5 | close
+2026-11-29 | CBB |  | Dartmouth ML 300 | close
+2026-11-29 | CBB |  | Big Green ML 300 | close
+2026-11-29 | CBB |  | App State ML -380 | close
+2026-11-29 | CBB |  | Mountaineers ML -380 | close
+2026-11-29 | CBB |  | Over 137.5 -110 | close
+2026-11-29 | CBB |  | Under 137.5 -110 | close
+2026-11-29 | CBB |  | UIC -22.5 | close
+2026-11-29 | CBB |  | Flames -22.5 | close
+2026-11-29 | CBB |  | Canisius ML 1800 | close
+2026-11-29 | CBB |  | Golden Griffins ML 1800 | close
+2026-11-29 | CBB |  | UIC ML -5000 | close
+2026-11-29 | CBB |  | Flames ML -5000 | close
+2026-11-29 | CBB |  | Over 137.5 -111 | close
+2026-11-29 | CBB |  | Under 137.5 -109 | close
+2026-11-29 | CBB |  | Green Bay -10.5 | close
+2026-11-29 | CBB |  | Phoenix -10.5 | close
+2026-11-29 | CBB |  | North Dakota ML 380 | close
+2026-11-29 | CBB |  | Fighting Hawks ML 380 | close
+2026-11-29 | CBB |  | Green Bay ML -500 | close
+2026-11-29 | CBB |  | Phoenix ML -500 | close
+2026-11-29 | CBB |  | Over 148.5 -114 | close
+2026-11-29 | CBB |  | Under 148.5 -106 | close
+2026-11-29 | CBB |  | Charleston -7.5 | close
+2026-11-29 | CBB |  | Cougars -7.5 | close
+2026-11-29 | CBB |  | Howard ML 275 | close
+2026-11-29 | CBB |  | Bison ML 275 | close
+2026-11-29 | CBB |  | Charleston ML -345 | close
+2026-11-29 | CBB |  | Cougars ML -345 | close
+2026-11-29 | CBB |  | Over 156.5 -107 | close
+2026-11-29 | CBB |  | Under 156.5 -113 | close
+2026-11-29 | CBB |  | Tulsa -14.5 | close
+2026-11-29 | CBB |  | Golden Hurricane -14.5 | close
+2026-11-29 | CBB |  | IU Indianapolis ML 700 | close
+2026-11-29 | CBB |  | Jaguars ML 700 | close
+2026-11-29 | CBB |  | Tulsa ML -1100 | close
+2026-11-29 | CBB |  | Golden Hurricane ML -1100 | close
+2026-11-29 | CBB |  | Over 156.5 -115 | close
+2026-11-29 | CBB |  | Under 156.5 -105 | close
+2026-11-29 | CBB |  | New Mexico -2.5 | close
+2026-11-29 | CBB |  | Lobos -2.5 | close
+2026-11-29 | CBB |  | Utah State ML 120 | close
+2026-11-29 | CBB |  | Aggies ML 120 | close
+2026-11-29 | CBB |  | New Mexico ML -142 | close
+2026-11-29 | CBB |  | Lobos ML -142 | close
+2026-11-29 | CBB |  | Over 161.5 -112 | close
+2026-11-29 | CBB |  | Under 161.5 -108 | close
+2026-11-29 | CBB |  | Fairfield -7.5 | close
+2026-11-29 | CBB |  | Stags -7.5 | close
+2026-11-29 | CBB |  | Central Connecticut ML 295 | close
+2026-11-29 | CBB |  | Blue Devils ML 295 | close
+2026-11-29 | CBB |  | Fairfield ML -375 | close
+2026-11-29 | CBB |  | Stags ML -375 | close
+2026-11-29 | CBB |  | Over 133.5 -110 | close
+2026-11-29 | CBB |  | Under 133.5 -110 | close
+2026-11-29 | CBB |  | Yale -9.5 | close
+2026-11-29 | CBB |  | Bulldogs -9.5 | close
+2026-11-29 | CBB |  | Quinnipiac ML 370 | close
+2026-11-29 | CBB |  | Bobcats ML 370 | close
+2026-11-29 | CBB |  | Yale ML -485 | close
+2026-11-29 | CBB |  | Bulldogs ML -485 | close
+2026-11-29 | CBB |  | Over 139.5 -104 | close
+2026-11-29 | CBB |  | Under 139.5 -116 | close
+2026-11-29 | CBB |  | Davidson -1.5 | close
+2026-11-29 | CBB |  | Wildcats -1.5 | close
+2026-11-29 | CBB |  | Florida Atlantic ML -105 | close
+2026-11-29 | CBB |  | Owls ML -105 | close
+2026-11-29 | CBB |  | Davidson ML -115 | close
+2026-11-29 | CBB |  | Wildcats ML -115 | close
+2026-11-29 | CBB |  | Over 145.5 -109 | close
+2026-11-29 | CBB |  | Under 145.5 -111 | close
+2026-11-29 | CBB |  | New Hampshire -3.5 | close
+2026-11-29 | CBB |  | Wildcats -3.5 | close
+2026-11-29 | CBB |  | Holy Cross ML 145 | close
+2026-11-29 | CBB |  | Crusaders ML 145 | close
+2026-11-29 | CBB |  | New Hampshire ML -175 | close
+2026-11-29 | CBB |  | Wildcats ML -175 | close
+2026-11-29 | CBB |  | Over 139.5 -108 | close
+2026-11-29 | CBB |  | Under 139.5 -112 | close
+2026-11-29 | CBB |  | Arkansas State -5.5 | close
+2026-11-29 | CBB |  | Red Wolves -5.5 | close
+2026-11-29 | CBB |  | Rice ML 205 | close
+2026-11-29 | CBB |  | Owls ML 205 | close
+2026-11-29 | CBB |  | Arkansas State ML -250 | close
+2026-11-29 | CBB |  | Red Wolves ML -250 | close
+2026-11-29 | CBB |  | Over 165.5 -108 | close
+2026-11-29 | CBB |  | Under 165.5 -111 | close
+2026-11-29 | CBB |  | Sacred Heart -6.5 | close
+2026-11-29 | CBB |  | Pioneers -6.5 | close
+2026-11-29 | CBB |  | NJIT ML 225 | close
+2026-11-29 | CBB |  | Highlanders ML 225 | close
+2026-11-29 | CBB |  | Sacred Heart ML -278 | close
+2026-11-29 | CBB |  | Pioneers ML -278 | close
+2026-11-29 | CBB |  | Over 151.5 -108 | close
+2026-11-29 | CBB |  | Under 151.5 -112 | close
+2026-11-29 | CBB |  | Tulane -9.5 | close
+2026-11-29 | CBB |  | Green Wave -9.5 | close
+2026-11-29 | CBB |  | UL Monroe ML 380 | close
+2026-11-29 | CBB |  | Warhawks ML 380 | close
+2026-11-29 | CBB |  | Tulane ML -500 | close
+2026-11-29 | CBB |  | Green Wave ML -500 | close
+2026-11-29 | CBB |  | Over 151.5 -106 | close
+2026-11-29 | CBB |  | Under 151.5 -115 | close
+2026-11-29 | CBB |  | West Georgia -1.5 | close
+2026-11-29 | CBB |  | Wolves -1.5 | close
+2026-11-29 | CBB |  | South Carolina Upstate ML -105 | close
+2026-11-29 | CBB |  | Spartans ML -105 | close
+2026-11-29 | CBB |  | West Georgia ML -115 | close
+2026-11-29 | CBB |  | Wolves ML -115 | close
+2026-11-29 | CBB |  | Over 150.5 -107 | close
+2026-11-29 | CBB |  | Under 150.5 -113 | close
+2026-11-29 | CBB |  | Oregon State -17.5 | close
+2026-11-29 | CBB |  | Beavers -17.5 | close
+2026-11-29 | CBB |  | Milwaukee ML 1200 | close
+2026-11-29 | CBB |  | Panthers ML 1200 | close
+2026-11-29 | CBB |  | Oregon State ML -2400 | close
+2026-11-29 | CBB |  | Beavers ML -2400 | close
+2026-11-29 | CBB |  | Over 157.5 -112 | close
+2026-11-29 | CBB |  | Under 157.5 -108 | close
+2026-11-29 | CBB |  | Hofstra -1.5 | close
+2026-11-29 | CBB |  | Pride -1.5 | close
+2026-11-29 | CBB |  | Vermont ML -102 | close
+2026-11-29 | CBB |  | Catamounts ML -102 | close
+2026-11-29 | CBB |  | Hofstra ML -118 | close
+2026-11-29 | CBB |  | Pride ML -118 | close
+2026-11-29 | CBB |  | Over 128.5 -106 | close
+2026-11-29 | CBB |  | Under 128.5 -115 | close
+2026-11-29 | CBB |  | Lafayette -6.5 | close
+2026-11-29 | CBB |  | Leopards -6.5 | close
+2026-11-29 | CBB |  | Le Moyne ML 220 | close
+2026-11-29 | CBB |  | Dolphins ML 220 | close
+2026-11-29 | CBB |  | Lafayette ML -270 | close
+2026-11-29 | CBB |  | Leopards ML -270 | close
+2026-11-29 | CBB |  | Over 146.5 -112 | close
+2026-11-29 | CBB |  | Under 146.5 -108 | close
+2026-11-29 | CBB |  | Charlotte -11.5 | close
+2026-11-29 | CBB |  | 49ers -11.5 | close
+2026-11-29 | CBB |  | Western Carolina ML 525 | close
+2026-11-29 | CBB |  | Catamounts ML 525 | close
+2026-11-29 | CBB |  | Charlotte ML -750 | close
+2026-11-29 | CBB |  | 49ers ML -750 | close
+2026-11-29 | CBB |  | Over 144.5 -114 | close
+2026-11-29 | CBB |  | Under 144.5 -106 | close
+2026-11-29 | CBB |  | Florida State -24.5 | close
+2026-11-29 | CBB |  | Seminoles -24.5 | close
+2026-11-29 | CBB |  | West Florida ML 2500 | close
+2026-11-29 | CBB |  | Argonauts ML 2500 | close
+2026-11-29 | CBB |  | Florida State ML -9000 | close
+2026-11-29 | CBB |  | Seminoles ML -9000 | close
+2026-11-29 | CBB |  | Over 152.5 -114 | close
+2026-11-29 | CBB |  | Under 152.5 -106 | close
+2026-11-29 | CBB |  | Longwood -13.5 | close
+2026-11-29 | CBB |  | Lancers -13.5 | close
+2026-11-29 | CBB |  | Maryland Eastern Shore ML 800 | close
+2026-11-29 | CBB |  | Hawks ML 800 | close
+2026-11-29 | CBB |  | Longwood ML -1350 | close
+2026-11-29 | CBB |  | Lancers ML -1350 | close
+2026-11-29 | CBB |  | Over 140.5 -107 | close
+2026-11-29 | CBB |  | Under 140.5 -113 | close
+2026-11-29 | CBB |  | Wyoming -13.5 | close
+2026-11-29 | CBB |  | Cowboys -13.5 | close
+2026-11-29 | CBB |  | Eastern Washington ML 675 | close
+2026-11-29 | CBB |  | Eagles ML 675 | close
+2026-11-29 | CBB |  | Wyoming ML -1050 | close
+2026-11-29 | CBB |  | Cowboys ML -1050 | close
+2026-11-29 | CBB |  | Over 152.5 -115 | close
+2026-11-29 | CBB |  | Oklahoma State -23.5 | close
+2026-11-29 | CBB |  | Cowboys -23.5 | close
+2026-11-29 | CBB |  | Tennessee State ML 2000 | close
+2026-11-29 | CBB |  | Tigers ML 2000 | close
+2026-11-29 | CBB |  | Oklahoma State ML -6500 | close
+2026-11-29 | CBB |  | Cowboys ML -6500 | close
+2026-11-29 | CBB |  | Over 169.5 -110 | close
+2026-11-29 | CBB |  | Under 169.5 -110 | close
+2026-11-29 | CBB |  | Tarleton State -3.5 | close
+2026-11-29 | CBB |  | Texans -3.5 | close
+2026-11-29 | CBB |  | Texas Southern ML 150 | close
+2026-11-29 | CBB |  | Tigers ML 150 | close
+2026-11-29 | CBB |  | Tarleton State ML -180 | close
+2026-11-29 | CBB |  | Texans ML -180 | close
+2026-11-29 | CBB |  | Over 150.5 -113 | close
+2026-11-29 | CBB |  | Under 150.5 -107 | close
+2026-11-29 | CBB |  | Southern Miss -6.5 | close
+2026-11-29 | CBB |  | Golden Eagles -6.5 | close
+2026-11-29 | CBB |  | Grambling ML 250 | close
+2026-11-29 | CBB |  | Tigers ML 250 | close
+2026-11-29 | CBB |  | Southern Miss ML -310 | close
+2026-11-29 | CBB |  | Golden Eagles ML -310 | close
+2026-11-29 | CBB |  | Over 148.5 -110 | close
+2026-11-29 | CBB |  | Under 148.5 -110 | close
+2026-11-29 | CBB |  | UTSA -1.5 | close
+2026-11-29 | CBB |  | Roadrunners -1.5 | close
+2026-11-29 | CBB |  | SIU Edwardsville ML 110 | close
+2026-11-29 | CBB |  | Cougars ML 110 | close
+2026-11-29 | CBB |  | UTSA ML -130 | close
+2026-11-29 | CBB |  | Roadrunners ML -130 | close
+2026-11-29 | CBB |  | Over 142.5 -112 | close
+2026-11-29 | CBB |  | Under 142.5 -108 | close
+2026-11-29 | CBB |  | Boise State -13.5 | close
+2026-11-29 | CBB |  | Broncos -13.5 | close
+2026-11-29 | CBB |  | North Dakota State ML 575 | close
+2026-11-29 | CBB |  | Bison ML 575 | close
+2026-11-29 | CBB |  | Boise State ML -850 | close
+2026-11-29 | CBB |  | Broncos ML -850 | close
+2026-11-29 | CBB |  | Over 153.5 -108 | close
+2026-11-29 | CBB |  | Under 153.5 -112 | close
+2026-11-29 | CBB |  | Bryant -1.5 | close
+2026-11-29 | CBB |  | Bulldogs -1.5 | close
+2026-11-29 | CBB |  | Iona ML 100 | close
+2026-11-29 | CBB |  | Gaels ML 100 | close
+2026-11-29 | CBB |  | Bryant ML -120 | close
+2026-11-29 | CBB |  | Bulldogs ML -120 | close
+2026-11-29 | CBB |  | Over 127.5 -106 | close
+2026-11-29 | CBB |  | Under 127.5 -114 | close
+2026-11-29 | CBB |  | East Tennessee State -13.5 | close
+2026-11-29 | CBB |  | Buccaneers -13.5 | close
+2026-11-29 | CBB |  | Morehead State ML 675 | close
+2026-11-29 | CBB |  | East Tennessee State ML -1050 | close
+2026-11-29 | CBB |  | Buccaneers ML -1050 | close
+2026-11-29 | CBB |  | Over 141.5 -111 | close
+2026-11-29 | CBB |  | Under 141.5 -109 | close
+2026-11-29 | CBB |  | James Madison -5.5 | close
+2026-11-29 | CBB |  | Dukes -5.5 | close
+2026-11-29 | CBB |  | William & Mary ML 195 | close
+2026-11-29 | CBB |  | Tribe ML 195 | close
+2026-11-29 | CBB |  | James Madison ML -238 | close
+2026-11-29 | CBB |  | Dukes ML -238 | close
+2026-11-29 | CBB |  | Over 160.5 -110 | close
+2026-11-29 | CBB |  | Under 160.5 -110 | close
+2026-11-29 | CBB |  | Stanford -17.5 | close
+2026-11-29 | CBB |  | Cardinal -17.5 | close
+2026-11-29 | CBB |  | Portland ML 1100 | close
+2026-11-29 | CBB |  | Pilots ML 1100 | close
+2026-11-29 | CBB |  | Stanford ML -2100 | close
+2026-11-29 | CBB |  | Cardinal ML -2100 | close
+2026-11-29 | CBB |  | Over 144.5 -115 | close
+2026-11-29 | CBB |  | Under 144.5 -105 | close
+2026-11-29 | CBB |  | American University -7.5 | close
+2026-11-29 | CBB |  | Eagles -7.5 | close
+2026-11-29 | CBB |  | Hampton ML 285 | close
+2026-11-29 | CBB |  | Pirates ML 285 | close
+2026-11-29 | CBB |  | American University ML -360 | close
+2026-11-29 | CBB |  | Eagles ML -360 | close
+2026-11-29 | CBB |  | Over 131.5 -107 | close
+2026-11-29 | CBB |  | Under 131.5 -113 | close
+2026-11-29 | CBB |  | Saint Louis -6.5 | close
+2026-11-29 | CBB |  | Billikens -6.5 | close
+2026-11-29 | CBB |  | South Florida ML 200 | close
+2026-11-29 | CBB |  | Bulls ML 200 | close
+2026-11-29 | CBB |  | Saint Louis ML -245 | close
+2026-11-29 | CBB |  | Billikens ML -245 | close
+2026-11-29 | CBB |  | Over 167.5 -109 | close
+2026-11-29 | CBB |  | Under 167.5 -111 | close
+2026-11-29 | CBB |  | Texas State -18.5 | close
+2026-11-29 | CBB |  | Bobcats -18.5 | close
+2026-11-29 | CBB |  | Nicholls ML 1400 | close
+2026-11-29 | CBB |  | Colonels ML 1400 | close
+2026-11-29 | CBB |  | Texas State ML -3200 | close
+2026-11-29 | CBB |  | Bobcats ML -3200 | close
+2026-11-29 | CBB |  | Over 139.5 -111 | close
+2026-11-29 | CBB |  | Under 139.5 -109 | close
+2026-11-29 | CBB |  | Florida Gulf Coast -3.5 | close
+2026-11-29 | CBB |  | Eagles -3.5 | close
+2026-11-29 | CBB |  | LSU New Orleans ML 150 | close
+2026-11-29 | CBB |  | Privateers ML 150 | close
+2026-11-29 | CBB |  | Florida Gulf Coast ML -180 | close
+2026-11-29 | CBB |  | Eagles ML -180 | close
+2026-11-29 | CBB |  | Over 146.5 -110 | close
+2026-11-29 | CBB |  | Under 146.5 -110 | close
+2026-11-29 | CBB |  | Ohio State -25.5 | close
+2026-11-29 | CBB |  | Buckeyes -25.5 | close
+2026-11-29 | CBB |  | Lipscomb ML 3500 | close
+2026-11-29 | CBB |  | Bisons ML 3500 | close
+2026-11-29 | CBB |  | Ohio State ML -20000 | close
+2026-11-29 | CBB |  | Buckeyes ML -20000 | close
+2026-11-29 | CBB |  | Over 162.5 -113 | close
+2026-11-29 | CBB |  | Under 162.5 -107 | close
+2026-11-29 | CBB |  | Fresno State -1.5 | close
+2026-11-29 | CBB |  | South Dakota State ML 105 | close
+2026-11-29 | CBB |  | Jackrabbits ML 105 | close
+2026-11-29 | CBB |  | Fresno State ML -125 | close
+2026-11-29 | CBB |  | Bulldogs ML -125 | close
+2026-11-29 | CBB |  | Over 150.5 -110 | close
+2026-11-29 | CBB |  | Under 150.5 -110 | close
+2026-11-29 | CBB |  | North Texas -1.5 | close
+2026-11-29 | CBB |  | Mean Green -1.5 | close
+2026-11-29 | CBB |  | Drake ML -102 | close
+2026-11-29 | CBB |  | Bulldogs ML -102 | close
+2026-11-29 | CBB |  | North Texas ML -118 | close
+2026-11-29 | CBB |  | Mean Green ML -118 | close
+2026-11-29 | CBB |  | Over 141.5 -104 | close
+2026-11-29 | CBB |  | Under 141.5 -116 | close
+2026-11-29 | CBB |  | Washington -21.5 | close
+2026-11-29 | CBB |  | Huskies -21.5 | close
+2026-11-29 | CBB |  | Norfolk State ML 2000 | close
+2026-11-29 | CBB |  | Spartans ML 2000 | close
+2026-11-29 | CBB |  | Washington ML -6500 | close
+2026-11-29 | CBB |  | Huskies ML -6500 | close
+2026-11-29 | CBB |  | Over 143.5 -113 | close
+2026-11-29 | CBB |  | Under 143.5 -107 | close
