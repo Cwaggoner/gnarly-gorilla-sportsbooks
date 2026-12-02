@@ -253,5 +253,15 @@
     "losses": 1,
     "pushes": 0,
     "clv": 3.0
+  },
+  "2026-12-01": {
+    "pl": 0.0,
+    "n": 0,
+    "allWin": 0.0,
+    "allLose": 0.0,
+    "wins": 0,
+    "losses": 0,
+    "pushes": 0,
+    "clv": "No Close Saved"
   }
 }
