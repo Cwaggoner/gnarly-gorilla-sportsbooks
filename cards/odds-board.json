@@ -1,1 +1,251 @@
-PLACEHOLDER_WILL_REPLACE
+{
+  "days": {
+    "2026-12-03": {
+      "h2h": [],
+      "spreads": [],
+      "totals": []
+    },
+    "2026-12-04": {
+      "h2h": [
+        {
+          "sport": "NBA",
+          "label": "Philadelphia 76ers at Atlanta Hawks",
+          "start": "2026-12-05T00:00:00Z",
+          "books": {
+            "BetMGM": "-120 / +100",
+            "Caesars": "-117 / -103",
+            "DraftKings": "-117 / -101",
+            "Fanatics": "-120 / +100",
+            "FanDuel": "-116 / -102",
+            "HardRock": "-120 / +100"
+          }
+        },
+        {
+          "sport": "NBA",
+          "label": "San Antonio Spurs at Dallas Mavericks",
+          "start": "2026-12-05T02:30:00Z",
+          "books": {
+            "BetMGM": "-325 / +270",
+            "Caesars": "-335 / +260",
+            "DraftKings": "-345 / +276",
+            "Fanatics": "-340 / +265",
+            "FanDuel": "-355 / +285",
+            "HardRock": "-350 / +275"
+          }
+        },
+        {
+          "sport": "NHL",
+          "label": "San Jose Sharks at New York Islanders",
+          "start": "2026-12-05T00:10:00Z",
+          "books": {
+            "BetMGM": "+145 / -175",
+            "Caesars": "+152 / -182",
+            "DraftKings": "+150 / -180",
+            "Fanatics": "+145 / -175",
+            "FanDuel": "+140 / -170",
+            "HardRock": "-"
+          }
+        },
+        {
+          "sport": "NHL",
+          "label": "Chicago Blackhawks at St. Louis Blues",
+          "start": "2026-12-05T01:10:00Z",
+          "books": {
+            "BetMGM": "+200 / -250",
+            "Caesars": "+210 / -260",
+            "DraftKings": "+205 / -250",
+            "Fanatics": "+210 / -260",
+            "FanDuel": "+220 / -275",
+            "HardRock": "-"
+          }
+        },
+        {
+          "sport": "NHL",
+          "label": "Buffalo Sabres at Vancouver Canucks",
+          "start": "2026-12-05T02:10:00Z",
+          "books": {
+            "BetMGM": "-210 / +170",
+            "Caesars": "-205 / +171",
+            "DraftKings": "-205 / +170",
+            "Fanatics": "-215 / +175",
+            "FanDuel": "-215 / +176",
+            "HardRock": "-"
+          }
+        },
+        {
+          "sport": "NHL",
+          "label": "Seattle Kraken at Anaheim Ducks",
+          "start": "2026-12-05T03:10:00Z",
+          "books": {
+            "BetMGM": "+155 / -190",
+            "Caesars": "+151 / -179",
+            "DraftKings": "+154 / -185",
+            "Fanatics": "+150 / -180",
+            "FanDuel": "+150 / -182",
+            "HardRock": "-"
+          }
+        }
+      ],
+      "spreads": [
+        {
+          "sport": "NBA",
+          "label": "Philadelphia 76ers at Atlanta Hawks",
+          "start": "2026-12-05T00:00:00Z",
+          "books": {
+            "BetMGM": "-1.5 -108 / +1.5 -110",
+            "Caesars": "-1.5 -105 / +1.5 -115",
+            "DraftKings": "-1.5 -114 / +1.5 -106",
+            "Fanatics": "-1.5 -110 / +1.5 -110",
+            "FanDuel": "-1.5 -105 / +1.5 -115",
+            "HardRock": "-1.5 -115 / +1.5 -105"
+          }
+        },
+        {
+          "sport": "NBA",
+          "label": "San Antonio Spurs at Dallas Mavericks",
+          "start": "2026-12-05T02:30:00Z",
+          "books": {
+            "BetMGM": "-8.5 -108 / +8.5 -110",
+            "Caesars": "-8.5 -105 / +8.5 -115",
+            "DraftKings": "-8.5 -110 / +8.5 -110",
+            "Fanatics": "-8.5 -110 / +8.5 -110",
+            "FanDuel": "-8.5 -115 / +8.5 -105",
+            "HardRock": "-8.5 -115 / +8.5 -105"
+          }
+        },
+        {
+          "sport": "NHL",
+          "label": "San Jose Sharks at New York Islanders",
+          "start": "2026-12-05T00:10:00Z",
+          "books": {
+            "BetMGM": "+1.5 -160 / -1.5 +135",
+            "Caesars": "-",
+            "DraftKings": "+1.5 -162 / -1.5 +136",
+            "Fanatics": "+1.5 -165 / -1.5 +135",
+            "FanDuel": "+1.5 -176 / -1.5 +142",
+            "HardRock": "-"
+          }
+        },
+        {
+          "sport": "NHL",
+          "label": "Chicago Blackhawks at St. Louis Blues",
+          "start": "2026-12-05T01:10:00Z",
+          "books": {
+            "BetMGM": "+1.5 -118 / -1.5 -102",
+            "Caesars": "-",
+            "DraftKings": "+1.5 -112 / -1.5 -108",
+            "Fanatics": "+1.5 -115 / -1.5 -105",
+            "FanDuel": "+1.5 -118 / -1.5 -104",
+            "HardRock": "-"
+          }
+        },
+        {
+          "sport": "NHL",
+          "label": "Buffalo Sabres at Vancouver Canucks",
+          "start": "2026-12-05T02:10:00Z",
+          "books": {
+            "BetMGM": "-1.5 +115 / +1.5 -140",
+            "Caesars": "-",
+            "DraftKings": "-1.5 +124 / +1.5 -148",
+            "Fanatics": "-1.5 +120 / +1.5 -145",
+            "FanDuel": "-1.5 +116 / +1.5 -142",
+            "HardRock": "-"
+          }
+        },
+        {
+          "sport": "NHL",
+          "label": "Seattle Kraken at Anaheim Ducks",
+          "start": "2026-12-05T03:10:00Z",
+          "books": {
+            "BetMGM": "+1.5 -150 / -1.5 +125",
+            "Caesars": "-",
+            "DraftKings": "+1.5 -148 / -1.5 +124",
+            "Fanatics": "+1.5 -160 / -1.5 +130",
+            "FanDuel": "+1.5 -164 / -1.5 +134",
+            "HardRock": "-"
+          }
+        }
+      ],
+      "totals": [
+        {
+          "sport": "NBA",
+          "label": "Philadelphia 76ers at Atlanta Hawks",
+          "start": "2026-12-05T00:00:00Z",
+          "books": {
+            "BetMGM": "226.5 -112 / 226.5 -105",
+            "Caesars": "227.5 -111 / 227.5 -108",
+            "DraftKings": "227.5 -110 / 227.5 -110",
+            "Fanatics": "227 -110 / 227 -110",
+            "FanDuel": "-",
+            "HardRock": "227.5 -110 / 227.5 -110"
+          }
+        },
+        {
+          "sport": "NBA",
+          "label": "San Antonio Spurs at Dallas Mavericks",
+          "start": "2026-12-05T02:30:00Z",
+          "books": {
+            "BetMGM": "224.5 -110 / 224.5 -108",
+            "Caesars": "225 -110 / 225 -110",
+            "DraftKings": "223.5 -112 / 223.5 -108",
+            "Fanatics": "224.5 -110 / 224.5 -110",
+            "FanDuel": "-",
+            "HardRock": "224.5 -110 / 224.5 -110"
+          }
+        },
+        {
+          "sport": "NHL",
+          "label": "San Jose Sharks at New York Islanders",
+          "start": "2026-12-05T00:10:00Z",
+          "books": {
+            "BetMGM": "6.5 -115 / 6.5 -105",
+            "Caesars": "6.5 -118 / 6.5 -104",
+            "DraftKings": "6.5 -115 / 6.5 -105",
+            "Fanatics": "6.5 -115 / 6.5 -105",
+            "FanDuel": "6.5 -110 / 6.5 -110",
+            "HardRock": "-"
+          }
+        },
+        {
+          "sport": "NHL",
+          "label": "Chicago Blackhawks at St. Louis Blues",
+          "start": "2026-12-05T01:10:00Z",
+          "books": {
+            "BetMGM": "6 -120 / 6 +100",
+            "Caesars": "6 -117 / 6 -106",
+            "DraftKings": "6.5 +110 / 6.5 -130",
+            "Fanatics": "6.5 +110 / 6.5 -135",
+            "FanDuel": "6.5 +108 / 6.5 -132",
+            "HardRock": "-"
+          }
+        },
+        {
+          "sport": "NHL",
+          "label": "Buffalo Sabres at Vancouver Canucks",
+          "start": "2026-12-05T02:10:00Z",
+          "books": {
+            "BetMGM": "6.5 -118 / 6.5 -102",
+            "Caesars": "6.5 -118 / 6.5 -105",
+            "DraftKings": "6.5 -118 / 6.5 -102",
+            "Fanatics": "6.5 -120 / 6.5 +100",
+            "FanDuel": "6.5 -120 / 6.5 -102",
+            "HardRock": "-"
+          }
+        },
+        {
+          "sport": "NHL",
+          "label": "Seattle Kraken at Anaheim Ducks",
+          "start": "2026-12-05T03:10:00Z",
+          "books": {
+            "BetMGM": "6.5 -120 / 6.5 +100",
+            "Caesars": "6.5 -122 / 6.5 +100",
+            "DraftKings": "6.5 -122 / 6.5 +102",
+            "Fanatics": "6.5 -120 / 6.5 +100",
+            "FanDuel": "6.5 -122 / 6.5 +100",
+            "HardRock": "-"
+          }
+        }
+      ]
+    }
+  }
+}
