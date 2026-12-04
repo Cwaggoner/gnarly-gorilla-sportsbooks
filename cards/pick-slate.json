@@ -1,1 +1,265 @@
-PLACEHOLDER
+{
+  "date": "2026-12-04",
+  "source": "ESPN scoreboard, no odds key",
+  "passedNote": "Games being played that did not make the picks.",
+  "games": [
+    {
+      "sport": "CBB",
+      "game": "Grambling Tigers at Tennessee State Tigers",
+      "start": "2026-12-04T23:00Z",
+      "location": "CareFirst Arena, Washington, District of Columbia",
+      "away_record": "4-4",
+      "home_record": "2-4"
+    }
+  ],
+  "passed": [
+    {
+      "sport": "CBB",
+      "game": "Augustana (IL) Vikings at Loyola Chicago Ramblers",
+      "start": "2026-12-05T01:00Z",
+      "location": "Gentile Arena, Chicago, Illinois",
+      "away_record": "",
+      "home_record": "4-4"
+    },
+    {
+      "sport": "CBB",
+      "game": "Bradley Braves at North Texas Mean Green",
+      "start": "2026-12-05T01:00Z",
+      "location": "The Super Pit, Denton, Texas",
+      "away_record": "4-5",
+      "home_record": "5-3"
+    },
+    {
+      "sport": "CBB",
+      "game": "Brown Bears at Bryant Bulldogs",
+      "start": "2026-12-04T23:00Z",
+      "location": "Chace Athletic Center, Smithfield, Rhode Island",
+      "away_record": "3-7",
+      "home_record": "5-5"
+    },
+    {
+      "sport": "CBB",
+      "game": "Columbia Lions at New Haven Chargers",
+      "start": "2026-12-04T23:00Z",
+      "location": "Jeffery P. Hazell Athletics Center, West Haven, Connecticut",
+      "away_record": "6-3",
+      "home_record": "5-4"
+    },
+    {
+      "sport": "CBB",
+      "game": "Florida A&M Rattlers at Norfolk State Spartans",
+      "start": "2026-12-05T01:30Z",
+      "location": "CareFirst Arena, Washington, District of Columbia",
+      "away_record": "0-8",
+      "home_record": "2-8"
+    },
+    {
+      "sport": "CBB",
+      "game": "Harvard Crimson at Duke Blue Devils",
+      "start": "2026-12-05T00:00Z",
+      "location": "Cameron Indoor Stadium, Durham, North Carolina",
+      "away_record": "3-7",
+      "home_record": "6-2"
+    },
+    {
+      "sport": "CBB",
+      "game": "Hawai'i Rainbow Warriors at Loyola Marymount Lions",
+      "start": "2026-12-05T03:00Z",
+      "location": "Gersten Pavilion, Los Angeles, California",
+      "away_record": "4-3",
+      "home_record": "5-4"
+    },
+    {
+      "sport": "CBB",
+      "game": "Jarvis Christian Bulldogs at Prairie View A&M Panthers",
+      "start": "2026-12-04T21:00Z",
+      "location": "William J. Nicks Building, Prairie View, Texas",
+      "away_record": "",
+      "home_record": "2-6"
+    },
+    {
+      "sport": "CBB",
+      "game": "Kansas State Wildcats at Seton Hall Pirates",
+      "start": "2026-12-05T00:00Z",
+      "location": "Prudential Center, Newark, New Jersey",
+      "away_record": "3-5",
+      "home_record": "7-1"
+    },
+    {
+      "sport": "CBB",
+      "game": "Lafayette Leopards at Fairleigh Dickinson Knights",
+      "start": "2026-12-05T00:00Z",
+      "location": "Bogota Savings Bank Center, Hackensack, New Jersey",
+      "away_record": "5-5",
+      "home_record": "6-3"
+    },
+    {
+      "sport": "CBB",
+      "game": "Manhattan Jaspers at Fairfield Stags",
+      "start": "2026-12-05T00:00Z",
+      "location": "Leo D. Mahoney Arena, Fairfield, Connecticut",
+      "away_record": "3-6",
+      "home_record": "6-2"
+    },
+    {
+      "sport": "CBB",
+      "game": "Merrimack Warriors at Siena Saints",
+      "start": "2026-12-05T00:00Z",
+      "location": "MVP Arena, Albany, New York",
+      "away_record": "3-5",
+      "home_record": "5-3"
+    },
+    {
+      "sport": "CBB",
+      "game": "Mount St. Mary's Mountaineers at Niagara Purple Eagles",
+      "start": "2026-12-04T23:30Z",
+      "location": "Gallagher Center, Niagara Falls, New York",
+      "away_record": "2-5",
+      "home_record": "2-6"
+    },
+    {
+      "sport": "CBB",
+      "game": "Quinnipiac Bobcats at Iona Gaels",
+      "start": "2026-12-05T00:00Z",
+      "location": "Hynes Athletics Center, New Rochelle, New York",
+      "away_record": "3-5",
+      "home_record": "3-6"
+    },
+    {
+      "sport": "CBB",
+      "game": "Rider Broncs at Canisius Golden Griffins",
+      "start": "2026-12-05T00:00Z",
+      "location": "Koessler Athletic Center, Buffalo, New York",
+      "away_record": "2-8",
+      "home_record": "4-5"
+    },
+    {
+      "sport": "CBB",
+      "game": "Sacred Heart Pioneers at Marist Red Foxes",
+      "start": "2026-12-05T00:00Z",
+      "location": "McCann Arena, Poughkeepsie, New York",
+      "away_record": "3-4",
+      "home_record": "3-4"
+    },
+    {
+      "sport": "CBB",
+      "game": "Sam Houston Bearkats at Rice Owls",
+      "start": "2026-12-05T01:00Z",
+      "location": "Tudor Fieldhouse, Houston, Texas",
+      "away_record": "4-4",
+      "home_record": "6-3"
+    },
+    {
+      "sport": "CBB",
+      "game": "UConn Huskies at Illinois Fighting Illini",
+      "start": "2026-12-05T00:00Z",
+      "location": "United Center, Chicago, Illinois",
+      "away_record": "5-2",
+      "home_record": "7-1"
+    },
+    {
+      "sport": "CBB",
+      "game": "Wagner Seahawks at High Point Panthers",
+      "start": "2026-12-05T00:00Z",
+      "location": "Qubein Center, High Point, North Carolina",
+      "away_record": "2-6",
+      "home_record": "5-3"
+    },
+    {
+      "sport": "CBB",
+      "game": "Wartburg Knights at Northern Iowa Panthers",
+      "start": "2026-12-05T01:00Z",
+      "location": "McLeod Center, Cedar Falls, Iowa",
+      "away_record": "",
+      "home_record": "5-4"
+    },
+    {
+      "sport": "CFB",
+      "game": "Jacksonville State Gamecocks at Liberty Flames",
+      "start": "2026-12-04T23:00Z",
+      "location": "Williams Stadium (VA), Lynchburg, Virginia",
+      "away_record": "9-3",
+      "home_record": "11-1"
+    },
+    {
+      "sport": "CFB",
+      "game": "Louisiana Tech Bulldogs at Georgia Southern Eagles",
+      "start": "2026-12-05T00:00Z",
+      "location": "Allen E. Paulson Stadium, Statesboro, Georgia",
+      "away_record": "9-3",
+      "home_record": "8-4"
+    },
+    {
+      "sport": "CFB",
+      "game": "North Dakota State Bison at New Mexico Lobos",
+      "start": "2026-12-05T02:00Z",
+      "location": "University Stadium (NM), Albuquerque, New Mexico",
+      "away_record": "10-2",
+      "home_record": "10-2"
+    },
+    {
+      "sport": "CFB",
+      "game": "San Diego State Aztecs at Boise State Broncos",
+      "start": "2026-12-05T01:00Z",
+      "location": "Albertsons Stadium, Boise, Idaho",
+      "away_record": "6-6",
+      "home_record": "10-2"
+    },
+    {
+      "sport": "CFB",
+      "game": "Texas Tech Red Raiders at Utah Utes",
+      "start": "2026-12-05T01:00Z",
+      "location": "AT&T Stadium, Arlington, Texas",
+      "away_record": "11-1",
+      "home_record": "12-0"
+    },
+    {
+      "sport": "NBA",
+      "game": "Philadelphia 76ers at Atlanta Hawks",
+      "start": "2026-12-05T00:00Z",
+      "location": "State Farm Arena, Atlanta, Georgia",
+      "away_record": "18-5",
+      "home_record": "13-8"
+    },
+    {
+      "sport": "NBA",
+      "game": "San Antonio Spurs at Dallas Mavericks",
+      "start": "2026-12-05T02:30Z",
+      "location": "American Airlines Center, Dallas, Texas",
+      "away_record": "18-5",
+      "home_record": "12-9"
+    },
+    {
+      "sport": "NHL",
+      "game": "Buffalo Sabres at Vancouver Canucks",
+      "start": "2026-12-05T02:00Z",
+      "location": "Rogers Arena, Vancouver, British Columbia",
+      "away_record": "12-11-5",
+      "home_record": "6-22-2"
+    },
+    {
+      "sport": "NHL",
+      "game": "Chicago Blackhawks at St. Louis Blues",
+      "start": "2026-12-05T01:00Z",
+      "location": "Enterprise Center, St. Louis, Missouri",
+      "away_record": "12-15-2",
+      "home_record": "14-11-3"
+    },
+    {
+      "sport": "NHL",
+      "game": "San Jose Sharks at New York Islanders",
+      "start": "2026-12-05T00:00Z",
+      "location": "UBS Arena, Elmont, New York",
+      "away_record": "12-17-2",
+      "home_record": "14-9-5"
+    },
+    {
+      "sport": "NHL",
+      "game": "Seattle Kraken at Anaheim Ducks",
+      "start": "2026-12-05T03:00Z",
+      "location": "Honda Center, Anaheim, California",
+      "away_record": "13-11-2",
+      "home_record": "12-15-2"
+    }
+  ]
+}
