@@ -1,10 +1,5 @@
 {
   "days": {
-    "2026-12-03": {
-      "h2h": [],
-      "spreads": [],
-      "totals": []
-    },
     "2026-12-04": {
       "h2h": [
         {
@@ -243,6 +238,105 @@
             "Fanatics": "6.5 -120 / 6.5 +100",
             "FanDuel": "6.5 -122 / 6.5 +100",
             "HardRock": "-"
+          }
+        }
+      ]
+    },
+    "2026-12-05": {
+      "h2h": [
+        {
+          "sport": "NBA",
+          "label": "Boston Celtics at Detroit Pistons",
+          "start": "2026-12-06T00:30:00Z",
+          "books": {
+            "BetMGM": "-175 / +145",
+            "Caesars": "-179 / +150",
+            "DraftKings": "-185 / +155",
+            "Fanatics": "-175 / +145",
+            "FanDuel": "-184 / +154",
+            "HardRock": "-"
+          }
+        },
+        {
+          "sport": "NBA",
+          "label": "Memphis Grizzlies at Portland Trail Blazers",
+          "start": "2026-12-06T03:00:00Z",
+          "books": {
+            "BetMGM": "+165 / -200",
+            "Caesars": "+170 / -205",
+            "DraftKings": "+171 / -205",
+            "Fanatics": "+165 / -200",
+            "FanDuel": "+166 / -198",
+            "HardRock": "-"
+          }
+        },
+        {
+          "sport": "NHL",
+          "label": "Detroit Red Wings at Boston Bruins",
+          "start": "2026-12-05T18:00:00Z",
+          "books": {
+            "BetMGM": "-",
+            "Caesars": "+146 / -173",
+            "DraftKings": "+145 / -175",
+            "Fanatics": "+145 / -175",
+            "FanDuel": "+146 / -178",
+            "HardRock": "-"
+          }
+        }
+      ],
+      "spreads": [
+        {
+          "sport": "NBA",
+          "label": "Boston Celtics at Detroit Pistons",
+          "start": "2026-12-06T00:30:00Z",
+          "books": {
+            "BetMGM": "-",
+            "Caesars": "-4.5 -109 / +4.5 -110",
+            "DraftKings": "-4.5 -112 / +4.5 -108",
+            "Fanatics": "-4.5 -110 / +4.5 -110",
+            "FanDuel": "-4.5 -110 / +4.5 -110",
+            "HardRock": "-4.5 -110 / +4.5 -110"
+          }
+        },
+        {
+          "sport": "NBA",
+          "label": "Memphis Grizzlies at Portland Trail Blazers",
+          "start": "2026-12-06T03:00:00Z",
+          "books": {
+            "BetMGM": "-",
+            "Caesars": "+3.5 -104 / -3.5 -117",
+            "DraftKings": "+3.5 -112 / -3.5 -108",
+            "Fanatics": "+4 -110 / -4 -110",
+            "FanDuel": "+3.5 -105 / -3.5 -115",
+            "HardRock": "+3.5 -105 / -3.5 -115"
+          }
+        }
+      ],
+      "totals": [
+        {
+          "sport": "NBA",
+          "label": "Boston Celtics at Detroit Pistons",
+          "start": "2026-12-06T00:30:00Z",
+          "books": {
+            "BetMGM": "206.5 -110 / 206.5 -108",
+            "Caesars": "206.5 -105 / 206.5 -113",
+            "DraftKings": "206.5 -110 / 206.5 -110",
+            "Fanatics": "206 -110 / 206 -110",
+            "FanDuel": "-",
+            "HardRock": "206.5 -110 / 206.5 -110"
+          }
+        },
+        {
+          "sport": "NBA",
+          "label": "Memphis Grizzlies at Portland Trail Blazers",
+          "start": "2026-12-06T03:00:00Z",
+          "books": {
+            "BetMGM": "223.5 -112 / 223.5 -105",
+            "Caesars": "224.5 -112 / 224.5 -108",
+            "DraftKings": "224.5 -110 / 224.5 -110",
+            "Fanatics": "224 -110 / 224 -110",
+            "FanDuel": "-",
+            "HardRock": "224.5 -110 / 224.5 -110"
           }
         }
       ]
