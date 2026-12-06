@@ -1,1 +1,41 @@
-test content for size
+{
+  "source": "ESPN DraftKings close",
+  "days": {
+    "2026-12-03": {
+      "NBA": [
+        {
+          "away": "Washington Wizards",
+          "home": "Miami Heat",
+          "commence": "2026-12-04T00:30Z",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": 10.5,
+                  "price": -115
+                },
+                "home": {
+                  "point": -10.5,
+                  "price": -105
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": 331
+                },
+                  "home": {
+                  "price": -423
+                }
+              },
+              "total": {
+                "point": 231.5,
+                "over": -114,
+                "under": -106
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
