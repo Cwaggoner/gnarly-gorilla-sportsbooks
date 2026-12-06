@@ -1,1 +1,102 @@
-PLACEHOLDER_WILL_REPLACE
+{
+  "days": {
+    "2026-12-04": {
+      "h2h": [
+        {
+          "sport": "NBA",
+          "label": "Philadelphia 76ers at Atlanta Hawks",
+          "start": "2026-12-05T00:00:00Z",
+          "books": {
+            "BetMGM": "-120 / +100",
+            "Caesars": "-117 / -103",
+            "DraftKings": "-117 / -101",
+            "Fanatics": "-120 / +100",
+            "FanDuel": "-116 / -102",
+            "HardRock": "-120 / +100"
+          }
+        }
+      ],
+      "spreads": [],
+      "totals": []
+    },
+    "2026-12-05": {
+      "h2h": [
+        {
+          "sport": "NBA",
+          "label": "Boston Celtics at Detroit Pistons",
+          "start": "2026-12-06T00:30:00Z",
+          "books": {
+            "BetMGM": "-175 / +145",
+            "Caesars": "-179 / +150",
+            "DraftKings": "-185 / +155",
+            "Fanatics": "-175 / +145",
+            "FanDuel": "-184 / +154",
+            "HardRock": "-"
+          }
+        }
+      ],
+      "spreads": [],
+      "totals": []
+    },
+    "2026-12-06": {
+      "h2h": [
+        {
+          "sport": "NBA",
+          "label": "Phoenix Suns at Houston Rockets",
+          "start": "2026-12-06T20:40:00Z",
+          "books": {
+            "BetMGM": "+310 / -400",
+            "Caesars": "+320 / -420",
+            "DraftKings": "+322 / -410",
+            "Fanatics": "+310 / -400",
+            "FanDuel": "+310 / -390",
+            "HardRock": "-"
+          }
+        },
+        {
+          "sport": "NHL",
+          "label": "San Jose Sharks at Pittsburgh Penguins",
+          "start": "2026-12-06T20:00:00Z",
+          "books": {
+            "BetMGM": "+115 / -140",
+            "Caesars": "+116 / -137",
+            "DraftKings": "+114 / -135",
+            "Fanatics": "+115 / -140",
+            "FanDuel": "+118 / -142",
+            "HardRock": "-"
+          }
+        }
+      ],
+      "spreads": [
+        {
+          "sport": "NBA",
+          "label": "Phoenix Suns at Houston Rockets",
+          "start": "2026-12-06T20:40:00Z",
+          "books": {
+            "BetMGM": "+9.5 -108 / -9.5 -110",
+            "Caesars": "+9.5 -110 / -9.5 -110",
+            "DraftKings": "+9.5 -112 / -9.5 -108",
+            "Fanatics": "+9.5 -110 / -9.5 -110",
+            "FanDuel": "+9.5 -106 / -9.5 -114",
+            "HardRock": "-"
+          }
+        }
+      ],
+      "totals": [
+        {
+          "sport": "NBA",
+          "label": "Phoenix Suns at Houston Rockets",
+          "start": "2026-12-06T20:40:00Z",
+          "books": {
+            "BetMGM": "o220.5 -110 / u220.5 -108",
+            "Caesars": "o220.5 -110 / u220.5 -110",
+            "DraftKings": "o220.5 -110 / u220.5 -110",
+            "Fanatics": "o220.5 -110 / u220.5 -110",
+            "FanDuel": "-",
+            "HardRock": "-"
+          }
+        }
+      ]
+    }
+  }
+}
