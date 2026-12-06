@@ -1,249 +1,40 @@
 {
-  "date": "2026-12-05",
-  "source": "ESPN scoreboard, no odds key",
+  "date": "2026-12-06",
+  "source": "ESPN scoreboard at 4:00 AM",
   "passedNote": "Games being played that did not make the picks.",
-  "games": [],
-  "passed": [
+  "games": [
     {
-      "sport": "CBB",
-      "game": "Arizona Wildcats at St. John's Red Storm",
-      "startTimeUTC": "2026-12-05T17:00Z",
-      "location": "Madison Square Garden, New York, NY",
-      "awayRecord": "8-1",
-      "homeRecord": "8-1"
+      "sport": "NBA",
+      "game": "Phoenix Suns at Houston Rockets",
+      "startTimeUTC": "2026-12-06T20:40:00Z",
+      "location": "Toyota Center, Houston, TX",
+      "awayRecord": "10-11",
+      "homeRecord": "17-5"
     },
     {
-      "sport": "CBB",
-      "game": "Drake Bulldogs at Michigan State Spartans",
-      "startTimeUTC": "2026-12-05T19:30Z",
-      "location": "Breslin Center, East Lansing, MI",
-      "awayRecord": "5-4",
-      "homeRecord": "7-1"
-    },
-    {
-      "sport": "CBB",
-      "game": "Gonzaga Bulldogs at UCLA Bruins",
-      "startTimeUTC": "2026-12-06T04:30Z",
-      "location": "Honda Center, Anaheim, CA",
-      "awayRecord": "6-2",
-      "homeRecord": "8-1"
-    },
-    {
-      "sport": "CBB",
-      "game": "Hofstra Pride at LSU Tigers",
-      "startTimeUTC": "2026-12-05T19:00Z",
-      "location": "Pete Maravich Assembly Center, Baton Rouge, LA",
-      "awayRecord": "3-6",
-      "homeRecord": "9-0"
-    },
-    {
-      "sport": "CBB",
-      "game": "Louisville Cardinals at Michigan Wolverines",
-      "startTimeUTC": "2026-12-05T17:00Z",
-      "location": "Little Caesars Arena, Detroit, MI",
-      "awayRecord": "7-2",
-      "homeRecord": "5-4"
-    },
-    {
-      "sport": "CBB",
-      "game": "Nebraska Cornhuskers at Creighton Bluejays",
-      "startTimeUTC": "2026-12-05T18:00Z",
-      "location": "CHI Health Center Omaha, Omaha, NE",
-      "awayRecord": "7-1",
-      "homeRecord": "7-2"
-    },
-    {
-      "sport": "CBB",
-      "game": "Northwestern Wildcats at BYU Cougars",
-      "startTimeUTC": "2026-12-05T21:00Z",
+      "sport": "NBA",
+      "game": "Milwaukee Bucks at Utah Jazz",
+      "startTimeUTC": "2026-12-06T22:10:00Z",
       "location": "Delta Center, Salt Lake City, UT",
-      "awayRecord": "5-4",
-      "homeRecord": "7-1"
-    },
-    {
-      "sport": "CBB",
-      "game": "Stetson Hatters at Miami Hurricanes",
-      "startTimeUTC": "2026-12-05T22:00Z",
-      "location": "Watsco Center, Coral Gables, FL",
-      "awayRecord": "3-6",
-      "homeRecord": "8-2"
-    },
-    {
-      "sport": "CBB",
-      "game": "Tarleton State Texans at Pittsburgh Panthers",
-      "startTimeUTC": "2026-12-05T20:00Z",
-      "location": "Petersen Events Center, Pittsburgh, PA",
-      "awayRecord": "6-3",
-      "homeRecord": "9-0"
-    },
-    {
-      "sport": "CBB",
-      "game": "Texas State Bobcats at Houston Cougars",
-      "startTimeUTC": "2026-12-05T22:30Z",
-      "location": "Fertitta Center, Houston, TX",
-      "awayRecord": "11-0",
-      "homeRecord": "9-0"
-    },
-    {
-      "sport": "CBB",
-      "game": "USC Trojans at Oregon Ducks",
-      "startTimeUTC": "2026-12-05T21:00Z",
-      "location": "Matthew Knight Arena, Eugene, OR",
-      "awayRecord": "8-1",
-      "homeRecord": "4-4"
-    },
-    {
-      "sport": "CFB",
-      "game": "North Texas Mean Green at UTSA Roadrunners",
-      "startTimeUTC": "2026-12-06T01:00Z",
-      "location": "Alamodome, San Antonio, TX",
-      "awayRecord": "8-4",
-      "homeRecord": "10-2"
-    },
-    {
-      "sport": "CFB",
-      "game": "Texas Longhorns at Georgia Bulldogs",
-      "startTimeUTC": "2026-12-05T21:00Z",
-      "location": "Mercedes-Benz Stadium, Atlanta, GA",
-      "awayRecord": "10-2",
-      "homeRecord": "11-1"
-    },
-    {
-      "sport": "CFB",
-      "game": "Toledo Rockets at Buffalo Bulls",
-      "startTimeUTC": "2026-12-05T17:00Z",
-      "location": "Ford Field, Detroit, MI",
-      "awayRecord": "10-2",
-      "homeRecord": "9-3"
-    },
-    {
-      "sport": "CFB",
-      "game": "UCLA Bruins at Indiana Hoosiers",
-      "startTimeUTC": "2026-12-06T01:00Z",
-      "location": "Lucas Oil Stadium, Indianapolis, IN",
-      "awayRecord": "10-2",
-      "homeRecord": "10-2"
-    },
-    {
-      "sport": "CFB",
-      "game": "Wake Forest Demon Deacons at Miami Hurricanes",
-      "startTimeUTC": "2026-12-05T17:00Z",
-      "location": "Bank of America Stadium, Charlotte, NC",
-      "awayRecord": "11-1",
-      "homeRecord": "11-1"
-    },
-    {
-      "sport": "NBA",
-      "game": "Boston Celtics at Detroit Pistons",
-      "startTimeUTC": "2026-12-06T00:30Z",
-      "location": "Little Caesars Arena, Detroit, MI",
-      "awayRecord": "14-8",
-      "homeRecord": "14-7"
-    },
-    {
-      "sport": "NBA",
-      "game": "Memphis Grizzlies at Portland Trail Blazers",
-      "startTimeUTC": "2026-12-06T03:00Z",
-      "location": "Moda Center, Portland, OR",
-      "awayRecord": "15-8",
-      "homeRecord": "15-7"
+      "awayRecord": "5-18",
+      "homeRecord": "5-18"
     },
     {
       "sport": "NHL",
-      "game": "Colorado Avalanche at New York Rangers",
-      "startTimeUTC": "2026-12-06T00:00Z",
-      "location": "Madison Square Garden, New York, NY",
-      "awayRecord": "18-7-3",
-      "homeRecord": "15-12-1"
-    },
-    {
-      "sport": "NHL",
-      "game": "Columbus Blue Jackets at Nashville Predators",
-      "startTimeUTC": "2026-12-05T19:00Z",
-      "location": "Bridgestone Arena, Nashville, TN",
-      "awayRecord": "11-14-1",
-      "homeRecord": "15-7-6"
-    },
-    {
-      "sport": "NHL",
-      "game": "Dallas Stars at Vancouver Canucks",
-      "startTimeUTC": "2026-12-06T03:00Z",
-      "location": "Rogers Arena, Vancouver, BC",
-      "awayRecord": "17-9-2",
-      "homeRecord": "6-23-2"
-    },
-    {
-      "sport": "NHL",
-      "game": "Detroit Red Wings at Boston Bruins",
-      "startTimeUTC": "2026-12-05T18:00Z",
-      "location": "TD Garden, Boston, MA",
-      "awayRecord": "10-15-3",
-      "homeRecord": "16-10-1"
-    },
-    {
-      "sport": "NHL",
-      "game": "Florida Panthers at Montreal Canadiens",
-      "startTimeUTC": "2026-12-05T18:00Z",
-      "location": "Bell Centre, Montreal, QC",
-      "awayRecord": "17-9-3",
-      "homeRecord": "14-10-5"
-    },
-    {
-      "sport": "NHL",
-      "game": "New Jersey Devils at Pittsburgh Penguins",
-      "startTimeUTC": "2026-12-05T20:00Z",
+      "game": "San Jose Sharks at Pittsburgh Penguins",
+      "startTimeUTC": "2026-12-06T20:00:00Z",
       "location": "PPG Paints Arena, Pittsburgh, PA",
-      "awayRecord": "21-8-0",
-      "homeRecord": "10-16-2"
+      "awayRecord": "13-17-2",
+      "homeRecord": "10-17-2"
     },
     {
-      "sport": "NHL",
-      "game": "Philadelphia Flyers at Minnesota Wild",
-      "startTimeUTC": "2026-12-06T01:00Z",
-      "location": "Grand Casino Arena, Saint Paul, MN",
-      "awayRecord": "10-15-6",
-      "homeRecord": "20-5-6"
-    },
-    {
-      "sport": "NHL",
-      "game": "Tampa Bay Lightning at Ottawa Senators",
-      "startTimeUTC": "2026-12-06T00:00Z",
-      "location": "Canadian Tire Centre, Ottawa, ON",
-      "awayRecord": "17-8-2",
-      "homeRecord": "18-9-3"
-    },
-    {
-      "sport": "NHL",
-      "game": "Toronto Maple Leafs at Carolina Hurricanes",
-      "startTimeUTC": "2026-12-06T00:00Z",
-      "location": "Lenovo Center, Raleigh, NC",
-      "awayRecord": "11-15-4",
-      "homeRecord": "21-4-3"
-    },
-    {
-      "sport": "NHL",
-      "game": "Utah Mammoth at Los Angeles Kings",
-      "startTimeUTC": "2026-12-06T03:00Z",
-      "location": "crypto.com Arena, Los Angeles, CA",
-      "awayRecord": "16-12-3",
-      "homeRecord": "11-13-2"
-    },
-    {
-      "sport": "NHL",
-      "game": "Washington Capitals at Calgary Flames",
-      "startTimeUTC": "2026-12-05T20:30Z",
-      "location": "Scotiabank Saddledome, Calgary, AB",
-      "awayRecord": "13-13-0",
-      "homeRecord": "12-16-2"
-    },
-    {
-      "sport": "NHL",
-      "game": "Winnipeg Jets at Vegas Golden Knights",
-      "startTimeUTC": "2026-12-06T00:00Z",
-      "location": "T-Mobile Arena, Las Vegas, NV",
-      "awayRecord": "14-11-5",
-      "homeRecord": "17-7-6"
+      "sport": "NFL",
+      "game": "Cincinnati Bengals at Cleveland Browns",
+      "startTimeUTC": "2026-12-06T18:00:00Z",
+      "location": "Huntington Bank Field, Cleveland, OH",
+      "awayRecord": "8-3",
+      "homeRecord": "6-5"
     }
-  ]
+  ],
+  "passed": []
 }
-
