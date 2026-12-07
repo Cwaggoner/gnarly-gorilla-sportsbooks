@@ -1,1 +1,192 @@
-PLACEHOLDER_WILL_REPLACE
+{
+  "date": "2026-12-07",
+  "source": "ESPN scoreboard at 4:00 AM",
+  "note": "Picks post at 9:00 AM",
+  "games": [
+    {
+      "sport": "CBB",
+      "game": "Alabama A&M at Mississippi State",
+      "start": "2026-12-08T00:00:00Z",
+      "location": "Humphrey Coliseum, Starkville, MS",
+      "away_record": "N/A",
+      "home_record": "N/A"
+    },
+    {
+      "sport": "CBB",
+      "game": "East Texas A&M at Lamar",
+      "start": "2026-12-08T00:00:00Z",
+      "location": "Montagne Center, Beaumont, TX",
+      "away_record": "N/A",
+      "home_record": "N/A"
+    },
+    {
+      "sport": "CBB",
+      "game": "Fairleigh Dickinson at Fordham",
+      "start": "2026-12-08T00:00:00Z",
+      "location": "Rose Hill Gym, Bronx, NY",
+      "away_record": "N/A",
+      "home_record": "N/A"
+    },
+    {
+      "sport": "CBB",
+      "game": "Houston Christian at Southeastern Louisiana",
+      "start": "2026-12-08T00:00:00Z",
+      "location": "University Center, Hammond, LA",
+      "away_record": "N/A",
+      "home_record": "N/A"
+    },
+    {
+      "sport": "CBB",
+      "game": "Indiana at Iowa",
+      "start": "2026-12-08T00:00:00Z",
+      "location": "Carver-Hawkeye Arena, Iowa City, IA",
+      "away_record": "10-0",
+      "home_record": "6-2"
+    },
+    {
+      "sport": "CBB",
+      "game": "Mercyhurst at Coppin State",
+      "start": "2026-12-08T00:00:00Z",
+      "location": "Physical Education Complex, Baltimore, MD",
+      "away_record": "N/A",
+      "home_record": "N/A"
+    },
+    {
+      "sport": "CBB",
+      "game": "NJIT at Seton Hall",
+      "start": "2026-12-08T00:00:00Z",
+      "location": "Prudential Center, Newark, NJ",
+      "away_record": "N/A",
+      "home_record": "N/A"
+    },
+    {
+      "sport": "CBB",
+      "game": "North Carolina Central at VCU",
+      "start": "2026-12-08T00:00:00Z",
+      "location": "Siegel Center, Richmond, VA",
+      "away_record": "N/A",
+      "home_record": "N/A"
+    },
+    {
+      "sport": "CBB",
+      "game": "Pennsylvania at Lafayette",
+      "start": "2026-12-08T00:00:00Z",
+      "location": "Kirby Sports Center, Easton, PA",
+      "away_record": "N/A",
+      "home_record": "N/A"
+    },
+    {
+      "sport": "CBB",
+      "game": "Florida Gulf Coast at Loyola Marymount",
+      "start": "2026-12-08T00:30:00Z",
+      "location": "Gersten Pavilion, Los Angeles, CA",
+      "away_record": "N/A",
+      "home_record": "N/A"
+    },
+    {
+      "sport": "CBB",
+      "game": "Incarnate Word at McNeese",
+      "start": "2026-12-08T00:30:00Z",
+      "location": "Legacy Center, Lake Charles, LA",
+      "away_record": "N/A",
+      "home_record": "N/A"
+    },
+    {
+      "sport": "CBB",
+      "game": "Texas A&M-Corpus Christi at New Orleans",
+      "start": "2026-12-08T00:30:00Z",
+      "location": "Lakefront Arena, New Orleans, LA",
+      "away_record": "N/A",
+      "home_record": "N/A"
+    },
+    {
+      "sport": "CBB",
+      "game": "William & Mary at Ole Miss",
+      "start": "2026-12-08T01:00:00Z",
+      "location": "The Sandy and John Black Pavilion, Oxford, MS",
+      "away_record": "7-3",
+      "home_record": "7-1"
+    },
+    {
+      "sport": "CBB",
+      "game": "Alabama State at Oklahoma",
+      "start": "2026-12-08T02:00:00Z",
+      "location": "Lloyd Noble Center, Norman, OK",
+      "away_record": "N/A",
+      "home_record": "N/A"
+    },
+    {
+      "sport": "NBA",
+      "game": "Miami Heat at Indiana Pacers",
+      "start": "2026-12-08T00:00:00Z",
+      "location": "Gainbridge Fieldhouse, Indianapolis, IN",
+      "away_record": "14-7",
+      "home_record": "8-14"
+    },
+    {
+      "sport": "NBA",
+      "game": "Charlotte Hornets at Toronto Raptors",
+      "start": "2026-12-08T00:30:00Z",
+      "location": "Scotiabank Arena, Toronto, ON",
+      "away_record": "5-15",
+      "home_record": "8-13"
+    },
+    {
+      "sport": "NBA",
+      "game": "Brooklyn Nets at Chicago Bulls",
+      "start": "2026-12-08T01:00:00Z",
+      "location": "United Center, Chicago, IL",
+      "away_record": "6-15",
+      "home_record": "8-13"
+    },
+    {
+      "sport": "NBA",
+      "game": "Golden State Warriors at New Orleans Pelicans",
+      "start": "2026-12-08T01:00:00Z",
+      "location": "Smoothie King Center, New Orleans, LA",
+      "away_record": "11-10",
+      "home_record": "7-16"
+    },
+    {
+      "sport": "NFL",
+      "game": "Dallas Cowboys at Seattle Seahawks",
+      "start": "2026-12-08T01:15:00Z",
+      "location": "Lumen Field, Seattle, WA",
+      "away_record": "5-7",
+      "home_record": "6-5"
+    },
+    {
+      "sport": "NHL",
+      "game": "Colorado Avalanche at New York Islanders",
+      "start": "2026-12-07T18:00:00Z",
+      "location": "UBS Arena, Elmont, NY",
+      "away_record": "19-7-3",
+      "home_record": "14-10-5"
+    },
+    {
+      "sport": "NHL",
+      "game": "Columbus Blue Jackets at Tampa Bay Lightning",
+      "start": "2026-12-08T00:00:00Z",
+      "location": "Benchmark International Arena, Tampa, FL",
+      "away_record": "12-14-1",
+      "home_record": "17-9-2"
+    },
+    {
+      "sport": "NHL",
+      "game": "New Jersey Devils at New York Rangers",
+      "start": "2026-12-08T00:00:00Z",
+      "location": "Madison Square Garden, New York, NY",
+      "away_record": "22-8-0",
+      "home_record": "15-12-2"
+    },
+    {
+      "sport": "NHL",
+      "game": "Washington Capitals at Vancouver Canucks",
+      "start": "2026-12-08T02:00:00Z",
+      "location": "Rogers Arena, Vancouver, BC",
+      "away_record": "14-13-0",
+      "home_record": "6-24-2"
+    }
+  ],
+  "passed": []
+}
