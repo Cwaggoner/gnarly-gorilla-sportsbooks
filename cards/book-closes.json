@@ -1,1 +1,41 @@
-PLACEHOLDER
+{
+  "source": "ESPN DraftKings close",
+  "days": {
+    "2026-12-06": {
+      "NBA": [
+        {
+          "away": "Phoenix Suns",
+          "home": "Houston Rockets",
+          "commence": "2026-12-06T20:30Z",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": 9.5,
+                  "price": -109
+                },
+                "home": {
+                  "point": -9.5,
+                  "price": -111
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": 322
+                },
+                "home": {
+                  "price": -410
+                }
+              },
+              "total": {
+                "point": 218.5,
+                "over": -108,
+                "under": -112
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
