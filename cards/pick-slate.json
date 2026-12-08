@@ -1,96 +1,119 @@
 {
-  "date": "2026-12-07",
-  "source": "ESPN scoreboard, no odds key",
-  "passedNote": "Games being played that did not make the picks.",
-  "games": [],
-  "passed": [
+  "date": "2026-12-08",
+  "source": "ESPN scoreboard at 4:00 AM. Picks post at 9:00 AM. Do not invent a pick.",
+  "games": [
     {
       "sport": "CBB",
-      "game": "Indiana Hoosiers at Iowa Hawkeyes",
-      "start": "2026-12-08T00:00Z",
-      "location": "Carver-Hawkeye Arena, Iowa City, Iowa",
-      "away_record": "10-0",
-      "home_record": "6-2"
+      "game": "Alabama at Houston",
+      "start": "2026-12-08T23:30:00Z",
+      "location": "Madison Square Garden, New York, NY",
+      "awayRecord": "6-3",
+      "homeRecord": "10-0"
     },
     {
       "sport": "CBB",
-      "game": "William & Mary Tribe at Ole Miss Rebels",
-      "start": "2026-12-08T01:00Z",
-      "location": "The Sandy and John Black Pavilion at Ole Miss, Oxford, Mississippi",
-      "away_record": "7-3",
-      "home_record": "7-1"
+      "game": "Wagner at St. John's",
+      "start": "2026-12-08T23:30:00Z",
+      "location": "Carnesecca Arena, Queens, NY",
+      "awayRecord": "2-7",
+      "homeRecord": "9-1"
     },
     {
       "sport": "NBA",
-      "game": "Brooklyn Nets at Chicago Bulls",
-      "start": "2026-12-08T01:00Z",
-      "location": "United Center, Chicago, Illinois",
-      "away_record": "6-15",
-      "home_record": "8-13"
+      "game": "Boston Celtics at Atlanta Hawks",
+      "start": "2026-12-09T00:00:00Z",
+      "location": "State Farm Arena, Atlanta, GA",
+      "awayRecord": "15-8",
+      "homeRecord": "14-8"
     },
     {
       "sport": "NBA",
-      "game": "Charlotte Hornets at Toronto Raptors",
-      "start": "2026-12-08T00:30Z",
-      "location": "Scotiabank Arena, Toronto, Ontario",
-      "away_record": "5-15",
-      "home_record": "8-13"
-    },
-    {
-      "sport": "NBA",
-      "game": "Golden State Warriors at New Orleans Pelicans",
-      "start": "2026-12-08T01:00Z",
-      "location": "Smoothie King Center, New Orleans, Louisiana",
-      "away_record": "11-10",
-      "home_record": "7-16"
-    },
-    {
-      "sport": "NBA",
-      "game": "Miami Heat at Indiana Pacers",
-      "start": "2026-12-08T00:00Z",
-      "location": "Gainbridge Fieldhouse, Indianapolis, Indiana",
-      "away_record": "14-7",
-      "home_record": "8-14"
-    },
-    {
-      "sport": "NFL",
-      "game": "Dallas Cowboys at Seattle Seahawks",
-      "start": "2026-12-08T01:15Z",
-      "location": "Lumen Field, Seattle, Washington",
-      "away_record": "5-7",
-      "home_record": "6-5"
+      "game": "San Antonio Spurs at Memphis Grizzlies",
+      "start": "2026-12-09T02:30:00Z",
+      "location": "FedExForum, Memphis, TN",
+      "awayRecord": "19-5",
+      "homeRecord": "16-8"
     },
     {
       "sport": "NHL",
-      "game": "Colorado Avalanche at New York Islanders",
-      "start": "2026-12-07T18:00Z",
-      "location": "UBS Arena, Elmont, New York",
-      "away_record": "19-7-3",
-      "home_record": "14-10-5"
+      "game": "Anaheim Ducks at Ottawa Senators",
+      "start": "2026-12-09T00:00:00Z",
+      "location": "Canadian Tire Centre, Ottawa, ON",
+      "awayRecord": "14-15-2",
+      "homeRecord": "20-9-3"
     },
     {
       "sport": "NHL",
-      "game": "Columbus Blue Jackets at Tampa Bay Lightning",
-      "start": "2026-12-08T00:00Z",
-      "location": "Benchmark International Arena, Tampa, Florida",
-      "away_record": "12-14-1",
-      "home_record": "17-9-2"
+      "game": "Boston Bruins at Florida Panthers",
+      "start": "2026-12-09T00:00:00Z",
+      "location": "Amerant Bank Arena, Sunrise, FL",
+      "awayRecord": "17-10-1",
+      "homeRecord": "17-10-3"
     },
     {
       "sport": "NHL",
-      "game": "New Jersey Devils at New York Rangers",
-      "start": "2026-12-08T00:00Z",
-      "location": "Madison Square Garden, New York, New York",
-      "away_record": "22-8-0",
-      "home_record": "15-12-2"
+      "game": "New York Rangers at Carolina Hurricanes",
+      "start": "2026-12-09T00:00:00Z",
+      "location": "Lenovo Center, Raleigh, NC",
+      "awayRecord": "15-13-2",
+      "homeRecord": "22-4-3"
     },
     {
       "sport": "NHL",
-      "game": "Washington Capitals at Vancouver Canucks",
-      "start": "2026-12-08T02:00Z",
-      "location": "Rogers Arena, Vancouver, British Columbia",
-      "away_record": "14-13-0",
-      "home_record": "6-24-2"
+      "game": "Philadelphia Flyers at Winnipeg Jets",
+      "start": "2026-12-09T00:00:00Z",
+      "location": "Canada Life Centre, Winnipeg, MB",
+      "awayRecord": "10-16-6",
+      "homeRecord": "14-13-5"
+    },
+    {
+      "sport": "NHL",
+      "game": "Vegas Golden Knights at Montreal Canadiens",
+      "start": "2026-12-09T00:00:00Z",
+      "location": "Bell Centre, Montreal, QC",
+      "awayRecord": "18-7-6",
+      "homeRecord": "15-11-5"
+    },
+    {
+      "sport": "NHL",
+      "game": "Chicago Blackhawks at Pittsburgh Penguins",
+      "start": "2026-12-09T00:30:00Z",
+      "location": "PPG Paints Arena, Pittsburgh, PA",
+      "awayRecord": "12-17-2",
+      "homeRecord": "11-17-2"
+    },
+    {
+      "sport": "NHL",
+      "game": "Colorado Avalanche at St. Louis Blues",
+      "start": "2026-12-09T01:00:00Z",
+      "location": "Enterprise Center, St. Louis, MO",
+      "awayRecord": "20-7-3",
+      "homeRecord": "16-11-3"
+    },
+    {
+      "sport": "NHL",
+      "game": "Nashville Predators at Calgary Flames",
+      "start": "2026-12-09T01:00:00Z",
+      "location": "Scotiabank Saddledome, Calgary, AB",
+      "awayRecord": "15-8-7",
+      "homeRecord": "12-17-2"
+    },
+    {
+      "sport": "NHL",
+      "game": "Edmonton Oilers at Minnesota Wild",
+      "start": "2026-12-09T01:00:00Z",
+      "location": "Grand Casino Arena, Saint Paul, MN",
+      "awayRecord": "21-7-4",
+      "homeRecord": "21-5-6"
+    },
+    {
+      "sport": "NHL",
+      "game": "Seattle Kraken at San Jose Sharks",
+      "start": "2026-12-09T03:00:00Z",
+      "location": "SAP Center at San Jose, San Jose, CA",
+      "awayRecord": "14-12-2",
+      "homeRecord": "13-17-3"
     }
-  ]
+  ],
+  "passed": []
 }
