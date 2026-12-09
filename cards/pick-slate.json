@@ -1,37 +1,56 @@
 {
   "date": "2026-12-09",
-  "games": [
+  "source": "ESPN scoreboard, no odds key",
+  "passedNote": "Games being played that did not make the picks.",
+  "games": [],
+  "passed": [
+    {
+      "sport": "CBB",
+      "game": "Michigan State at Maryland",
+      "start": "2026-12-09T23:30:00Z",
+      "location": "XFINITY Center, College Park, Maryland",
+      "awayRecord": "8-1",
+      "homeRecord": "5-5"
+    },
+    {
+      "sport": "CBB",
+      "game": "Utah State at BYU",
+      "start": "2026-12-10T01:00:00Z",
+      "location": "Marriott Center, Provo, Utah",
+      "awayRecord": "8-1",
+      "homeRecord": "8-1"
+    },
+    {
+      "sport": "CBB",
+      "game": "West Virginia at Pittsburgh",
+      "start": "2026-12-09T21:00:00Z",
+      "location": "PPG Paints Arena, Pittsburgh, Pennsylvania",
+      "awayRecord": "7-2",
+      "homeRecord": "10-0"
+    },
     {
       "sport": "NHL",
       "game": "Detroit Red Wings at New Jersey Devils",
       "start": "2026-12-10T00:00:00Z",
-      "location": "Prudential Center, Newark, NJ",
-      "records": {
-        "Detroit Red Wings": "10-16-3",
-        "New Jersey Devils": "23-8-0"
-      }
-    },
-    {
-      "sport": "NHL",
-      "game": "Toronto Maple Leafs at Dallas Stars",
-      "start": "2026-12-10T00:30:00Z",
-      "location": "American Airlines Center, Dallas, TX",
-      "records": {
-        "Toronto Maple Leafs": "11-15-5",
-        "Dallas Stars": "18-9-2"
-      }
+      "location": "Prudential Center, Newark, New Jersey",
+      "awayRecord": "10-16-3",
+      "homeRecord": "23-8-0"
     },
     {
       "sport": "NHL",
       "game": "San Jose Sharks at Los Angeles Kings",
       "start": "2026-12-10T02:30:00Z",
-      "location": "crypto.com Arena, Los Angeles, CA",
-      "records": {
-        "San Jose Sharks": "14-17-3",
-        "Los Angeles Kings": "12-13-2"
-      }
+      "location": "crypto.com Arena, Los Angeles, California",
+      "awayRecord": "14-17-3",
+      "homeRecord": "12-13-2"
+    },
+    {
+      "sport": "NHL",
+      "game": "Toronto Maple Leafs at Dallas Stars",
+      "start": "2026-12-10T00:30:00Z",
+      "location": "American Airlines Center, Dallas, Texas",
+      "awayRecord": "11-15-5",
+      "homeRecord": "18-9-2"
     }
-  ],
-  "passed": [],
-  "source": "ESPN scoreboard at 4:00 AM. No odds key. Picks post at 9:00 AM."
+  ]
 }
