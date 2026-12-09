@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-09",
+  "games": [
+    {
+      "sport": "NHL",
+      "game": "Detroit Red Wings at New Jersey Devils",
+      "start": "2026-12-10T00:00:00Z",
+      "location": "Prudential Center, Newark, NJ",
+      "records": {
+        "Detroit Red Wings": "10-16-3",
+        "New Jersey Devils": "23-8-0"
+      }
+    },
+    {
+      "sport": "NHL",
+      "game": "Toronto Maple Leafs at Dallas Stars",
+      "start": "2026-12-10T00:30:00Z",
+      "location": "American Airlines Center, Dallas, TX",
+      "records": {
+        "Toronto Maple Leafs": "11-15-5",
+        "Dallas Stars": "18-9-2"
+      }
+    },
+    {
+      "sport": "NHL",
+      "game": "San Jose Sharks at Los Angeles Kings",
+      "start": "2026-12-10T02:30:00Z",
+      "location": "crypto.com Arena, Los Angeles, CA",
+      "records": {
+        "San Jose Sharks": "14-17-3",
+        "Los Angeles Kings": "12-13-2"
+      }
+    }
+  ],
+  "passed": [],
+  "source": "ESPN scoreboard at 4:00 AM. No odds key. Picks post at 9:00 AM."
+}
