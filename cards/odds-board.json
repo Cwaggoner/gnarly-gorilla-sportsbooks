@@ -1,10 +1,5 @@
 {
   "days": {
-    "2026-12-08": {
-      "h2h": [],
-      "spreads": [],
-      "totals": []
-    },
     "2026-12-09": {
       "h2h": [
         {
@@ -89,6 +84,105 @@
         }
       ],
       "totals": []
+    },
+    "2026-12-10": {
+      "h2h": [
+        {
+          "sport": "NBA",
+          "label": "Chicago Bulls at Orlando Magic",
+          "start": "2026-12-11T00:10:00Z",
+          "books": {
+            "BetMGM": "+270 / -325",
+            "Caesars": "+265 / -335",
+            "DraftKings": "+276 / -344",
+            "Fanatics": "+265 / -340",
+            "FanDuel": "+260 / -320",
+            "HardRock": "+260 / -350"
+          }
+        },
+        {
+          "sport": "NBA",
+          "label": "Detroit Pistons at Philadelphia 76ers",
+          "start": "2026-12-11T00:10:00Z",
+          "books": {
+            "BetMGM": "+170 / -210",
+            "Caesars": "+164 / -197",
+            "DraftKings": "+171 / -205",
+            "Fanatics": "+170 / -205",
+            "FanDuel": "+168 / -200",
+            "HardRock": "+165 / -200"
+          }
+        },
+        {
+          "sport": "NHL",
+          "label": "Anaheim Ducks at Montreal Canadiens",
+          "start": "2026-12-11T00:08:00Z",
+          "books": {
+            "BetMGM": "+135 / -165",
+            "Caesars": "+136 / -162",
+            "DraftKings": "+136 / -162",
+            "Fanatics": "+135 / -165",
+            "FanDuel": "-",
+            "HardRock": "-"
+          }
+        },
+        {
+          "sport": "NHL",
+          "label": "Boston Bruins at Tampa Bay Lightning",
+          "start": "2026-12-11T00:08:00Z",
+          "books": {
+            "BetMGM": "+125 / -155",
+            "Caesars": "+130 / -154",
+            "DraftKings": "+130 / -155",
+            "Fanatics": "+130 / -155",
+            "FanDuel": "-",
+            "HardRock": "-"
+          }
+        }
+      ],
+      "spreads": [
+        {
+          "sport": "NBA",
+          "label": "Chicago Bulls at Orlando Magic",
+          "start": "2026-12-11T00:10:00Z",
+          "books": {
+            "BetMGM": "+7.5 -105 / -7.5 -112",
+            "Caesars": "+7.5 -103 / -7.5 -117",
+            "DraftKings": "+7.5 -104 / -7.5 -116",
+            "Fanatics": "+8 -110 / -8 -110",
+            "FanDuel": "+8.5 -115 / -8.5 -105",
+            "HardRock": "+8.5 -120 / -8.5 +100"
+          }
+        },
+        {
+          "sport": "NHL",
+          "label": "Boston Bruins at Tampa Bay Lightning",
+          "start": "2026-12-11T00:00:00Z",
+          "books": {
+            "BetMGM": "-",
+            "Caesars": "-",
+            "DraftKings": "+1.5 -175 / -1.5 +145",
+            "Fanatics": "+1.5 -180 / -1.5 +145",
+            "FanDuel": "-",
+            "HardRock": "-"
+          }
+        }
+      ],
+      "totals": [
+        {
+          "sport": "NBA",
+          "label": "Indiana Pacers at Washington Wizards",
+          "start": "2026-12-11T00:10:00Z",
+          "books": {
+            "BetMGM": "o232.5 -108 / u232.5 -110",
+            "Caesars": "o233 -110 / u233 -110",
+            "DraftKings": "o232.5 -110 / u232.5 -110",
+            "Fanatics": "o232.5 -110 / u232.5 -110",
+            "FanDuel": "-",
+            "HardRock": "o232.5 -110 / u232.5 -110"
+          }
+        }
+      ]
     }
   }
 }
