@@ -1,119 +1,111 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "source": "ESPN scoreboard at 4:00 AM",
   "passedNote": "Games being played that did not make the picks.",
   "games": [
     {
       "sport": "CBB",
-      "game": "Lamar at Portland",
-      "start": "2026-12-10T21:00:00Z",
-      "location": "Chiles Center, Portland, OR",
-      "awayRecord": "6-3",
-      "homeRecord": "5-5"
+      "game": "Denver at UTSA",
+      "start": "2026-12-11T17:00:00Z",
+      "location": "UTSA Convocation Center, San Antonio, TX",
+      "awayRecord": "2-8",
+      "homeRecord": "4-6"
     },
     {
       "sport": "CBB",
-      "game": "Long Beach State at Illinois State",
-      "start": "2026-12-11T00:00:00Z",
-      "location": "CEFCU Arena, Normal, IL",
-      "awayRecord": "4-6",
-      "homeRecord": "5-5"
+      "game": "Army at Columbia",
+      "start": "2026-12-12T00:00:00Z",
+      "location": "Levien Gymnasium, New York, NY",
+      "awayRecord": "",
+      "homeRecord": ""
+    },
+    {
+      "sport": "CBB",
+      "game": "Tennessee State at Western Illinois",
+      "start": "2026-12-12T00:00:00Z",
+      "location": "Western Hall, Macomb, IL",
+      "awayRecord": "",
+      "homeRecord": ""
+    },
+    {
+      "sport": "CBB",
+      "game": "UNC Greensboro at NC State",
+      "start": "2026-12-12T00:00:00Z",
+      "location": "Reynolds Coliseum, Raleigh, NC",
+      "awayRecord": "",
+      "homeRecord": ""
+    },
+    {
+      "sport": "CBB",
+      "game": "Grand Canyon at Memphis",
+      "start": "2026-12-12T01:00:00Z",
+      "location": "FedExForum, Memphis, TN",
+      "awayRecord": "",
+      "homeRecord": ""
+    },
+    {
+      "sport": "CBB",
+      "game": "Tennessee at Purdue",
+      "start": "2026-12-12T01:00:00Z",
+      "location": "Mackey Arena, West Lafayette, IN",
+      "awayRecord": "8-2",
+      "homeRecord": "5-6"
+    },
+    {
+      "sport": "CBB",
+      "game": "Wyoming at Colorado State",
+      "start": "2026-12-12T01:00:00Z",
+      "location": "Moby Arena, Fort Collins, CO",
+      "awayRecord": "",
+      "homeRecord": ""
+    },
+    {
+      "sport": "CBB",
+      "game": "Wichita State at Kansas State",
+      "start": "2026-12-12T01:30:00Z",
+      "location": "T-Mobile Center, Kansas City, MO",
+      "awayRecord": "",
+      "homeRecord": ""
     },
     {
       "sport": "NBA",
-      "game": "Chicago Bulls at Orlando Magic",
-      "start": "2026-12-11T00:00:00Z",
-      "location": "Kia Center, Orlando, FL",
-      "awayRecord": "8-14",
-      "homeRecord": "11-10"
+      "game": "San Antonio Spurs at Boston Celtics",
+      "start": "2026-12-12T01:10:00Z",
+      "location": "Hinkle Fieldhouse, Indianapolis, IN",
+      "awayRecord": "",
+      "homeRecord": ""
     },
     {
-      "sport": "NBA",
-      "game": "Detroit Pistons at Philadelphia 76ers",
-      "start": "2026-12-11T00:00:00Z",
+      "sport": "NHL",
+      "game": "Calgary Flames at Philadelphia Flyers",
+      "start": "2026-12-12T00:00:00Z",
       "location": "Xfinity Mobile Arena, Philadelphia, PA",
-      "awayRecord": "14-8",
-      "homeRecord": "18-6"
-    },
-    {
-      "sport": "NBA",
-      "game": "Indiana Pacers at Washington Wizards",
-      "start": "2026-12-11T00:00:00Z",
-      "location": "Capital One Arena, Washington, DC",
-      "awayRecord": "9-14",
-      "homeRecord": "8-15"
-    },
-    {
-      "sport": "NBA",
-      "game": "New York Knicks at Charlotte Hornets",
-      "start": "2026-12-11T00:00:00Z",
-      "location": "Spectrum Center, Charlotte, NC",
-      "awayRecord": "12-11",
-      "homeRecord": "5-16"
+      "awayRecord": "14-17-2",
+      "homeRecord": "10-17-6"
     },
     {
       "sport": "NHL",
-      "game": "Anaheim Ducks at Montreal Canadiens",
-      "start": "2026-12-11T00:00:00Z",
-      "location": "Bell Centre, Montreal, QC",
-      "awayRecord": "14-16-2",
-      "homeRecord": "15-12-5"
+      "game": "New York Islanders at Carolina Hurricanes",
+      "start": "2026-12-12T00:00:00Z",
+      "location": "Lenovo Center, Raleigh, NC",
+      "awayRecord": "14-11-6",
+      "homeRecord": "23-4-3"
     },
     {
       "sport": "NHL",
-      "game": "Boston Bruins at Tampa Bay Lightning",
-      "start": "2026-12-11T00:00:00Z",
-      "location": "Benchmark International Arena, Tampa, FL",
-      "awayRecord": "17-11-1",
-      "homeRecord": "17-9-3"
+      "game": "New York Rangers at Detroit Red Wings",
+      "start": "2026-12-12T00:00:00Z",
+      "location": "Little Caesars Arena, Detroit, MI",
+      "awayRecord": "15-14-2",
+      "homeRecord": "10-17-3"
     },
     {
       "sport": "NHL",
-      "game": "Calgary Flames at New York Islanders",
-      "start": "2026-12-11T00:00:00Z",
-      "location": "UBS Arena, Elmont, NY",
-      "awayRecord": "13-17-2",
-      "homeRecord": "14-10-6"
-    },
-    {
-      "sport": "NHL",
-      "game": "Chicago Blackhawks at Winnipeg Jets",
-      "start": "2026-12-11T00:00:00Z",
-      "location": "Canada Life Centre, Winnipeg, MB",
-      "awayRecord": "12-18-2",
-      "homeRecord": "15-13-5"
-    },
-    {
-      "sport": "NHL",
-      "game": "Edmonton Oilers at Buffalo Sabres",
-      "start": "2026-12-11T00:00:00Z",
-      "location": "KeyBank Center, Buffalo, NY",
-      "awayRecord": "22-7-4",
-      "homeRecord": "13-12-5"
-    },
-    {
-      "sport": "NHL",
-      "game": "Minnesota Wild at Columbus Blue Jackets",
-      "start": "2026-12-11T00:00:00Z",
-      "location": "Nationwide Arena, Columbus, OH",
-      "awayRecord": "21-6-6",
-      "homeRecord": "13-14-1"
-    },
-    {
-      "sport": "NHL",
-      "game": "Pittsburgh Penguins at Florida Panthers",
-      "start": "2026-12-11T00:00:00Z",
-      "location": "Amerant Bank Arena, Sunrise, FL",
-      "awayRecord": "12-17-2",
-      "homeRecord": "18-10-3"
-    },
-    {
-      "sport": "NHL",
-      "game": "Vegas Golden Knights at Ottawa Senators",
-      "start": "2026-12-11T00:00:00Z",
-      "location": "Canadian Tire Centre, Ottawa, ON",
-      "awayRecord": "19-7-6",
-      "homeRecord": "21-9-3"
+      "game": "Los Angeles Kings at San Jose Sharks",
+      "start": "2026-12-12T03:00:00Z",
+      "location": "SAP Center at San Jose, San Jose, CA",
+      "awayRecord": "13-13-2",
+      "homeRecord": "14-18-3"
     }
   ],
   "passed": []
