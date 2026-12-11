@@ -1,6 +1,6 @@
 {
   "days": {
-    "2026-12-09": {
+    "2026-12-10": {
       "h2h": [
         {
           "sport": "NHL",
@@ -14,127 +14,74 @@
             "FanDuel": "-",
             "HardRock": "+175 / -225"
           }
-        },
-        {
-          "sport": "NHL",
-          "label": "Toronto Maple Leafs at Dallas Stars",
-          "start": "2026-12-10T00:30:00Z",
-          "books": {
-            "BetMGM": "-",
-            "Caesars": "+162 / -193",
-            "DraftKings": "+164 / -198",
-            "Fanatics": "+155 / -190",
-            "FanDuel": "-",
-            "HardRock": "+150 / -180"
-          }
-        },
-        {
-          "sport": "NHL",
-          "label": "San Jose Sharks at Los Angeles Kings",
-          "start": "2026-12-10T02:30:00Z",
-          "books": {
-            "BetMGM": "-",
-            "Caesars": "+180 / -215",
-            "DraftKings": "+180 / -218",
-            "Fanatics": "+175 / -215",
-            "FanDuel": "-",
-            "HardRock": "+165 / -200"
-          }
         }
       ],
-      "spreads": [
-        {
-          "sport": "NHL",
-          "label": "Detroit Red Wings at New Jersey Devils",
-          "start": "2026-12-10T00:00:00Z",
-          "books": {
-            "BetMGM": "-",
-            "Caesars": "-",
-            "DraftKings": "+1.5 -142 / -1.5 +120",
-            "Fanatics": "+1.5 -140 / -1.5 +115",
-            "FanDuel": "-",
-            "HardRock": "+1.5 -140 / -1.5 +115"
-          }
-        },
-        {
-          "sport": "NHL",
-          "label": "Toronto Maple Leafs at Dallas Stars",
-          "start": "2026-12-10T00:30:00Z",
-          "books": {
-            "BetMGM": "-",
-            "Caesars": "-",
-            "DraftKings": "+1.5 -162 / -1.5 +136",
-            "Fanatics": "+1.5 -165 / -1.5 +135",
-            "FanDuel": "-",
-            "HardRock": "+1.5 -165 / -1.5 +135"
-          }
-        },
-        {
-          "sport": "NHL",
-          "label": "San Jose Sharks at Los Angeles Kings",
-          "start": "2026-12-10T02:30:00Z",
-          "books": {
-            "BetMGM": "-",
-            "Caesars": "-",
-            "DraftKings": "+1.5 -142 / -1.5 +120",
-            "Fanatics": "+1.5 -145 / -1.5 +120",
-            "FanDuel": "-",
-            "HardRock": "+1.5 -145 / -1.5 +120"
-          }
-        }
-      ],
+      "spreads": [],
       "totals": []
     },
-    "2026-12-10": {
+    "2026-12-11": {
       "h2h": [
         {
           "sport": "NBA",
-          "label": "Chicago Bulls at Orlando Magic",
-          "start": "2026-12-11T00:10:00Z",
+          "label": "San Antonio Spurs at Boston Celtics",
+          "start": "2026-12-12T01:10:00Z",
           "books": {
-            "BetMGM": "+270 / -325",
-            "Caesars": "+265 / -335",
-            "DraftKings": "+276 / -344",
-            "Fanatics": "+265 / -340",
-            "FanDuel": "+260 / -320",
-            "HardRock": "+260 / -350"
-          }
-        },
-        {
-          "sport": "NBA",
-          "label": "Detroit Pistons at Philadelphia 76ers",
-          "start": "2026-12-11T00:10:00Z",
-          "books": {
-            "BetMGM": "+170 / -210",
-            "Caesars": "+164 / -197",
-            "DraftKings": "+171 / -205",
-            "Fanatics": "+170 / -205",
-            "FanDuel": "+168 / -200",
-            "HardRock": "+165 / -200"
+            "BetMGM": "-135 / +110",
+            "Caesars": "-137 / +112",
+            "DraftKings": "-130 / +110",
+            "Fanatics": "-140 / +115",
+            "FanDuel": "-136 / +116",
+            "HardRock": "-"
           }
         },
         {
           "sport": "NHL",
-          "label": "Anaheim Ducks at Montreal Canadiens",
-          "start": "2026-12-11T00:08:00Z",
+          "label": "Calgary Flames at Philadelphia Flyers",
+          "start": "2026-12-12T00:00:00Z",
           "books": {
-            "BetMGM": "+135 / -165",
-            "Caesars": "+136 / -162",
-            "DraftKings": "+136 / -162",
-            "Fanatics": "+135 / -165",
+            "BetMGM": "-",
+            "Caesars": "-",
+            "DraftKings": "+154 / -185",
+            "Fanatics": "+150 / -180",
             "FanDuel": "-",
             "HardRock": "-"
           }
         },
         {
           "sport": "NHL",
-          "label": "Boston Bruins at Tampa Bay Lightning",
-          "start": "2026-12-11T00:08:00Z",
+          "label": "New York Islanders at Carolina Hurricanes",
+          "start": "2026-12-12T00:00:00Z",
           "books": {
-            "BetMGM": "+125 / -155",
-            "Caesars": "+130 / -154",
-            "DraftKings": "+130 / -155",
-            "Fanatics": "+130 / -155",
+            "BetMGM": "-",
+            "Caesars": "+305 / -400",
+            "DraftKings": "+310 / -395",
+            "Fanatics": "+310 / -400",
+            "FanDuel": "-",
+            "HardRock": "-"
+          }
+        },
+        {
+          "sport": "NHL",
+          "label": "New York Rangers at Detroit Red Wings",
+          "start": "2026-12-12T00:00:00Z",
+          "books": {
+            "BetMGM": "-",
+            "Caesars": "+101 / -120",
+            "DraftKings": "-102 / -118",
+            "Fanatics": "+100 / -120",
+            "FanDuel": "-",
+            "HardRock": "-"
+          }
+        },
+        {
+          "sport": "NHL",
+          "label": "Los Angeles Kings at San Jose Sharks",
+          "start": "2026-12-12T03:00:00Z",
+          "books": {
+            "BetMGM": "-",
+            "Caesars": "-129 / +109",
+            "DraftKings": "-125 / +105",
+            "Fanatics": "-125 / +105",
             "FanDuel": "-",
             "HardRock": "-"
           }
@@ -143,27 +90,14 @@
       "spreads": [
         {
           "sport": "NBA",
-          "label": "Chicago Bulls at Orlando Magic",
-          "start": "2026-12-11T00:10:00Z",
+          "label": "San Antonio Spurs at Boston Celtics",
+          "start": "2026-12-12T01:10:00Z",
           "books": {
-            "BetMGM": "+7.5 -105 / -7.5 -112",
-            "Caesars": "+7.5 -103 / -7.5 -117",
-            "DraftKings": "+7.5 -104 / -7.5 -116",
-            "Fanatics": "+8 -110 / -8 -110",
-            "FanDuel": "+8.5 -115 / -8.5 -105",
-            "HardRock": "+8.5 -120 / -8.5 +100"
-          }
-        },
-        {
-          "sport": "NHL",
-          "label": "Boston Bruins at Tampa Bay Lightning",
-          "start": "2026-12-11T00:00:00Z",
-          "books": {
-            "BetMGM": "-",
-            "Caesars": "-",
-            "DraftKings": "+1.5 -175 / -1.5 +145",
-            "Fanatics": "+1.5 -180 / -1.5 +145",
-            "FanDuel": "-",
+            "BetMGM": "-1.5 -112 / +1.5 -105",
+            "Caesars": "-1.5 -112 / +1.5 -105",
+            "DraftKings": "-1.5 -110 / +1.5 -110",
+            "Fanatics": "-",
+            "FanDuel": "-1.5 -114 / +1.5 -106",
             "HardRock": "-"
           }
         }
@@ -171,15 +105,28 @@
       "totals": [
         {
           "sport": "NBA",
-          "label": "Indiana Pacers at Washington Wizards",
-          "start": "2026-12-11T00:10:00Z",
+          "label": "San Antonio Spurs at Boston Celtics",
+          "start": "2026-12-12T01:10:00Z",
           "books": {
-            "BetMGM": "o232.5 -108 / u232.5 -110",
-            "Caesars": "o233 -110 / u233 -110",
-            "DraftKings": "o232.5 -110 / u232.5 -110",
-            "Fanatics": "o232.5 -110 / u232.5 -110",
+            "BetMGM": "o211.5 -112 / u211.5 -105",
+            "Caesars": "o211.5 -110 / u211.5 -111",
+            "DraftKings": "o211.5 -110 / u211.5 -110",
+            "Fanatics": "o212 -110 / u212 -110",
             "FanDuel": "-",
-            "HardRock": "o232.5 -110 / u232.5 -110"
+            "HardRock": "-"
+          }
+        },
+        {
+          "sport": "NHL",
+          "label": "Calgary Flames at Philadelphia Flyers",
+          "start": "2026-12-12T00:00:00Z",
+          "books": {
+            "BetMGM": "o6 -105 / u6 -115",
+            "Caesars": "o6 -105 / u6 -117",
+            "DraftKings": "o5.5 -130 / u5.5 +110",
+            "Fanatics": "o5.5 -135 / u5.5 +110",
+            "FanDuel": "o5.5 -130 / u5.5 +106",
+            "HardRock": "o5.5 -140 / u5.5 +115"
           }
         }
       ]
