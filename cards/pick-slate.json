@@ -1,1 +1,296 @@
-PLACEHOLDER_TO_BE_REPLACED
+{
+  "date": "2026-12-12",
+  "source": "ESPN scoreboard, no odds key",
+  "passedNote": "Games being played that did not make the picks.",
+  "games": [],
+  "passed": [
+    {
+      "sport": "CBB",
+      "game": "Cal State Fullerton Titans at BYU Cougars",
+      "start_utc": "2026-12-12T21:30Z",
+      "location": "Marriott Center, Provo, Utah",
+      "away_record": "6-3",
+      "home_record": "8-2"
+    },
+    {
+      "sport": "CBB",
+      "game": "Georgia Tech Yellow Jackets at Florida Gators",
+      "start_utc": "2026-12-12T17:00Z",
+      "location": "Kia Center, Orlando, Florida",
+      "away_record": "7-4",
+      "home_record": "8-2"
+    },
+    {
+      "sport": "CBB",
+      "game": "Kansas Jayhawks at UConn Huskies",
+      "start_utc": "2026-12-13T01:00Z",
+      "location": "M&T Bank Center at Gampel Pavilion, Storrs, Connecticut",
+      "away_record": "9-1",
+      "home_record": "6-3"
+    },
+    {
+      "sport": "CBB",
+      "game": "Louisville Cardinals at Kentucky Wildcats",
+      "start_utc": "2026-12-12T21:00Z",
+      "location": "Rupp Arena, Lexington, Kentucky",
+      "away_record": "7-3",
+      "home_record": "7-3"
+    },
+    {
+      "sport": "CBB",
+      "game": "Merrimack Warriors at Michigan State Spartans",
+      "start_utc": "2026-12-12T19:00Z",
+      "location": "Breslin Center, East Lansing, Michigan",
+      "away_record": "4-7",
+      "home_record": "9-1"
+    },
+    {
+      "sport": "CBB",
+      "game": "Miami Hurricanes at Texas Longhorns",
+      "start_utc": "2026-12-12T22:30Z",
+      "location": "Toyota Center (Houston), Houston, Texas",
+      "away_record": "9-2",
+      "home_record": "10-0"
+    },
+    {
+      "sport": "CBB",
+      "game": "Missouri Tigers at Nebraska Cornhuskers",
+      "start_utc": "2026-12-13T00:00Z",
+      "location": "T-Mobile Center, Kansas City, Missouri",
+      "away_record": "7-3",
+      "home_record": "9-1"
+    },
+    {
+      "sport": "CBB",
+      "game": "Penn State Nittany Lions at Illinois Fighting Illini",
+      "start_utc": "2026-12-12T19:00Z",
+      "location": "State Farm Center, Champaign, Illinois",
+      "away_record": "7-3",
+      "home_record": "9-1"
+    },
+    {
+      "sport": "CBB",
+      "game": "St. John's Red Storm at Alabama Crimson Tide",
+      "start_utc": "2026-12-12T20:30Z",
+      "location": "Legacy Arena at BJCC, Birmingham, Alabama",
+      "away_record": "10-1",
+      "home_record": "6-4"
+    },
+    {
+      "sport": "CBB",
+      "game": "Tennessee Tech Golden Eagles at Arizona Wildcats",
+      "start_utc": "2026-12-12T19:30Z",
+      "location": "McKale Center at ALKEME Arena, Tucson, Arizona",
+      "away_record": "10-2",
+      "home_record": "8-2"
+    },
+    {
+      "sport": "CBB",
+      "game": "UCF Knights at Indiana Hoosiers",
+      "start_utc": "2026-12-12T17:00Z",
+      "location": "Simon Skjodt Assembly Hall, Bloomington, Indiana",
+      "away_record": "7-3",
+      "home_record": "11-0"
+    },
+    {
+      "sport": "CBB",
+      "game": "UL Monroe Warhawks at Ole Miss Rebels",
+      "start_utc": "2026-12-12T19:00Z",
+      "location": "Landers Center, Southaven, Mississippi",
+      "away_record": "2-10",
+      "home_record": "8-1"
+    },
+    {
+      "sport": "CBB",
+      "game": "West Georgia Wolves at Vanderbilt Commodores",
+      "start_utc": "2026-12-12T19:00Z",
+      "location": "Memorial Gymnasium (TN), Nashville, Tennessee",
+      "away_record": "4-6",
+      "home_record": "10-0"
+    },
+    {
+      "sport": "CBB",
+      "game": "Winthrop Eagles at Utah State Aggies",
+      "start_utc": "2026-12-13T03:00Z",
+      "location": "Dee Glen Smith Spectrum, Logan, Utah",
+      "away_record": "3-8",
+      "home_record": "9-1"
+    },
+    {
+      "sport": "CFB",
+      "game": "Navy Midshipmen at Army Black Knights",
+      "start_utc": "2026-12-12T20:00Z",
+      "location": "MetLife Stadium, East Rutherford, New Jersey",
+      "away_record": "5-6",
+      "home_record": "6-5"
+    },
+    {
+      "sport": "NBA",
+      "game": "Atlanta Hawks at Portland Trail Blazers",
+      "start_utc": "2026-12-13T03:00Z",
+      "location": "Moda Center, Portland, Oregon",
+      "away_record": "14-9",
+      "home_record": "15-9"
+    },
+    {
+      "sport": "NBA",
+      "game": "Charlotte Hornets at Washington Wizards",
+      "start_utc": "2026-12-13T00:00Z",
+      "location": "Capital One Arena, Washington, District of Columbia",
+      "away_record": "5-17",
+      "home_record": "9-15"
+    },
+    {
+      "sport": "NBA",
+      "game": "Denver Nuggets at Utah Jazz",
+      "start_utc": "2026-12-13T02:30Z",
+      "location": "Delta Center, Salt Lake City, Utah",
+      "away_record": "12-10",
+      "home_record": "7-18"
+    },
+    {
+      "sport": "NBA",
+      "game": "Golden State Warriors at Cleveland Cavaliers",
+      "start_utc": "2026-12-13T01:00Z",
+      "location": "Rocket Arena, Cleveland, Ohio",
+      "away_record": "13-10",
+      "home_record": "10-14"
+    },
+    {
+      "sport": "NBA",
+      "game": "Milwaukee Bucks at Memphis Grizzlies",
+      "start_utc": "2026-12-12T22:00Z",
+      "location": "FedExForum, Memphis, Tennessee",
+      "away_record": "5-20",
+      "home_record": "16-9"
+    },
+    {
+      "sport": "NBA",
+      "game": "Minnesota Timberwolves at Phoenix Suns",
+      "start_utc": "2026-12-13T02:00Z",
+      "location": "Mortgage Matchup Center, Phoenix, Arizona",
+      "away_record": "18-7",
+      "home_record": "10-13"
+    },
+    {
+      "sport": "NBA",
+      "game": "New York Knicks at Miami Heat",
+      "start_utc": "2026-12-13T01:30Z",
+      "location": "Kaseya Center, Miami, Florida",
+      "away_record": "13-11",
+      "home_record": "15-8"
+    },
+    {
+      "sport": "NBA",
+      "game": "Orlando Magic at Philadelphia 76ers",
+      "start_utc": "2026-12-13T00:30Z",
+      "location": "Xfinity Mobile Arena, Philadelphia, Pennsylvania",
+      "away_record": "11-11",
+      "home_record": "18-7"
+    },
+    {
+      "sport": "NHL",
+      "game": "Anaheim Ducks at Buffalo Sabres",
+      "start_utc": "2026-12-13T00:00Z",
+      "location": "KeyBank Center, Buffalo, New York",
+      "away_record": "15-16-2",
+      "home_record": "13-13-5"
+    },
+    {
+      "sport": "NHL",
+      "game": "Edmonton Oilers at Ottawa Senators",
+      "start_utc": "2026-12-13T00:00Z",
+      "location": "Canadian Tire Centre, Ottawa, Ontario",
+      "away_record": "23-7-4",
+      "home_record": "22-9-3"
+    },
+    {
+      "sport": "NHL",
+      "game": "Florida Panthers at Detroit Red Wings",
+      "start_utc": "2026-12-13T00:00Z",
+      "location": "Little Caesars Arena, Detroit, Michigan",
+      "away_record": "19-10-3",
+      "home_record": "10-17-4"
+    },
+    {
+      "sport": "NHL",
+      "game": "Montreal Canadiens at Columbus Blue Jackets",
+      "start_utc": "2026-12-12T18:00Z",
+      "location": "Nationwide Arena, Columbus, Ohio",
+      "away_record": "15-12-6",
+      "home_record": "14-14-1"
+    },
+    {
+      "sport": "NHL",
+      "game": "Nashville Predators at Seattle Kraken",
+      "start_utc": "2026-12-13T03:00Z",
+      "location": "Climate Pledge Arena, Seattle, Washington",
+      "away_record": "16-9-7",
+      "home_record": "14-13-3"
+    },
+    {
+      "sport": "NHL",
+      "game": "New Jersey Devils at Boston Bruins",
+      "start_utc": "2026-12-12T18:00Z",
+      "location": "TD Garden, Boston, Massachusetts",
+      "away_record": "24-8-0",
+      "home_record": "18-11-1"
+    },
+    {
+      "sport": "NHL",
+      "game": "Pittsburgh Penguins at Tampa Bay Lightning",
+      "start_utc": "2026-12-12T20:30Z",
+      "location": "Benchmark International Arena, Tampa, Florida",
+      "away_record": "12-18-2",
+      "home_record": "17-10-3"
+    },
+    {
+      "sport": "NHL",
+      "game": "St. Louis Blues at Dallas Stars",
+      "start_utc": "2026-12-13T01:00Z",
+      "location": "American Airlines Center, Dallas, Texas",
+      "away_record": "17-12-3",
+      "home_record": "19-9-2"
+    },
+    {
+      "sport": "NHL",
+      "game": "Utah Mammoth at Chicago Blackhawks",
+      "start_utc": "2026-12-13T00:00Z",
+      "location": "United Center, Chicago, Illinois",
+      "away_record": "17-13-3",
+      "home_record": "12-19-2"
+    },
+    {
+      "sport": "NHL",
+      "game": "Vancouver Canucks at Los Angeles Kings",
+      "start_utc": "2026-12-13T03:00Z",
+      "location": "crypto.com Arena, Los Angeles, California",
+      "away_record": "6-26-2",
+      "home_record": "13-14-2"
+    },
+    {
+      "sport": "NHL",
+      "game": "Vegas Golden Knights at Toronto Maple Leafs",
+      "start_utc": "2026-12-13T00:00Z",
+      "location": "Scotiabank Arena, Toronto, Ontario",
+      "away_record": "19-8-6",
+      "home_record": "11-16-5"
+    },
+    {
+      "sport": "NHL",
+      "game": "Washington Capitals at Colorado Avalanche",
+      "start_utc": "2026-12-13T02:00Z",
+      "location": "Ball Arena, Denver, Colorado",
+      "away_record": "16-13-0",
+      "home_record": "20-8-3"
+    },
+    {
+      "sport": "NHL",
+      "game": "Winnipeg Jets at Minnesota Wild",
+      "start_utc": "2026-12-12T20:30Z",
+      "location": "Grand Casino Arena, Saint Paul, Minnesota",
+      "away_record": "16-13-5",
+      "home_record": "21-7-6"
+    }
+  ]
+}
