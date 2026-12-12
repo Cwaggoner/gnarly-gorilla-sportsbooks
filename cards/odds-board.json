@@ -1,24 +1,5 @@
 {
   "days": {
-    "2026-12-10": {
-      "h2h": [
-        {
-          "sport": "NHL",
-          "label": "Detroit Red Wings at New Jersey Devils",
-          "start": "2026-12-10T00:00:00Z",
-          "books": {
-            "BetMGM": "-",
-            "Caesars": "+184 / -225",
-            "DraftKings": "+180 / -218",
-            "Fanatics": "+185 / -225",
-            "FanDuel": "-",
-            "HardRock": "+175 / -225"
-          }
-        }
-      ],
-      "spreads": [],
-      "totals": []
-    },
     "2026-12-11": {
       "h2h": [
         {
@@ -130,6 +111,38 @@
           }
         }
       ]
+    },
+    "2026-12-12": {
+      "h2h": [
+        {
+          "sport": "NBA",
+          "label": "Milwaukee Bucks at Memphis Grizzlies",
+          "start": "2026-12-12T22:10:00Z",
+          "books": {
+            "BetMGM": "+310 / -400",
+            "Caesars": "+290 / -380",
+            "DraftKings": "+306 / -386",
+            "Fanatics": "+310 / -400",
+            "FanDuel": "+295 / -370",
+            "HardRock": "+300 / -375"
+          }
+        },
+        {
+          "sport": "NHL",
+          "label": "Montreal Canadiens at Columbus Blue Jackets",
+          "start": "2026-12-12T18:00:00Z",
+          "books": {
+            "BetMGM": "-",
+            "Caesars": "-121 / +102",
+            "DraftKings": "-120 / +100",
+            "Fanatics": "-120 / +100",
+            "FanDuel": "-",
+            "HardRock": "-"
+          }
+        }
+      ],
+      "spreads": [],
+      "totals": []
     }
   }
 }
