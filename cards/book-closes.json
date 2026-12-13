@@ -1,1 +1,1038 @@
-PLACEHOLDER
+{
+  "days": {
+    "2026-12-12": {
+      "NBA": [
+        {
+          "away": "Milwaukee Bucks",
+          "home": "Memphis Grizzlies",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": 8.5,
+                  "price": -116.0
+                },
+                "home": {
+                  "point": -8.5,
+                  "price": -104.0
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": 262.0
+                },
+                "home": {
+                  "price": -326.0
+                }
+              },
+              "total": {
+                "point": 227.5,
+                "over": -105.0,
+                "under": -115.0
+              }
+            }
+          }
+        },
+        {
+          "away": "Charlotte Hornets",
+          "home": "Washington Wizards",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": -1.5,
+                  "price": -115.0
+                },
+                "home": {
+                  "point": 1.5,
+                  "price": -106.0
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": -125.0
+                },
+                "home": {
+                  "price": 105.0
+                }
+              },
+              "total": {
+                "point": 216.5,
+                "over": -106.0,
+                "under": -114.0
+              }
+            }
+          }
+        },
+        {
+          "away": "Orlando Magic",
+          "home": "Philadelphia 76ers",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": 1.5,
+                  "price": -108.0
+                },
+                "home": {
+                  "point": -1.5,
+                  "price": -112.0
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": 105.0
+                },
+                "home": {
+                  "price": -125.0
+                }
+              },
+              "total": {
+                "point": 211.5,
+                "over": -113.0,
+                "under": -107.0
+              }
+            }
+          }
+        },
+        {
+          "away": "Golden State Warriors",
+          "home": "Cleveland Cavaliers",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": 3.5,
+                  "price": -115.0
+                },
+                "home": {
+                  "point": -3.5,
+                  "price": -105.0
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": 124.0
+                },
+                "home": {
+                  "price": -147.0
+                }
+              },
+              "total": {
+                "point": 235.5,
+                "over": -105.0,
+                "under": -115.0
+              }
+            }
+          }
+        },
+        {
+          "away": "New York Knicks",
+          "home": "Miami Heat",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": 1.5,
+                  "price": -110.0
+                },
+                "home": {
+                  "point": -1.5,
+                  "price": -110.0
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": 101.0
+                },
+                "home": {
+                  "price": -119.0
+                }
+              },
+              "total": {
+                "point": 220.5,
+                "over": -110.0,
+                "under": -110.0
+              }
+            }
+          }
+        },
+        {
+          "away": "Minnesota Timberwolves",
+          "home": "Phoenix Suns",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": -1.5,
+                  "price": -102.0
+                },
+                "home": {
+                  "point": 1.5,
+                  "price": -118.0
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": -111.0
+                },
+                "home": {
+                  "price": -106.0
+                }
+              },
+              "total": {
+                "point": 214.5,
+                "over": -110.0,
+                "under": -110.0
+              }
+            }
+          }
+        },
+        {
+          "away": "Denver Nuggets",
+          "home": "Utah Jazz",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": -5.5,
+                  "price": -116.0
+                },
+                "home": {
+                  "point": 5.5,
+                  "price": -105.0
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": -217.0
+                },
+                "home": {
+                  "price": 180.0
+                }
+              },
+              "total": {
+                "point": 236.5,
+                "over": -112.0,
+                "under": -108.0
+              }
+            }
+          }
+        },
+        {
+          "away": "Atlanta Hawks",
+          "home": "Portland Trail Blazers",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": 1.5,
+                  "price": -112.0
+                },
+                "home": {
+                  "point": -1.5,
+                  "price": -108.0
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": 102.0
+                },
+                "home": {
+                  "price": -121.0
+                }
+              },
+              "total": {
+                "point": 227.5,
+                "over": -110.0,
+                "under": -110.0
+              }
+            }
+          }
+        }
+      ],
+      "NHL": [
+        {
+          "away": "New Jersey Devils",
+          "home": "Boston Bruins",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": -1.5,
+                  "price": 154.0
+                },
+                "home": {
+                  "point": 1.5,
+                  "price": -185.0
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": -162.0
+                },
+                "home": {
+                  "price": 136.0
+                }
+              },
+              "total": {
+                "point": 6.5,
+                "over": 105.0,
+                "under": -125.0
+              }
+            }
+          }
+        },
+        {
+          "away": "Montreal Canadiens",
+          "home": "Columbus Blue Jackets",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": -1.5,
+                  "price": 190.0
+                },
+                "home": {
+                  "point": 1.5,
+                  "price": -230.0
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": -135.0
+                },
+                "home": {
+                  "price": 114.0
+                }
+              },
+              "total": {
+                "point": 6.5,
+                "over": 110.0,
+                "under": -130.0
+              }
+            }
+          }
+        },
+        {
+          "away": "Pittsburgh Penguins",
+          "home": "Tampa Bay Lightning",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": 1.5,
+                  "price": -205.0
+                },
+                "home": {
+                  "point": -1.5,
+                  "price": 170.0
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": 120.0
+                },
+                "home": {
+                  "price": -142.0
+                }
+              },
+              "total": {
+                "point": 6.5,
+                "over": 110.0,
+                "under": -130.0
+              }
+            }
+          }
+        },
+        {
+          "away": "Winnipeg Jets",
+          "home": "Minnesota Wild",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": 1.5,
+                  "price": -155.0
+                },
+                "home": {
+                  "point": -1.5,
+                  "price": 130.0
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": 154.0
+                },
+                "home": {
+                  "price": -185.0
+                }
+              },
+              "total": {
+                "point": 6.5,
+                "over": 110.0,
+                "under": -130.0
+              }
+            }
+          }
+        },
+        {
+          "away": "Anaheim Ducks",
+          "home": "Buffalo Sabres",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": 1.5,
+                  "price": -218.0
+                },
+                "home": {
+                  "point": -1.5,
+                  "price": 180.0
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": 110.0
+                },
+                "home": {
+                  "price": -130.0
+                }
+              },
+              "total": {
+                "point": 6.5,
+                "over": -155.0,
+                "under": 130.0
+              }
+            }
+          }
+        },
+        {
+          "away": "Vegas Golden Knights",
+          "home": "Toronto Maple Leafs",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": -1.5,
+                  "price": 180.0
+                },
+                "home": {
+                  "point": 1.5,
+                  "price": -218.0
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": -135.0
+                },
+                "home": {
+                  "price": 114.0
+                }
+              },
+              "total": {
+                "point": 6.5,
+                "over": 110.0,
+                "under": -130.0
+              }
+            }
+          }
+        },
+        {
+          "away": "Edmonton Oilers",
+          "home": "Ottawa Senators",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": 1.5,
+                  "price": -218.0
+                },
+                "home": {
+                  "point": -1.5,
+                  "price": 180.0
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": 124.0
+                },
+                "home": {
+                  "price": -148.0
+                }
+              },
+              "total": {
+                "point": 5.5,
+                "over": -102.0,
+                "under": -118.0
+              }
+            }
+          }
+        },
+        {
+          "away": "Florida Panthers",
+          "home": "Detroit Red Wings",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": -1.5,
+                  "price": 136.0
+                },
+                "home": {
+                  "point": 1.5,
+                  "price": -162.0
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": -180.0
+                },
+                "home": {
+                  "price": 150.0
+                }
+              },
+              "total": {
+                "point": 5.5,
+                "over": -130.0,
+                "under": 110.0
+              }
+            }
+          }
+        },
+        {
+          "away": "Utah Mammoth",
+          "home": "Chicago Blackhawks",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": -1.5,
+                  "price": 120.0
+                },
+                "home": {
+                  "point": 1.5,
+                  "price": -142.0
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": -218.0
+                },
+                "home": {
+                  "price": 180.0
+                }
+              },
+              "total": {
+                "point": 6.5,
+                "over": 100.0,
+                "under": -120.0
+              }
+            }
+          }
+        },
+        {
+          "away": "St. Louis Blues",
+          "home": "Dallas Stars",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": 1.5,
+                  "price": -166.0
+                },
+                "home": {
+                  "point": -1.5,
+                  "price": 140.0
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": 160.0
+                },
+                "home": {
+                  "price": -192.0
+                }
+              },
+              "total": {
+                "point": 5.5,
+                "over": -115.0,
+                "under": -105.0
+              }
+            }
+          }
+        },
+        {
+          "away": "Washington Capitals",
+          "home": "Colorado Avalanche",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": 1.5,
+                  "price": -205.0
+                },
+                "home": {
+                  "point": -1.5,
+                  "price": 170.0
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": 114.0
+                },
+                "home": {
+                  "price": -135.0
+                }
+              },
+              "total": {
+                "point": 6.5,
+                "over": -135.0,
+                "under": 114.0
+              }
+            }
+          }
+        },
+        {
+          "away": "Vancouver Canucks",
+          "home": "Los Angeles Kings",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": 1.5,
+                  "price": -115.0
+                },
+                "home": {
+                  "point": -1.5,
+                  "price": -105.0
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": 210.0
+                },
+                "home": {
+                  "price": -258.0
+                }
+              },
+              "total": {
+                "point": 6.5,
+                "over": -102.0,
+                "under": -118.0
+              }
+            }
+          }
+        },
+        {
+          "away": "Nashville Predators",
+          "home": "Seattle Kraken",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": -1.5,
+                  "price": 130.0
+                },
+                "home": {
+                  "point": 1.5,
+                  "price": -155.0
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": -198.0
+                },
+                "home": {
+                  "price": 164.0
+                }
+              },
+              "total": {
+                "point": 6.5,
+                "over": -110.0,
+                "under": -110.0
+              }
+            }
+          }
+        }
+      ],
+      "CFB": [
+        {
+          "away": "Prairie View A&M Panthers",
+          "home": "South Carolina State Bulldogs",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": 7.0,
+                  "price": -116.0
+                },
+                "home": {
+                  "point": -7.0,
+                  "price": -107.0
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": 207.0
+                },
+                "home": {
+                  "price": -267.0
+                }
+              },
+              "total": {
+                "point": 52.5,
+                "over": -105.0,
+                "under": -118.0
+              }
+            }
+          }
+        }
+      ],
+      "CBB": [
+        {
+          "away": "Penn State Nittany Lions",
+          "home": "Illinois Fighting Illini",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": 27.5,
+                  "price": -106.0
+                },
+                "home": {
+                  "point": -27.5,
+                  "price": -114.0
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": 3600.0
+                },
+                "home": {
+                  "price": -10000.0
+                }
+              },
+              "total": {
+                "point": 176.5,
+                "over": -114.0,
+                "under": -106.0
+              }
+            }
+          }
+        },
+        {
+          "away": "Miami Hurricanes",
+          "home": "Texas Longhorns",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": -1.5,
+                  "price": 107.0
+                },
+                "home": {
+                  "point": 1.5,
+                  "price": -130.0
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": -113.0
+                },
+                "home": {
+                  "price": -107.0
+                }
+              },
+              "total": {
+                "point": 153.5,
+                "over": -109.0,
+                "under": -111.0
+              }
+            }
+          }
+        },
+        {
+          "away": "Merrimack Warriors",
+          "home": "Michigan State Spartans",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": 28.5,
+                  "price": -111.0
+                },
+                "home": {
+                  "point": -28.5,
+                  "price": -108.0
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": 2700.0
+                },
+                "home": {
+                  "price": -7800.0
+                }
+              },
+              "total": {
+                "point": 134.5,
+                "over": -109.0,
+                "under": -111.0
+              }
+            }
+          }
+        },
+        {
+          "away": "Kansas Jayhawks",
+          "home": "UConn Huskies",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": 5.5,
+                  "price": -117.0
+                },
+                "home": {
+                  "point": -5.5,
+                  "price": -103.0
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": 180.0
+                },
+                "home": {
+                  "price": -220.0
+                }
+              },
+              "total": {
+                "point": 147.5,
+                "over": -114.0,
+                "under": -106.0
+              }
+            }
+          }
+        },
+        {
+          "away": "St. John's Red Storm",
+          "home": "Alabama Crimson Tide",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": -3.5,
+                  "price": -103.0
+                },
+                "home": {
+                  "point": 3.5,
+                  "price": -118.0
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": -164.0
+                },
+                "home": {
+                  "price": 136.0
+                }
+              },
+              "total": {
+                "point": 176.5,
+                "over": -109.0,
+                "under": -111.0
+              }
+            }
+          }
+        },
+        {
+          "away": "Georgia Tech Yellow Jackets",
+          "home": "Florida Gators",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": 24.5,
+                  "price": -106.0
+                },
+                "home": {
+                  "point": -24.5,
+                  "price": -114.0
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": 2000.0
+                },
+                "home": {
+                  "price": -4600.0
+                }
+              },
+              "total": {
+                "point": 156.5,
+                "over": -110.0,
+                "under": -110.0
+              }
+            }
+          }
+        },
+        {
+          "away": "Tennessee Tech Golden Eagles",
+          "home": "Arizona Wildcats",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": 22.5,
+                  "price": -105.0
+                },
+                "home": {
+                  "point": -22.5,
+                  "price": -115.0
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": 2200.0
+                },
+                "home": {
+                  "price": -5300.0
+                }
+              },
+              "total": {
+                "point": 175.5,
+                "over": -108.0,
+                "under": -111.0
+              }
+            }
+          }
+        },
+        {
+          "away": "UCF Knights",
+          "home": "Indiana Hoosiers",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": 13.5,
+                  "price": -102.0
+                },
+                "home": {
+                  "point": -13.5,
+                  "price": -118.0
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": 750.0
+                },
+                "home": {
+                  "price": -1100.0
+                }
+              },
+              "total": {
+                "point": 157.5,
+                "over": -110.0,
+                "under": -110.0
+              }
+            }
+          }
+        },
+        {
+          "away": "Louisville Cardinals",
+          "home": "Kentucky Wildcats",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": -3.5,
+                  "price": -112.0
+                },
+                "home": {
+                  "point": 3.5,
+                  "price": -108.0
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": -167.0
+                },
+                "home": {
+                  "price": 138.0
+                }
+              },
+              "total": {
+                "point": 153.5,
+                "over": -109.0,
+                "under": -111.0
+              }
+            }
+          }
+        },
+        {
+          "away": "Cal State Fullerton Titans",
+          "home": "BYU Cougars",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": 22.5,
+                  "price": -111.0
+                },
+                "home": {
+                  "point": -22.5,
+                  "price": -109.0
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": 1920.0
+                },
+                "home": {
+                  "price": -4000.0
+                }
+              },
+              "total": {
+                "point": 173.5,
+                "over": -108.0,
+                "under": -111.0
+              }
+            }
+          }
+        },
+        {
+          "away": "Missouri Tigers",
+          "home": "Nebraska Cornhuskers",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": 4.5,
+                  "price": -106.0
+                },
+                "home": {
+                  "point": -4.5,
+                  "price": -114.0
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": 172.0
+                },
+                "home": {
+                  "price": -210.0
+                }
+              },
+              "total": {
+                "point": 147.5,
+                "over": -113.0,
+                "under": -107.0
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "source": "ESPN DraftKings close"
+}
