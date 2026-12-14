@@ -1,1 +1,228 @@
-PLACEHOLDER_WILL_REPLACE
+{
+  "days": {
+    "2026-12-13": {
+      "h2h": [
+        {
+          "sport": "NBA",
+          "label": "Boston Celtics at Brooklyn Nets",
+          "start": "2026-12-13T20:10:00Z",
+          "books": {
+            "BetMGM": "-350 / +275",
+            "Caesars": "-345 / +270",
+            "DraftKings": "-337 / +271",
+            "Fanatics": "-330 / +260",
+            "FanDuel": "-340 / +275",
+            "HardRock": "-375 / +275"
+          }
+        },
+        {
+          "sport": "NBA",
+          "label": "Toronto Raptors at Oklahoma City Thunder",
+          "start": "2026-12-13T20:40:00Z",
+          "books": {
+            "BetMGM": "-190 / +155",
+            "Caesars": "-182 / +154",
+            "DraftKings": "-195 / +163",
+            "Fanatics": "-180 / +150",
+            "FanDuel": "-174 / +144",
+            "HardRock": "-190 / +155"
+          }
+        },
+        {
+          "sport": "NHL",
+          "label": "Boston Bruins at Carolina Hurricanes",
+          "start": "2026-12-13T18:10:00Z",
+          "books": {
+            "BetMGM": "-400 / +310",
+            "Caesars": "-375 / +290",
+            "DraftKings": "-360 / +285",
+            "Fanatics": "-375 / +290",
+            "FanDuel": "-385 / +300",
+            "HardRock": "-"
+          }
+        }
+      ],
+      "spreads": [
+        {
+          "sport": "NFL",
+          "label": "Atlanta Falcons at Cleveland Browns",
+          "start": "2026-12-13T18:01:00Z",
+          "books": {
+            "BetMGM": "+3 -102 / -3.5 -102",
+            "Caesars": "+3 -105 / -3 -115",
+            "DraftKings": "+3 -101 / -3 -119",
+            "Fanatics": "+3 -105 / -3 -115",
+            "FanDuel": "+3.5 -120 / -3.5 +100",
+            "HardRock": "+3.5 -120 / -3.5 +100"
+          }
+        }
+      ],
+      "totals": [
+        {
+          "sport": "NBA",
+          "label": "Boston Celtics at Brooklyn Nets",
+          "start": "2026-12-13T20:10:00Z",
+          "books": {
+            "BetMGM": "-",
+            "Caesars": "o211.5 -105 / u211.5 -114",
+            "DraftKings": "o211.5 -110 / u211.5 -110",
+            "Fanatics": "o211.5 -110 / u211.5 -110",
+            "FanDuel": "o210.5 -110 / u210.5 -110",
+            "HardRock": "-"
+          }
+        },
+        {
+          "sport": "NHL",
+          "label": "Boston Bruins at Carolina Hurricanes",
+          "start": "2026-12-13T18:10:00Z",
+          "books": {
+            "BetMGM": "o6.5 -102 / u6.5 -118",
+            "Caesars": "o6.5 +100 / u6.5 -122",
+            "DraftKings": "o6.5 +102 / u6.5 -122",
+            "Fanatics": "o6.5 +100 / u6.5 -120",
+            "FanDuel": "o6.5 -102 / u6.5 -120",
+            "HardRock": "o6.5 +100 / u6.5 -120"
+          }
+        }
+      ]
+    },
+    "2026-12-14": {
+      "h2h": [
+        {
+          "sport": "NBA",
+          "label": "Brooklyn Nets at Detroit Pistons",
+          "start": "2026-12-15T00:10:00Z",
+          "books": {
+            "BetMGM": "+260 / -325",
+            "Caesars": "+260 / -325",
+            "DraftKings": "+262 / -325",
+            "Fanatics": "+260 / -330",
+            "FanDuel": "+245 / -300",
+            "HardRock": "+250 / -300"
+          }
+        },
+        {
+          "sport": "NFL",
+          "label": "Pittsburgh Steelers at Jacksonville Jaguars",
+          "start": "2026-12-15T01:16:00Z",
+          "books": {
+            "BetMGM": "+230 / -285",
+            "Caesars": "+230 / -290",
+            "DraftKings": "+229 / -280",
+            "Fanatics": "-",
+            "FanDuel": "+235 / -290",
+            "HardRock": "+230 / -300"
+          }
+        },
+        {
+          "sport": "NHL",
+          "label": "Buffalo Sabres at Ottawa Senators",
+          "start": "2026-12-14T19:00:00Z",
+          "books": {
+            "BetMGM": "+145 / -175",
+            "Caesars": "+147 / -173",
+            "DraftKings": "+145 / -175",
+            "Fanatics": "+150 / -180",
+            "FanDuel": "+150 / -182",
+            "HardRock": "+140 / -170"
+          }
+        },
+        {
+          "sport": "CBB",
+          "label": "Queens University at Sacred Heart",
+          "start": "2026-12-14T16:00:00Z",
+          "books": {
+            "BetMGM": "-225 / +185",
+            "Caesars": "-225 / +185",
+            "DraftKings": "-225 / +184",
+            "Fanatics": "-235 / +190",
+            "FanDuel": "-225 / +188",
+            "HardRock": "-250 / +200"
+          }
+        }
+      ],
+      "spreads": [
+        {
+          "sport": "NFL",
+          "label": "Pittsburgh Steelers at Jacksonville Jaguars",
+          "start": "2026-12-15T01:16:00Z",
+          "books": {
+            "BetMGM": "+5 +100 / -6.5 -108",
+            "Caesars": "+6 -107 / -6 -113",
+            "DraftKings": "+6 +100 / -6.5 -105",
+            "Fanatics": "-",
+            "FanDuel": "+6.5 -115 / -6.5 -105",
+            "HardRock": "+6.5 -105 / -6.5 -115"
+          }
+        },
+        {
+          "sport": "NHL",
+          "label": "Buffalo Sabres at Ottawa Senators",
+          "start": "2026-12-14T19:00:00Z",
+          "books": {
+            "BetMGM": "+1.5 -175 / -1.5 +145",
+            "Caesars": "-",
+            "DraftKings": "+1.5 -175 / -1.5 +145",
+            "Fanatics": "+1.5 -170 / -1.5 +140",
+            "FanDuel": "+1.5 -176 / -1.5 +142",
+            "HardRock": "+1.5 -165 / -1.5 +130"
+          }
+        }
+      ],
+      "totals": [
+        {
+          "sport": "NBA",
+          "label": "Brooklyn Nets at Detroit Pistons",
+          "start": "2026-12-15T00:10:00Z",
+          "books": {
+            "BetMGM": "o211.5 -120 / u211.5 +100",
+            "Caesars": "o212.5 -107 / u212.5 -113",
+            "DraftKings": "o213.5 -107 / u213.5 -113",
+            "Fanatics": "o212.5 -110 / u212.5 -110",
+            "FanDuel": "o211.5 -115 / u211.5 -105",
+            "HardRock": "o212.5 -110 / u212.5 -110"
+          }
+        },
+        {
+          "sport": "NFL",
+          "label": "Pittsburgh Steelers at Jacksonville Jaguars",
+          "start": "2026-12-15T01:16:00Z",
+          "books": {
+            "BetMGM": "o37.5 -108 / u37.5 -110",
+            "Caesars": "o37.5 -110 / u37.5 -109",
+            "DraftKings": "o37.5 -107 / u37.5 -113",
+            "Fanatics": "-",
+            "FanDuel": "o37.5 -110 / u37.5 -110",
+            "HardRock": "o37.5 -110 / u37.5 -110"
+          }
+        },
+        {
+          "sport": "NHL",
+          "label": "Buffalo Sabres at Ottawa Senators",
+          "start": "2026-12-14T19:00:00Z",
+          "books": {
+            "BetMGM": "o6 -110 / u6 -110",
+            "Caesars": "o6 -109 / u6 -108",
+            "DraftKings": "o5.5 -135 / u5.5 +114",
+            "Fanatics": "o6.5 +115 / u6.5 -140",
+            "FanDuel": "o5.5 -142 / u5.5 +116",
+            "HardRock": "o6.5 +115 / u6.5 -145"
+          }
+        },
+        {
+          "sport": "CBB",
+          "label": "Queens University at Sacred Heart",
+          "start": "2026-12-14T16:00:00Z",
+          "books": {
+            "BetMGM": "o167.5 -105 / u167.5 -115",
+            "Caesars": "o167.5 -110 / u167.5 -110",
+            "DraftKings": "o167.5 -108 / u167.5 -112",
+            "Fanatics": "o167 -110 / u167 -110",
+            "FanDuel": "o167.5 -105 / u167.5 -115",
+            "HardRock": "o166.5 -115 / u166.5 -105"
+          }
+        }
+      ]
+    }
+  }
+}
