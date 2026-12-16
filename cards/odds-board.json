@@ -1,1 +1,121 @@
-PLACEHOLDER_WILL_REPLACE
+{
+  "days": {
+    "2026-12-15": {
+      "h2h": [],
+      "spreads": [],
+      "totals": []
+    },
+    "2026-12-16": {
+      "h2h": [
+        {
+          "sport": "CFB",
+          "label": "South Alabama at Fresno State",
+          "start": "2026-12-17T00:30:00Z",
+          "books": {
+            "BetMGM": "+150/-185",
+            "Caesars": "+158/-190",
+            "DraftKings": "+160/-192",
+            "Fanatics": "+155/-190",
+            "FanDuel": "+150/-182",
+            "HardRock": "+165/-210"
+          }
+        },
+        {
+          "sport": "NBA",
+          "label": "Cleveland Cavaliers at Orlando Magic",
+          "start": "2026-12-17T00:10:00Z",
+          "books": {
+            "BetMGM": "+130/-160",
+            "Caesars": "+130/-154",
+            "DraftKings": "+135/-161",
+            "Fanatics": "+135/-165",
+            "FanDuel": "+132/-156",
+            "HardRock": "+135/-155"
+          }
+        },
+        {
+          "sport": "NBA",
+          "label": "Washington Wizards at Boston Celtics",
+          "start": "2026-12-17T00:10:00Z",
+          "books": {
+            "BetMGM": "+450/-625",
+            "Caesars": "+440/-625",
+            "DraftKings": "+447/-610",
+            "Fanatics": "+430/-600",
+            "FanDuel": "+430/-590",
+            "HardRock": "+450/-650"
+          }
+        },
+        {
+          "sport": "NHL",
+          "label": "New York Rangers at Philadelphia Flyers",
+          "start": "2026-12-17T00:30:00Z",
+          "books": {
+            "BetMGM": "+125/-150",
+            "Caesars": "+125/-148",
+            "DraftKings": "+124/-148",
+            "Fanatics": "+125/-150",
+            "FanDuel": "+126/-152",
+            "HardRock": "-"
+          }
+        }
+      ],
+      "spreads": [
+        {
+          "sport": "NBA",
+          "label": "Cleveland Cavaliers at Orlando Magic",
+          "start": "2026-12-17T00:10:00Z",
+          "books": {
+            "BetMGM": "+3.5 -105 / -3.5 -115",
+            "Caesars": "+3.5 -114 / -3.5 -106",
+            "DraftKings": "+3.5 -105 / -3.5 -105",
+            "Fanatics": "+3.5 -110 / -3.5 -110",
+            "FanDuel": "+2.5 -106 / -2.5 -114",
+            "HardRock": "+3.5 -115 / -3.5 -105"
+          }
+        },
+        {
+          "sport": "NHL",
+          "label": "New York Rangers at Philadelphia Flyers",
+          "start": "2026-12-17T00:30:00Z",
+          "books": {
+            "BetMGM": "+1.5 -130 / -1.5 +105",
+            "Caesars": "-",
+            "DraftKings": "+1.5 -130 / -1.5 +110",
+            "Fanatics": "+1.5 -125 / -1.5 +105",
+            "FanDuel": "+1.5 -132 / -1.5 +108",
+            "HardRock": "+1.5 -130 / -1.5 +105"
+          }
+        }
+      ],
+      "totals": [
+        {
+          "sport": "NBA",
+          "label": "Cleveland Cavaliers at Orlando Magic",
+          "start": "2026-12-17T00:10:00Z",
+          "books": {
+            "BetMGM": "o217.5 -108 / u217.5 -110",
+            "Caesars": "o217.5 -109 / u217.5 -109",
+            "DraftKings": "o217.5 -105 / u217.5 -115",
+            "Fanatics": "o217 -110 / u217 -110",
+            "FanDuel": "o218.5 -106 / u218.5 -114",
+            "HardRock": "-"
+          }
+        },
+        {
+          "sport": "NHL",
+          "label": "New York Rangers at Philadelphia Flyers",
+          "start": "2026-12-17T00:30:00Z",
+          "books": {
+            "BetMGM": "o6 -110 / u6 -110",
+            "Caesars": "o6 -107 / u6 -110",
+            "DraftKings": "o5.5 -135 / u5.5 +114",
+            "Fanatics": "o5.5 -135 / u5.5 +110",
+            "FanDuel": "o5.5 -134 / u5.5 +110",
+            "HardRock": "o5.5 -135 / u5.5 +110"
+          }
+        }
+      ]
+    }
+  }
+}
