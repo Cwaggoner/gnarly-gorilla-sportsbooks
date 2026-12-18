@@ -62,35 +62,19 @@
     },
     {
       "sport": "NBA",
-      "game": "Atlanta Hawks at Philadelphia 76ers",
-      "startTimeUTC": "2026-12-19T00:00Z",
-      "location": "Xfinity Mobile Arena, Philadelphia, Pennsylvania",
-      "awayRecord": "15-13",
-      "homeRecord": "14-12"
+      "game": "Chicago Bulls at San Antonio Spurs",
+      "startTimeUTC": "2026-12-19T01:00Z",
+      "location": "Frost Bank Center, San Antonio, Texas",
+      "awayRecord": "11-15",
+      "homeRecord": "23-5"
     },
     {
       "sport": "NBA",
-      "game": "Boston Celtics at New York Knicks",
+      "game": "Cleveland Cavaliers at Detroit Pistons",
       "startTimeUTC": "2026-12-19T00:30Z",
-      "location": "Madison Square Garden, New York, New York",
-      "awayRecord": "18-9",
-      "homeRecord": "16-11"
-    },
-    {
-      "sport": "NBA",
-      "game": "Charlotte Hornets at Chicago Bulls",
-      "startTimeUTC": "2026-12-18T20:00Z",
-      "location": "United Center, Chicago, Illinois",
-      "awayRecord": "8-20",
-      "homeRecord": "11-15"
-    },
-    {
-      "sport": "NBA",
-      "game": "Cleveland Cavaliers at Miami Heat",
-      "startTimeUTC": "2026-12-19T00:00Z",
-      "location": "Kaseya Center, Miami, Florida",
-      "awayRecord": "14-12",
-      "homeRecord": "15-13"
+      "location": "Little Caesars Arena, Detroit, Michigan",
+      "awayRecord": "11-16",
+      "homeRecord": "15-11"
     },
     {
       "sport": "NBA",
@@ -110,11 +94,11 @@
     },
     {
       "sport": "NBA",
-      "game": "Detroit Pistons at Brooklyn Nets",
-      "startTimeUTC": "2026-12-19T00:30Z",
-      "location": "Barclays Center, Brooklyn, New York",
-      "awayRecord": "20-5",
-      "homeRecord": "9-18"
+      "game": "Indiana Pacers at Miami Heat",
+      "startTimeUTC": "2026-12-19T00:00Z",
+      "location": "Kaseya Center, Miami, Florida",
+      "awayRecord": "6-21",
+      "homeRecord": "15-13"
     },
     {
       "sport": "NBA",
@@ -134,11 +118,19 @@
     },
     {
       "sport": "NBA",
-      "game": "Milwaukee Bucks at Indiana Pacers",
-      "startTimeUTC": "2026-12-19T00:00Z",
-      "location": "Gainbridge Fieldhouse, Indianapolis, Indiana",
+      "game": "Milwaukee Bucks at New York Knicks",
+      "startTimeUTC": "2026-12-19T00:30Z",
+      "location": "Madison Square Garden, New York, New York",
       "awayRecord": "12-15",
-      "homeRecord": "6-21"
+      "homeRecord": "16-11"
+    },
+    {
+      "sport": "NBA",
+      "game": "New Orleans Pelicans at Oklahoma City Thunder",
+      "startTimeUTC": "2026-12-19T01:00Z",
+      "location": "Paycom Center, Oklahoma City, Oklahoma",
+      "awayRecord": "8-20",
+      "homeRecord": "25-3"
     },
     {
       "sport": "NBA",
@@ -150,26 +142,10 @@
     },
     {
       "sport": "NBA",
-      "game": "Phoenix Suns at Oklahoma City Thunder",
-      "startTimeUTC": "2026-12-19T01:00Z",
-      "location": "Paycom Center, Oklahoma City, Oklahoma",
-      "awayRecord": "14-12",
-      "homeRecord": "25-3"
-    },
-    {
-      "sport": "NBA",
-      "game": "Sacramento Kings at Memphis Grizzlies",
-      "startTimeUTC": "2026-12-19T01:00Z",
-      "location": "FedExForum, Memphis, Tennessee",
-      "awayRecord": "8-19",
-      "homeRecord": "13-14"
-    },
-    {
-      "sport": "NBA",
-      "game": "San Antonio Spurs at Minnesota Timberwolves",
+      "game": "Phoenix Suns at Minnesota Timberwolves",
       "startTimeUTC": "2026-12-19T01:00Z",
       "location": "Target Center, Minneapolis, Minnesota",
-      "awayRecord": "23-5",
+      "awayRecord": "14-12",
       "homeRecord": "18-8"
     },
     {
