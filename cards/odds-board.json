@@ -1,143 +1,5 @@
 {
   "days": {
-    "2026-12-18": {
-      "h2h": [
-        {
-          "sport": "NBA",
-          "label": "Golden State Warriors at Toronto Raptors",
-          "start": "2026-12-19T00:10:00Z",
-          "books": {
-            "BetMGM": "-105/-112",
-            "Caesars": "-103/-115",
-            "DraftKings": "-105/-112",
-            "Fanatics": "-105/-115",
-            "FanDuel": "-108/-108",
-            "HardRock": "-105/-115"
-          }
-        },
-        {
-          "sport": "NBA",
-          "label": "Los Angeles Clippers at Miami Heat",
-          "start": "2026-12-19T00:10:00Z",
-          "books": {
-            "BetMGM": "+360/-475",
-            "Caesars": "+360/-460",
-            "DraftKings": "+339/-435",
-            "Fanatics": "+340/-450",
-            "FanDuel": "+370/-480",
-            "HardRock": "+350/-475"
-          }
-        },
-        {
-          "sport": "CFB",
-          "label": "Connecticut at Florida Atlantic",
-          "start": "2026-12-18T16:00:00Z",
-          "books": {
-            "BetMGM": "-125/+105",
-            "Caesars": "-125/+106",
-            "DraftKings": "-125/+105",
-            "Fanatics": "-125/+105",
-            "FanDuel": "-126/+105",
-            "HardRock": "-125/+100"
-          }
-        },
-        {
-          "sport": "NHL",
-          "label": "Chicago Blackhawks at Ottawa Senators",
-          "start": "2026-12-18T18:00:00Z",
-          "books": {
-            "BetMGM": "+280/-350",
-            "Caesars": "+275/-345",
-            "DraftKings": "+280/-355",
-            "Fanatics": "+275/-350",
-            "FanDuel": "+270/-345",
-            "HardRock": "+260/-350"
-          }
-        }
-      ],
-      "spreads": [
-        {
-          "sport": "NBA",
-          "label": "Golden State Warriors at Toronto Raptors",
-          "start": "2026-12-19T00:10:00Z",
-          "books": {
-            "BetMGM": "+0.5 -105 / -0.5 -112",
-            "Caesars": "+1 -109 / -1 -109",
-            "DraftKings": "+1.5 -116 / -1.5 -104",
-            "Fanatics": "+1 -110 / -1 -110",
-            "FanDuel": "+1.5 -118 / -1.5 -104",
-            "HardRock": "+1.5 -115 / -1.5 -105"
-          }
-        },
-        {
-          "sport": "CFB",
-          "label": "Connecticut at Florida Atlantic",
-          "start": "2026-12-18T16:00:00Z",
-          "books": {
-            "BetMGM": "-3 +105 / +1.5 +105",
-            "Caesars": "-2.5 -109 / +2.5 -110",
-            "DraftKings": "-2.5 -108 / +2.5 -112",
-            "Fanatics": "-2.5 -110 / +2.5 -110",
-            "FanDuel": "-2.5 -104 / +2.5 -116",
-            "HardRock": "-2.5 -110 / +2.5 -110"
-          }
-        },
-        {
-          "sport": "NHL",
-          "label": "Chicago Blackhawks at Ottawa Senators",
-          "start": "2026-12-18T18:00:00Z",
-          "books": {
-            "BetMGM": "-",
-            "Caesars": "-",
-            "DraftKings": "+1.5 +110 / -1.5 -130",
-            "Fanatics": "+1.5 +110 / -1.5 -135",
-            "FanDuel": "-",
-            "HardRock": "-"
-          }
-        }
-      ],
-      "totals": [
-        {
-          "sport": "NBA",
-          "label": "Golden State Warriors at Toronto Raptors",
-          "start": "2026-12-19T00:10:00Z",
-          "books": {
-            "BetMGM": "o222.5 -112 / u222.5 -105",
-            "Caesars": "o223.5 -106 / u223.5 -114",
-            "DraftKings": "o223.5 -105 / u223.5 -115",
-            "Fanatics": "o223 -110 / u223 -110",
-            "FanDuel": "o223.5 -106 / u223.5 -114",
-            "HardRock": "o222.5 -110 / u222.5 -110"
-          }
-        },
-        {
-          "sport": "CFB",
-          "label": "Connecticut at Florida Atlantic",
-          "start": "2026-12-18T16:00:00Z",
-          "books": {
-            "BetMGM": "o68.5 -110 / u68.5 -108",
-            "Caesars": "o68.5 -107 / u68.5 -113",
-            "DraftKings": "o68.5 -108 / u68.5 -112",
-            "Fanatics": "o68.5 -110 / u68.5 -110",
-            "FanDuel": "o68.5 -110 / u68.5 -110",
-            "HardRock": "o68.5 -105 / u68.5 -115"
-          }
-        },
-        {
-          "sport": "NHL",
-          "label": "Chicago Blackhawks at Ottawa Senators",
-          "start": "2026-12-18T18:00:00Z",
-          "books": {
-            "BetMGM": "o5.5 -115 / u5.5 -105",
-            "Caesars": "o5.5 -115 / u5.5 -103",
-            "DraftKings": "o5.5 -115 / u5.5 -105",
-            "Fanatics": "o5.5 -115 / u5.5 -105",
-            "FanDuel": "o5.5 -110 / u5.5 -110",
-            "HardRock": "o5.5 -115 / u5.5 -105"
-          }
-        }
-      ]
-    },
     "2026-12-19": {
       "h2h": [
         {
@@ -272,6 +134,79 @@
             "Fanatics": "o6.5 -105 / u6.5 -115",
             "FanDuel": "o6.5 -105 / u6.5 -115",
             "HardRock": "o6.5 +100 / u6.5 -125"
+          }
+        }
+      ]
+    },
+    "2026-12-20": {
+      "h2h": [
+        {
+          "sport": "NBA",
+          "label": "Washington Wizards at Brooklyn Nets",
+          "start": "2026-12-20T20:10:00Z",
+          "books": {
+            "BetMGM": "+130/-160",
+            "Caesars": "+128/-152",
+            "DraftKings": "+129/-154",
+            "Fanatics": "+130/-155",
+            "FanDuel": "+124/-146",
+            "HardRock": "+130/-155"
+          }
+        },
+        {
+          "sport": "NFL",
+          "label": "Atlanta Falcons at Washington Commanders",
+          "start": "2026-12-20T18:01:00Z",
+          "books": {
+            "BetMGM": "+210/-250",
+            "Caesars": "+210/-260",
+            "DraftKings": "+209/-253",
+            "Fanatics": "+210/-260",
+            "FanDuel": "+220/-270",
+            "HardRock": "+210/-260"
+          }
+        },
+        {
+          "sport": "NHL",
+          "label": "Chicago Blackhawks at Ottawa Senators",
+          "start": "2026-12-20T13:10:00Z",
+          "books": {
+            "BetMGM": "+220/-275",
+            "Caesars": "+215/-265",
+            "DraftKings": "+215/-265",
+            "Fanatics": "+220/-275",
+            "FanDuel": "+215/-265",
+            "HardRock": "+200/-275"
+          }
+        }
+      ],
+      "spreads": [
+        {
+          "sport": "NBA",
+          "label": "Washington Wizards at Brooklyn Nets",
+          "start": "2026-12-20T20:10:00Z",
+          "books": {
+            "BetMGM": "-",
+            "Caesars": "-",
+            "DraftKings": "-",
+            "Fanatics": "-",
+            "FanDuel": "-",
+            "HardRock": "-"
+          }
+        }
+      ],
+      "totals": [
+        {
+          "sport": "NBA",
+          "label": "Washington Wizards at Brooklyn Nets",
+          "start": "2026-12-20T20:10:00Z",
+          "books": {
+            "BetMGM": "o223.5 -112 / u223.5 -105",
+            "Caesars": "o223.5 -113 / u223.5 -107",
+            "DraftKings": "o223.5 -115 / u223.5 -105",
+            "Fanatics": "o223.5 -110 / u223.5 -110",
+            "FanDuel": "o223.5 -110 / u223.5 -110",
+            "HardRock": "o223.5 -110 / u223.5 -110"
           }
         }
       ]
