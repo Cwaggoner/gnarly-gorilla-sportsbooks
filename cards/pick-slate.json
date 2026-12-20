@@ -1,1 +1,16 @@
-PLACEHOLDER
+{
+  "date": "2026-12-20",
+  "source": "ESPN scoreboard, no odds key",
+  "passedNote": "Games being played that did not make the picks.",
+  "games": [],
+  "passed": [
+    {
+      "sport": "CBB",
+      "game": "Fairleigh Dickinson Knights at Nebraska Cornhuskers",
+      "startUTC": "2026-12-20T21:00Z",
+      "location": "Pinnacle Bank Arena, Lincoln, Nebraska",
+      "awayRecord": "8-4",
+      "homeRecord": "11-1"
+    }
+  ]
+}
