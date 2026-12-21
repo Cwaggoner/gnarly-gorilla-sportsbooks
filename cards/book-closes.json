@@ -1,1 +1,47 @@
-PLACEHOLDER_FULL_JSON
+{
+  "source": "ESPN DraftKings close",
+  "days": {
+    "2026-12-19": {
+      "NBA": [
+        {
+          "away": "Portland Trail Blazers",
+          "home": "Charlotte Hornets",
+          "commence": "2026-12-19T23:00Z",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": -3.5,
+                  "price": -111
+                },
+                "home": {
+                  "point": 3.5,
+                  "price": -109
+                }
+              },
+              "total": {
+                "point": 213.5,
+                "over": -109,
+                "under": -111
+              },
+              "h2h": {
+                "away": {
+                  "price": -168
+                },
+                "home": {
+                  "price": 141
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "2026-12-20": {
+      "NBA": [],
+      "NHL": [],
+      "NFL": [],
+      "CBB": []
+    }
+  }
+}
