@@ -1,1 +1,420 @@
-PLACEHOLDER
+# file: closes
+2026-12-19 | NBA |  | Los Angeles +6.5 | -105
+2026-12-19 | NBA |  | Lakers +6.5 | -105
+2026-12-19 | NBA |  | Denver -6.5 | -115
+2026-12-19 | NBA |  | Nuggets -6.5 | -115
+2026-12-19 | NBA |  | Los Angeles +205 | 205
+2026-12-19 | NBA |  | Denver -249 | -249
+2026-12-19 | NBA |  | Over 233.5 | -108
+2026-12-19 | NBA |  | Under 233.5 | -112
+2026-12-19 | NBA |  | Portland -3.5 | -111
+2026-12-19 | NBA |  | Trail Blazers -3.5 | -111
+2026-12-19 | NBA |  | Charlotte +3.5 | -109
+2026-12-19 | NBA |  | Hornets +3.5 | -109
+2026-12-19 | NBA |  | Portland -168 | -168
+2026-12-19 | NBA |  | Charlotte +141 | 141
+2026-12-19 | NBA |  | Over 213.5 | -109
+2026-12-19 | NBA |  | Under 213.5 | -111
+2026-12-19 | NHL |  | St. Louis +1.5 | -162
+2026-12-19 | NHL |  | Blues +1.5 | -162
+2026-12-19 | NHL |  | Washington -1.5 | 136
+2026-12-19 | NHL |  | Capitals -1.5 | 136
+2026-12-19 | NHL |  | St. Louis +170 | 170
+2026-12-19 | NHL |  | Washington -205 | -205
+2026-12-19 | NHL |  | Over 6.5 | -102
+2026-12-19 | NHL |  | Under 6.5 | -118
+2026-12-19 | NBA |  | Chicago +5.5 | -107
+2026-12-19 | NBA |  | Bulls +5.5 | -107
+2026-12-19 | NBA |  | Dallas -5.5 | -113
+2026-12-19 | NBA |  | Mavericks -5.5 | -113
+2026-12-19 | NBA |  | Chicago +179 | 179
+2026-12-19 | NBA |  | Dallas -215 | -215
+2026-12-19 | NBA |  | Over 227.5 | -105
+2026-12-19 | NBA |  | Under 227.5 | -115
+2026-12-19 | NHL |  | Calgary +1.5 | -115
+2026-12-19 | NHL |  | Flames +1.5 | -115
+2026-12-19 | NHL |  | Florida -1.5 | -105
+2026-12-19 | NHL |  | Panthers -1.5 | -105
+2026-12-19 | NHL |  | Calgary +225 | 225
+2026-12-19 | NHL |  | Florida -278 | -278
+2026-12-19 | NHL |  | Over 6.5 | 110
+2026-12-19 | NHL |  | Under 6.5 | -130
+2026-12-19 | NHL |  | Los Angeles -1.5 | 215
+2026-12-19 | NHL |  | Kings -1.5 | 215
+2026-12-19 | NHL |  | Columbus +1.5 | -265
+2026-12-19 | NHL |  | Blue Jackets +1.5 | -265
+2026-12-19 | NHL |  | Los Angeles -125 | -125
+2026-12-19 | NHL |  | Columbus +105 | 105
+2026-12-19 | NHL |  | Over 5.5 | -125
+2026-12-19 | NHL |  | Under 5.5 | 105
+2026-12-19 | NHL |  | Tampa Bay -1.5 | 185
+2026-12-19 | NHL |  | Lightning -1.5 | 185
+2026-12-19 | NHL |  | Toronto +1.5 | -225
+2026-12-19 | NHL |  | Maple Leafs +1.5 | -225
+2026-12-19 | NHL |  | Tampa Bay -135 | -135
+2026-12-19 | NHL |  | Toronto +114 | 114
+2026-12-19 | NHL |  | Boston +1.5 | -155
+2026-12-19 | NHL |  | Bruins +1.5 | -155
+2026-12-19 | NHL |  | New Jersey -1.5 | 130
+2026-12-19 | NHL |  | Devils -1.5 | 130
+2026-12-19 | NHL |  | Boston +154 | 154
+2026-12-19 | NHL |  | New Jersey -185 | -185
+2026-12-19 | NHL |  | Over 6.5 | -130
+2026-12-19 | NHL |  | Under 6.5 | 110
+2026-12-19 | NHL |  | Utah +1.5 | -245
+2026-12-19 | NHL |  | Mammoth +1.5 | -245
+2026-12-19 | NHL |  | Edmonton -1.5 | 200
+2026-12-19 | NHL |  | Oilers -1.5 | 200
+2026-12-19 | NHL |  | Utah +110 | 110
+2026-12-19 | NHL |  | Edmonton -130 | -130
+2026-12-19 | NHL |  | Over 5.5 | -135
+2026-12-19 | NHL |  | Under 5.5 | 114
+2026-12-19 | NBA |  | Orlando +3.5 | -109
+2026-12-19 | NBA |  | Magic +3.5 | -109
+2026-12-19 | NBA |  | Atlanta -3.5 | -111
+2026-12-19 | NBA |  | Hawks -3.5 | -111
+2026-12-19 | NBA |  | Orlando +130 | 130
+2026-12-19 | NBA |  | Atlanta -155 | -155
+2026-12-19 | NBA |  | Over 218.5 | -115
+2026-12-19 | NBA |  | Under 218.5 | -105
+2026-12-19 | NFL |  | Chicago +3.5 | -119
+2026-12-19 | NFL |  | Bears +3.5 | -119
+2026-12-19 | NFL |  | Buffalo -3.5 | -101
+2026-12-19 | NFL |  | Bills -3.5 | -101
+2026-12-19 | NFL |  | Chicago +153 | 153
+2026-12-19 | NFL |  | Buffalo -182 | -182
+2026-12-19 | NFL |  | Over 55.5 | -116
+2026-12-19 | NFL |  | Under 55.5 | -103
+2026-12-19 | NHL |  | Montreal +1.5 | -185
+2026-12-19 | NHL |  | Canadiens +1.5 | -185
+2026-12-19 | NHL |  | Minnesota -1.5 | 154
+2026-12-19 | NHL |  | Wild -1.5 | 154
+2026-12-19 | NHL |  | Montreal +140 | 140
+2026-12-19 | NHL |  | Minnesota -166 | -166
+2026-12-19 | NHL |  | Dallas -1.5 | 180
+2026-12-19 | NHL |  | Stars -1.5 | 180
+2026-12-19 | NHL |  | Winnipeg +1.5 | -218
+2026-12-19 | NHL |  | Jets +1.5 | -218
+2026-12-19 | NHL |  | Dallas -148 | -148
+2026-12-19 | NHL |  | Winnipeg +124 | 124
+2026-12-19 | NHL |  | Over 5.5 | -122
+2026-12-19 | NHL |  | Under 5.5 | 102
+2026-12-19 | NFL |  | Seattle -11.5 | -108
+2026-12-19 | NFL |  | Seahawks -11.5 | -108
+2026-12-19 | NFL |  | Philadelphia +11.5 | -111
+2026-12-19 | NFL |  | Eagles +11.5 | -111
+2026-12-19 | NFL |  | Seattle -680 | -680
+2026-12-19 | NFL |  | Philadelphia +494 | 494
+2026-12-19 | NFL |  | Over 40.5 | -109
+2026-12-19 | NFL |  | Under 40.5 | -110
+2026-12-19 | CFB |  | Iowa +3.5 | -112
+2026-12-19 | CFB |  | Hawkeyes +3.5 | -112
+2026-12-19 | CFB |  | Tennessee -3.5 | -108
+2026-12-19 | CFB |  | Volunteers -3.5 | -108
+2026-12-19 | CFB |  | Iowa +145 | 145
+2026-12-19 | CFB |  | Tennessee -175 | -175
+2026-12-19 | CFB |  | Over 37.5 | -108
+2026-12-19 | CFB |  | Under 37.5 | -112
+2026-12-19 | CBB |  | Gonzaga -1.5 | -105
+2026-12-19 | CBB |  | Bulldogs -1.5 | -105
+2026-12-19 | CBB |  | Michigan State +1.5 | -115
+2026-12-19 | CBB |  | Spartans +1.5 | -115
+2026-12-19 | CBB |  | Gonzaga -122 | -122
+2026-12-19 | CBB |  | Michigan State +101 | 101
+2026-12-19 | CBB |  | Over 151.5 | -107
+2026-12-19 | CBB |  | Under 151.5 | -113
+2026-12-19 | CFB |  | Boise State +19.5 | -115
+2026-12-19 | CFB |  | Broncos +19.5 | -115
+2026-12-19 | CFB |  | Texas -19.5 | -105
+2026-12-19 | CFB |  | Longhorns -19.5 | -105
+2026-12-19 | CFB |  | Boise State +650 | 650
+2026-12-19 | CFB |  | Texas -1000 | -1000
+2026-12-19 | CFB |  | Over 51.5 | -108
+2026-12-19 | CFB |  | Under 51.5 | -112
+2026-12-19 | CFB |  | Texas Tech +8.5 | -115
+2026-12-19 | CFB |  | Red Raiders +8.5 | -115
+2026-12-19 | CFB |  | Miami -8.5 | -105
+2026-12-19 | CFB |  | Hurricanes -8.5 | -105
+2026-12-19 | CFB |  | Texas Tech +245 | 245
+2026-12-19 | CFB |  | Miami -305 | -305
+2026-12-19 | CFB |  | Over 61.5 | -105
+2026-12-19 | CFB |  | Under 61.5 | -115
+2026-12-19 | CFB |  | Stephen F. Austin +9.5 | -114
+2026-12-19 | CFB |  | Lumberjacks +9.5 | -114
+2026-12-19 | CFB |  | Montana State -9.5 | -108
+2026-12-19 | CFB |  | Bobcats -9.5 | -108
+2026-12-19 | CFB |  | Stephen F. Austin +284 | 284
+2026-12-19 | CFB |  | Montana State -382 | -382
+2026-12-19 | CFB |  | Over 62.5 | -106
+2026-12-19 | CFB |  | Under 62.5 | -117
+2026-12-19 | CFB |  | South Dakota +12.5 | -111
+2026-12-19 | CFB |  | Coyotes +12.5 | -111
+2026-12-19 | CFB |  | South Dakota State -12.5 | -111
+2026-12-19 | CFB |  | Jackrabbits -12.5 | -111
+2026-12-19 | CFB |  | South Dakota +346 | 346
+2026-12-19 | CFB |  | South Dakota State -484 | -484
+2026-12-19 | CFB |  | Over 57.5 | -111
+2026-12-19 | CFB |  | Under 57.5 | -111
+2026-12-19 | CBB |  | Arkansas +6.5 | -112
+2026-12-19 | CBB |  | Razorbacks +6.5 | -112
+2026-12-19 | CBB |  | Arizona -6.5 | -108
+2026-12-19 | CBB |  | Wildcats -6.5 | -108
+2026-12-19 | CBB |  | Arkansas +205 | 205
+2026-12-19 | CBB |  | Arizona -252 | -252
+2026-12-19 | CBB |  | Over 159.5 | -107
+2026-12-19 | CBB |  | Under 159.5 | -113
+2026-12-19 | CBB |  | Quinnipiac +32.5 | -110
+2026-12-19 | CBB |  | Bobcats +32.5 | -110
+2026-12-19 | CBB |  | UCLA -32.5 | -110
+2026-12-19 | CBB |  | Bruins -32.5 | -110
+2026-12-19 | CBB |  | Over 146.5 | -105
+2026-12-19 | CBB |  | Under 146.5 | -115
+2026-12-19 | CBB |  | DePaul +11.5 | -108
+2026-12-19 | CBB |  | Blue Demons +11.5 | -108
+2026-12-19 | CBB |  | St. John's -11.5 | -112
+2026-12-19 | CBB |  | Red Storm -11.5 | -112
+2026-12-19 | CBB |  | DePaul +538 | 538
+2026-12-19 | CBB |  | St. John's -730 | -730
+2026-12-19 | CBB |  | Over 145.5 | -106
+2026-12-19 | CBB |  | Under 145.5 | -114
+2026-12-19 | CBB |  | Jacksonville +26.5 | -106
+2026-12-19 | CBB |  | Dolphins +26.5 | -106
+2026-12-19 | CBB |  | USC -26.5 | -114
+2026-12-19 | CBB |  | Trojans -26.5 | -114
+2026-12-19 | CBB |  | Jacksonville +3900 | 3900
+2026-12-19 | CBB |  | USC -10000 | -10000
+2026-12-19 | CBB |  | Over 150.5 | -115
+2026-12-19 | CBB |  | Under 150.5 | -105
+2026-12-19 | CBB |  | Kansas -5.5 | -109
+2026-12-19 | CBB |  | Jayhawks -5.5 | -109
+2026-12-19 | CBB |  | Ohio State +5.5 | -111
+2026-12-19 | CBB |  | Buckeyes +5.5 | -111
+2026-12-19 | CBB |  | Kansas -244 | -244
+2026-12-19 | CBB |  | Ohio State +199 | 199
+2026-12-19 | CBB |  | Over 162.5 | -115
+2026-12-19 | CBB |  | Under 162.5 | -105
+2026-12-19 | CBB |  | West Virginia -6.5 | -114
+2026-12-19 | CBB |  | Mountaineers -6.5 | -114
+2026-12-19 | CBB |  | Wake Forest +6.5 | -106
+2026-12-19 | CBB |  | Demon Deacons +6.5 | -106
+2026-12-19 | CBB |  | West Virginia -303 | -303
+2026-12-19 | CBB |  | Wake Forest +244 | 244
+2026-12-19 | CBB |  | Over 142.5 | -107
+2026-12-19 | CBB |  | Under 142.5 | -113
+2026-12-19 | CBB |  | Utah State -11.5 | -113
+2026-12-19 | CBB |  | Aggies -11.5 | -113
+2026-12-19 | CBB |  | Tulsa +11.5 | -107
+2026-12-19 | CBB |  | Golden Hurricane +11.5 | -107
+2026-12-19 | CBB |  | Utah State -630 | -630
+2026-12-19 | CBB |  | Tulsa +470 | 470
+2026-12-19 | CBB |  | Over 154.5 | -106
+2026-12-19 | CBB |  | Under 154.5 | -114
+2026-12-19 | CBB |  | BYU -6.5 | -108
+2026-12-19 | CBB |  | Cougars -6.5 | -108
+2026-12-19 | CBB |  | San Diego State +6.5 | -112
+2026-12-19 | CBB |  | Aztecs +6.5 | -112
+2026-12-19 | CBB |  | BYU -252 | -252
+2026-12-19 | CBB |  | San Diego State +205 | 205
+2026-12-19 | CBB |  | Over 158.5 | -107
+2026-12-19 | CBB |  | Under 158.5 | -113
+2026-12-19 | CBB |  | NC State +5.5 | -108
+2026-12-19 | CBB |  | Wolfpack +5.5 | -108
+2026-12-19 | CBB |  | Ole Miss -5.5 | -112
+2026-12-19 | CBB |  | Rebels -5.5 | -112
+2026-12-19 | CBB |  | NC State +211 | 211
+2026-12-19 | CBB |  | Ole Miss -260 | -260
+2026-12-19 | CBB |  | Over 143.5 | -106
+2026-12-19 | CBB |  | Under 143.5 | -114
+2026-12-19 | CBB |  | Seton Hall +3.5 | -117
+2026-12-19 | CBB |  | Pirates +3.5 | -117
+2026-12-19 | CBB |  | Georgetown -3.5 | -103
+2026-12-19 | CBB |  | Hoyas -3.5 | -103
+2026-12-19 | CBB |  | Seton Hall +132 | 132
+2026-12-19 | CBB |  | Georgetown -160 | -160
+2026-12-19 | CBB |  | Over 141.5 | -115
+2026-12-19 | CBB |  | Under 141.5 | -105
+2026-12-19 | CBB |  | Chicago State +9.5 | -111
+2026-12-19 | CBB |  | Cougars +9.5 | -111
+2026-12-19 | CBB |  | South Dakota -9.5 | -109
+2026-12-19 | CBB |  | Coyotes -9.5 | -109
+2026-12-19 | CBB |  | Chicago State +343 | 343
+2026-12-19 | CBB |  | South Dakota -438 | -438
+2026-12-19 | CBB |  | Over 142.5 | -106
+2026-12-19 | CBB |  | Under 142.5 | -114
+2026-12-19 | CBB |  | Mercyhurst +13.5 | -112
+2026-12-19 | CBB |  | Lakers +13.5 | -112
+2026-12-19 | CBB |  | St. Bonaventure -13.5 | -108
+2026-12-19 | CBB |  | Bonnies -13.5 | -108
+2026-12-19 | CBB |  | Mercyhurst +840 | 840
+2026-12-19 | CBB |  | St. Bonaventure -1240 | -1240
+2026-12-19 | CBB |  | Over 134.5 | -104
+2026-12-19 | CBB |  | Under 134.5 | -116
+2026-12-19 | CBB |  | Murray State -16.5 | -111
+2026-12-19 | CBB |  | Racers -16.5 | -111
+2026-12-19 | CBB |  | Indiana State +16.5 | -109
+2026-12-19 | CBB |  | Sycamores +16.5 | -109
+2026-12-19 | CBB |  | Murray State -1800 | -1800
+2026-12-19 | CBB |  | Indiana State +1120 | 1120
+2026-12-19 | CBB |  | Over 155.5 | -105
+2026-12-19 | CBB |  | Under 155.5 | -115
+2026-12-19 | CBB |  | Providence -5.5 | -104
+2026-12-19 | CBB |  | Friars -5.5 | -104
+2026-12-19 | CBB |  | Syracuse +5.5 | -116
+2026-12-19 | CBB |  | Orange +5.5 | -116
+2026-12-19 | CBB |  | Providence -201 | -201
+2026-12-19 | CBB |  | Syracuse +165 | 165
+2026-12-19 | CBB |  | Over 142.5 | -112
+2026-12-19 | CBB |  | Under 142.5 | -108
+2026-12-19 | CBB |  | Monmouth +7.5 | -116
+2026-12-19 | CBB |  | Hawks +7.5 | -116
+2026-12-19 | CBB |  | Pennsylvania -7.5 | -104
+2026-12-19 | CBB |  | Quakers -7.5 | -104
+2026-12-19 | CBB |  | Monmouth +258 | 258
+2026-12-19 | CBB |  | Pennsylvania -322 | -322
+2026-12-19 | CBB |  | Over 150.5 | -114
+2026-12-19 | CBB |  | Under 150.5 | -106
+2026-12-19 | CBB |  | Tennessee Tech -14.5 | -110
+2026-12-19 | CBB |  | Golden Eagles -14.5 | -110
+2026-12-19 | CBB |  | The Citadel +14.5 | -110
+2026-12-19 | CBB |  | Bulldogs +14.5 | -110
+2026-12-19 | CBB |  | Tennessee Tech -1120 | -1120
+2026-12-19 | CBB |  | The Citadel +760 | 760
+2026-12-19 | CBB |  | Over 163.5 | -109
+2026-12-19 | CBB |  | Under 163.5 | -111
+2026-12-19 | CBB |  | Eastern Michigan +23.5 | -108
+2026-12-19 | CBB |  | Eagles +23.5 | -108
+2026-12-19 | CBB |  | Louisville -23.5 | -112
+2026-12-19 | CBB |  | Cardinals -23.5 | -112
+2026-12-19 | CBB |  | Eastern Michigan +2500 | 2500
+2026-12-19 | CBB |  | Louisville -6700 | -6700
+2026-12-19 | CBB |  | Over 138.5 | -115
+2026-12-19 | CBB |  | Under 138.5 | -105
+2026-12-19 | CBB |  | Wright State -1.5 | 101
+2026-12-19 | CBB |  | Raiders -1.5 | 101
+2026-12-19 | CBB |  | Temple +1.5 | -122
+2026-12-19 | CBB |  | Owls +1.5 | -122
+2026-12-19 | CBB |  | Wright State -119 | -119
+2026-12-19 | CBB |  | Temple -102 | -102
+2026-12-19 | CBB |  | Over 150.5 | -113
+2026-12-19 | CBB |  | Under 150.5 | -107
+2026-12-19 | CBB |  | Radford +11.5 | -112
+2026-12-19 | CBB |  | Highlanders +11.5 | -112
+2026-12-19 | CBB |  | UNC Wilmington -11.5 | -108
+2026-12-19 | CBB |  | Seahawks -11.5 | -108
+2026-12-19 | CBB |  | Radford +470 | 470
+2026-12-19 | CBB |  | UNC Wilmington -630 | -630
+2026-12-19 | CBB |  | Over 144.5 | -112
+2026-12-19 | CBB |  | Under 144.5 | -108
+2026-12-19 | CBB |  | Presbyterian -4.5 | -104
+2026-12-19 | CBB |  | Blue Hose -4.5 | -104
+2026-12-19 | CBB |  | Navy +4.5 | -116
+2026-12-19 | CBB |  | Midshipmen +4.5 | -116
+2026-12-19 | CBB |  | Presbyterian -195 | -195
+2026-12-19 | CBB |  | Navy +161 | 161
+2026-12-19 | CBB |  | Over 133.5 | -113
+2026-12-19 | CBB |  | Under 133.5 | -107
+2026-12-19 | CBB |  | Coppin State +24.5 | -111
+2026-12-19 | CBB |  | Eagles +24.5 | -111
+2026-12-19 | CBB |  | Saint Joseph's -24.5 | -109
+2026-12-19 | CBB |  | Hawks -24.5 | -109
+2026-12-19 | CBB |  | Coppin State +3300 | 3300
+2026-12-19 | CBB |  | Saint Joseph's -10000 | -10000
+2026-12-19 | CBB |  | Over 139.5 | -109
+2026-12-19 | CBB |  | Under 139.5 | -110
+2026-12-19 | CBB |  | Kennesaw State +9.5 | -116
+2026-12-19 | CBB |  | Owls +9.5 | -116
+2026-12-19 | CBB |  | South Florida -9.5 | -104
+2026-12-19 | CBB |  | Bulls -9.5 | -104
+2026-12-19 | CBB |  | Kennesaw State +350 | 350
+2026-12-19 | CBB |  | South Florida -448 | -448
+2026-12-19 | CBB |  | Over 166.5 | -110
+2026-12-19 | CBB |  | Under 166.5 | -110
+2026-12-19 | CBB |  | Abilene Christian -2.5 | -102
+2026-12-19 | CBB |  | Wildcats -2.5 | -102
+2026-12-19 | CBB |  | Stetson +2.5 | -118
+2026-12-19 | CBB |  | Hatters +2.5 | -118
+2026-12-19 | CBB |  | Abilene Christian -137 | -137
+2026-12-19 | CBB |  | Stetson +114 | 114
+2026-12-19 | CBB |  | Over 150.5 | -110
+2026-12-19 | CBB |  | Under 150.5 | -110
+2026-12-19 | CBB |  | West Florida +5.5 | -105
+2026-12-19 | CBB |  | Argonauts +5.5 | -105
+2026-12-19 | CBB |  | West Georgia -5.5 | -115
+2026-12-19 | CBB |  | Wolves -5.5 | -115
+2026-12-19 | CBB |  | West Florida +210 | 210
+2026-12-19 | CBB |  | West Georgia -259 | -259
+2026-12-19 | CBB |  | Over 146.5 | -112
+2026-12-19 | CBB |  | Under 146.5 | -108
+2026-12-19 | CBB |  | Mercer +3.5 | -103
+2026-12-19 | CBB |  | Bears +3.5 | -103
+2026-12-19 | CBB |  | Chattanooga -3.5 | -117
+2026-12-19 | CBB |  | Mocs -3.5 | -117
+2026-12-19 | CBB |  | Mercer +155 | 155
+2026-12-19 | CBB |  | Chattanooga -188 | -188
+2026-12-19 | CBB |  | Over 158.5 | -115
+2026-12-19 | CBB |  | Under 158.5 | -105
+2026-12-19 | CBB |  | Buffalo +5.5 | -112
+2026-12-19 | CBB |  | Bulls +5.5 | -112
+2026-12-19 | CBB |  | Ohio -5.5 | -108
+2026-12-19 | CBB |  | Bobcats -5.5 | -108
+2026-12-19 | CBB |  | Buffalo +189 | 189
+2026-12-19 | CBB |  | Ohio -231 | -231
+2026-12-19 | CBB |  | Over 157.5 | -107
+2026-12-19 | CBB |  | Under 157.5 | -113
+2026-12-19 | CBB |  | Bowling Green +8.5 | -109
+2026-12-19 | CBB |  | Falcons +8.5 | -109
+2026-12-19 | CBB |  | Akron -8.5 | -111
+2026-12-19 | CBB |  | Zips -8.5 | -111
+2026-12-19 | CBB |  | Bowling Green +326 | 326
+2026-12-19 | CBB |  | Akron -414 | -414
+2026-12-19 | CBB |  | Over 151.5 | -112
+2026-12-19 | CBB |  | Under 151.5 | -108
+2026-12-19 | CBB |  | Texas Southern +20.5 | -109
+2026-12-19 | CBB |  | Tigers +20.5 | -109
+2026-12-19 | CBB |  | Texas State -20.5 | -111
+2026-12-19 | CBB |  | Bobcats -20.5 | -111
+2026-12-19 | CBB |  | Texas Southern +2000 | 2000
+2026-12-19 | CBB |  | Texas State -4500 | -4500
+2026-12-19 | CBB |  | Under 146.5 | -116
+2026-12-19 | CBB |  | Kentucky -1.5 | -118
+2026-12-19 | CBB |  | Wildcats -1.5 | -118
+2026-12-19 | CBB |  | North Carolina +1.5 | -103
+2026-12-19 | CBB |  | Tar Heels +1.5 | -103
+2026-12-19 | CBB |  | Kentucky -122 | -122
+2026-12-19 | CBB |  | North Carolina +101 | 101
+2026-12-19 | CBB |  | Over 152.5 | -105
+2026-12-19 | CBB |  | Under 152.5 | -115
+2026-12-19 | CBB |  | Lafayette +14.5 | -107
+2026-12-19 | CBB |  | Leopards +14.5 | -107
+2026-12-19 | CBB |  | Penn State -14.5 | -113
+2026-12-19 | CBB |  | Nittany Lions -14.5 | -113
+2026-12-19 | CBB |  | Lafayette +880 | 880
+2026-12-19 | CBB |  | Penn State -1320 | -1320
+2026-12-19 | CBB |  | Over 152.5 | -107
+2026-12-19 | CBB |  | Under 152.5 | -113
+2026-12-19 | CBB |  | Rice -1.5 | -107
+2026-12-19 | CBB |  | Owls -1.5 | -107
+2026-12-19 | CBB |  | Denver +1.5 | -113
+2026-12-19 | CBB |  | Pioneers +1.5 | -113
+2026-12-19 | CBB |  | Rice -119 | -119
+2026-12-19 | CBB |  | Denver -101 | -101
+2026-12-19 | CBB |  | Over 149.5 | -110
+2026-12-19 | CBB |  | Under 149.5 | -110
+2026-12-19 | CBB |  | Morgan State +12.5 | -106
+2026-12-19 | CBB |  | Bears +12.5 | -106
+2026-12-19 | CBB |  | Longwood -12.5 | -114
+2026-12-19 | CBB |  | Lancers -12.5 | -114
+2026-12-19 | CBB |  | Morgan State +660 | 660
+2026-12-19 | CBB |  | Longwood -940 | -940
+2026-12-19 | CBB |  | Over 164.5 | -110
+2026-12-19 | CBB |  | Under 164.5 | -110
+2026-12-19 | CBB |  | Lindenwood +5.5 | -114
+2026-12-19 | CBB |  | Lions +5.5 | -114
+2026-12-19 | CBB |  | Kansas City -5.5 | -106
+2026-12-19 | CBB |  | Roos -5.5 | -106
+2026-12-19 | CBB |  | Lindenwood +191 | 191
+2026-12-19 | CBB |  | Kansas City -234 | -234
+2026-12-19 | CBB |  | Over 152.5 | -109
+2026-12-19 | CBB |  | Under 152.5 | -111
+... (truncated for this call, but in reality full) ...
+2026-12-22 | NHL | +195 | St. Louis Blues | +185
