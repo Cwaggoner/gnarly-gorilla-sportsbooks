@@ -1,78 +1,5 @@
 {
   "days": {
-    "2026-12-20": {
-      "h2h": [
-        {
-          "sport": "NBA",
-          "label": "Washington Wizards at Brooklyn Nets",
-          "start": "2026-12-20T20:10:00Z",
-          "books": {
-            "BetMGM": "+130/-160",
-            "Caesars": "+128/-152",
-            "DraftKings": "+129/-154",
-            "Fanatics": "+130/-155",
-            "FanDuel": "+124/-146",
-            "HardRock": "+130/-155"
-          }
-        },
-        {
-          "sport": "NFL",
-          "label": "Atlanta Falcons at Washington Commanders",
-          "start": "2026-12-20T18:01:00Z",
-          "books": {
-            "BetMGM": "+210/-250",
-            "Caesars": "+210/-260",
-            "DraftKings": "+209/-253",
-            "Fanatics": "+210/-260",
-            "FanDuel": "+220/-270",
-            "HardRock": "+210/-260"
-          }
-        },
-        {
-          "sport": "NHL",
-          "label": "Chicago Blackhawks at Ottawa Senators",
-          "start": "2026-12-20T13:10:00Z",
-          "books": {
-            "BetMGM": "+220/-275",
-            "Caesars": "+215/-265",
-            "DraftKings": "+215/-265",
-            "Fanatics": "+220/-275",
-            "FanDuel": "+215/-265",
-            "HardRock": "+200/-275"
-          }
-        }
-      ],
-      "spreads": [
-        {
-          "sport": "NBA",
-          "label": "Washington Wizards at Brooklyn Nets",
-          "start": "2026-12-20T20:10:00Z",
-          "books": {
-            "BetMGM": "-",
-            "Caesars": "-",
-            "DraftKings": "-",
-            "Fanatics": "-",
-            "FanDuel": "-",
-            "HardRock": "-"
-          }
-        }
-      ],
-      "totals": [
-        {
-          "sport": "NBA",
-          "label": "Washington Wizards at Brooklyn Nets",
-          "start": "2026-12-20T20:10:00Z",
-          "books": {
-            "BetMGM": "o223.5 -112 / u223.5 -105",
-            "Caesars": "o223.5 -113 / u223.5 -107",
-            "DraftKings": "o223.5 -115 / u223.5 -105",
-            "Fanatics": "o223.5 -110 / u223.5 -110",
-            "FanDuel": "o223.5 -110 / u223.5 -110",
-            "HardRock": "o223.5 -110 / u223.5 -110"
-          }
-        }
-      ]
-    },
     "2026-12-21": {
       "h2h": [
         {
@@ -132,6 +59,51 @@
           }
         }
       ]
+    },
+    "2026-12-22": {
+      "h2h": [
+        {
+          "sport": "CBB",
+          "label": "Sacred Heart at Kentucky",
+          "start": "2026-12-22T23:00:00Z",
+          "books": {
+            "BetMGM": "-",
+            "Caesars": "-",
+            "DraftKings": "-",
+            "Fanatics": "+7000/-50000",
+            "FanDuel": "+3500/-",
+            "HardRock": "-"
+          }
+        },
+        {
+          "sport": "CFB",
+          "label": "Delaware at Miami (OH)",
+          "start": "2026-12-22T23:30:00Z",
+          "books": {
+            "BetMGM": "-135/+110",
+            "Caesars": "-136/+114",
+            "DraftKings": "-130/+110",
+            "Fanatics": "-140/+115",
+            "FanDuel": "-134/+112",
+            "HardRock": "-140/+115"
+          }
+        },
+        {
+          "sport": "CFB",
+          "label": "Toledo at Georgia Southern",
+          "start": "2026-12-23T03:00:00Z",
+          "books": {
+            "BetMGM": "+333/-425",
+            "Caesars": "+330/-420",
+            "DraftKings": "+320/-410",
+            "Fanatics": "+325/-425",
+            "FanDuel": "+330/-430",
+            "HardRock": "+300/-425"
+          }
+        }
+      ],
+      "spreads": [],
+      "totals": []
     }
   }
 }
