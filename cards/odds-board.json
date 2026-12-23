@@ -1,1 +1,161 @@
-PLACEHOLDER_WILL_REPLACE
+{
+  "days": {
+    "2026-12-22": {
+      "h2h": [
+        {
+          "sport": "CBB",
+          "label": "Sacred Heart at Kentucky",
+          "start": "2026-12-22T23:00:00Z",
+          "books": {
+            "BetMGM": "-",
+            "Caesars": "-",
+            "DraftKings": "-",
+            "Fanatics": "+7000/-50000",
+            "FanDuel": "+3500/-",
+            "HardRock": "-"
+          }
+        },
+        {
+          "sport": "CFB",
+          "label": "Delaware at Miami (OH)",
+          "start": "2026-12-22T23:30:00Z",
+          "books": {
+            "BetMGM": "-135/+110",
+            "Caesars": "-136/+114",
+            "DraftKings": "-130/+110",
+            "Fanatics": "-140/+115",
+            "FanDuel": "-134/+112",
+            "HardRock": "-140/+115"
+          }
+        },
+        {
+          "sport": "CFB",
+          "label": "Toledo at Georgia Southern",
+          "start": "2026-12-23T03:00:00Z",
+          "books": {
+            "BetMGM": "+333/-425",
+            "Caesars": "+330/-420",
+            "DraftKings": "+320/-410",
+            "Fanatics": "+325/-425",
+            "FanDuel": "+330/-430",
+            "HardRock": "+300/-425"
+          }
+        }
+      ],
+      "spreads": [],
+      "totals": []
+    },
+    "2026-12-23": {
+      "h2h": [
+        {
+          "sport": "NBA",
+          "label": "Charlotte Hornets at Orlando Magic",
+          "start": "2026-12-24T00:00:00Z",
+          "books": {
+            "BetMGM": "+125/-150",
+            "Caesars": "+124/-148",
+            "DraftKings": "+125/-148",
+            "Fanatics": "+125/-150",
+            "FanDuel": "+126/-148",
+            "HardRock": "+120/-145"
+          }
+        },
+        {
+          "sport": "NBA",
+          "label": "Detroit Pistons at Atlanta Hawks",
+          "start": "2026-12-24T00:00:00Z",
+          "books": {
+            "BetMGM": "+100/-120",
+            "Caesars": "+102/-120",
+            "DraftKings": "+102/-121",
+            "Fanatics": "+100/-120",
+            "FanDuel": "-102/-116",
+            "HardRock": "+100/-120"
+          }
+        },
+        {
+          "sport": "CFB",
+          "label": "Louisiana at Jax State",
+          "start": "2026-12-23T19:00:00Z",
+          "books": {
+            "BetMGM": "-155/+130",
+            "Caesars": "-157/+132",
+            "DraftKings": "-162/+136",
+            "Fanatics": "-155/+130",
+            "FanDuel": "-150/+125",
+            "HardRock": "-150/+120"
+          }
+        },
+        {
+          "sport": "CFB",
+          "label": "UTSA at Air Force",
+          "start": "2026-12-23T22:30:00Z",
+          "books": {
+            "BetMGM": "+290/-350",
+            "Caesars": "+270/-345",
+            "DraftKings": "+280/-355",
+            "Fanatics": "+290/-375",
+            "FanDuel": "+285/-365",
+            "HardRock": "+260/-350"
+          }
+        }
+      ],
+      "spreads": [
+        {
+          "sport": "NBA",
+          "label": "Charlotte Hornets at Orlando Magic",
+          "start": "2026-12-24T00:00:00Z",
+          "books": {
+            "BetMGM": "+3.5 -115 / -3.5 -102",
+            "Caesars": "+3 -108 / -3 -110",
+            "DraftKings": "+3.5 -118 / -3.5 -102",
+            "Fanatics": "+3.5 -115 / -3.5 -105",
+            "FanDuel": "+3.5 -110 / -3.5 -110",
+            "HardRock": "+3.5 -115 / -3.5 -105"
+          }
+        },
+        {
+          "sport": "CFB",
+          "label": "Louisiana at Jax State",
+          "start": "2026-12-23T19:00:00Z",
+          "books": {
+            "BetMGM": "-3.5 +100 / +2.5 +100",
+            "Caesars": "-3 -109 / +3 -110",
+            "DraftKings": "-3 -112 / +3 -108",
+            "Fanatics": "-3 -110 / +3 -110",
+            "FanDuel": "-2.5 -120 / +2.5 +100",
+            "HardRock": "-2.5 -120 / +2.5 +100"
+          }
+        }
+      ],
+      "totals": [
+        {
+          "sport": "NBA",
+          "label": "Charlotte Hornets at Orlando Magic",
+          "start": "2026-12-24T00:00:00Z",
+          "books": {
+            "BetMGM": "o207.5 -110 / u207.5 -108",
+            "Caesars": "o207.5 -109 / u207.5 -110",
+            "DraftKings": "o208.5 -107 / u208.5 -113",
+            "Fanatics": "o208 -110 / u208 -110",
+            "FanDuel": "o207.5 -110 / u207.5 -110",
+            "HardRock": "o207.5 -110 / u207.5 -110"
+          }
+        },
+        {
+          "sport": "CFB",
+          "label": "Louisiana at Jax State",
+          "start": "2026-12-23T19:00:00Z",
+          "books": {
+            "BetMGM": "o48.5 -110 / u48.5 -108",
+            "Caesars": "o49 -107 / u49 -113",
+            "DraftKings": "o49.5 -105 / u49.5 -115",
+            "Fanatics": "o49 -110 / u49 -110",
+            "FanDuel": "o48.5 -112 / u48.5 -108",
+            "HardRock": "o48.5 -115 / u48.5 -105"
+          }
+        }
+      ]
+    }
+  }
+}
