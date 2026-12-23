@@ -1,1 +1,48 @@
-PLACEHOLDER2
+{
+  "checked": "2026-12-23",
+  "check_note": "2026-12-23 is Wednesday. No sport publishes its schedule in December (NFL May, NHL/MLB July, NBA/CFB August, CBB September). No sport was due for check. MLB end 2026-10-31 confirmed ended. CFB 2027-01-25, NFL 2027-02-14, CBB 2027-04-05 confirmed. NHL end 2027-06-30 and NBA end 2027-06-30 remain working ends pending July/August published Cup and Finals dates. Super Bowl LXI date 2027-02-14 confirmed. NHL Cup and NBA Finals end dates still unconfirmed.",
+  "sports": [
+    {
+      "sport": "MLB",
+      "start": "2026-03-25",
+      "end": "2026-10-31",
+      "note": "Regular season ended Sep 27. Cards run through the World Series. From October 1 through November 5 each year, an extra-inning postseason game stays open until it ends or 4:00 AM.",
+      "checked": "2026-10-09"
+    },
+    {
+      "sport": "CFB",
+      "start": "2026-08-27",
+      "end": "2027-01-25",
+      "note": "Through the national championship. From December 1 through January 31 each year, a bowl or playoff game stays open until it ends or 4:00 AM.",
+      "checked": "2026-10-08"
+    },
+    {
+      "sport": "NFL",
+      "start": "2026-09-09",
+      "end": "2027-02-14",
+      "note": "Regular season ends Jan 10. Cards run through the Super Bowl. From January 11 through February 15 each year, a playoff game stays open until it ends or 4:00 AM.",
+      "checked": "2026-10-08"
+    },
+    {
+      "sport": "CBB",
+      "start": "2026-11-02",
+      "end": "2027-04-05",
+      "note": "Through the men's championship. March 13 through that championship, each year, a CBB game can finish after midnight. Those nights stay open until the last game ends or 4:00 AM.",
+      "checked": "2026-10-08"
+    },
+    {
+      "sport": "NHL",
+      "start": "2026-09-29",
+      "end": "2027-06-30",
+      "note": "Regular season was carried as 2027-04-10. Cards run through the Stanley Cup. Each year from April 11 through June 30, a playoff overtime game stays open until it ends or 4:00 AM. The July check can replace June 30 with the published Cup date.",
+      "checked": "2026-10-08"
+    },
+    {
+      "sport": "NBA",
+      "start": "2026-10-20",
+      "end": "2027-06-30",
+      "note": "Regular season was carried as 2027-04-11. Cards run through the Finals. Each year from April 12 through June 30, a playoff overtime game stays open until it ends or 4:00 AM. The August check can replace June 30 with the published Finals date.",
+      "checked": "2026-10-08"
+    }
+  ]
+}
