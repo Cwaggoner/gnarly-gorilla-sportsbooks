@@ -1,177 +1,32 @@
 {
-  "date": "2026-12-23",
-  "source": "ESPN scoreboard, no odds key",
+  "date": "2026-12-24",
+  "source": "ESPN scoreboard at 4:00 AM",
   "passedNote": "Games being played that did not make the picks.",
   "games": [
     {
-      "sport": "CBB",
-      "game": "Georgetown Hoyas at UConn Huskies",
-      "start": "2026-12-23T20:00Z",
-      "location": "PeoplesBank Arena, Hartford, Connecticut",
-      "awayRecord": "9-4",
+      "sport": "CFB",
+      "game": "Wyoming Cowboys at Tulane Green Wave",
+      "start": "2026-12-24T19:30:00Z",
+      "location": "University Stadium (NM), Albuquerque, New Mexico",
+      "awayRecord": "7-5",
+      "homeRecord": "6-6"
+    },
+    {
+      "sport": "CFB",
+      "game": "San Diego State Aztecs at UNLV Rebels",
+      "start": "2026-12-25T00:00:00Z",
+      "location": "Clarence T.C. Ching Athletics Complex, Honolulu, Hawaii",
+      "awayRecord": "6-7",
       "homeRecord": "8-4"
+    },
+    {
+      "sport": "NFL",
+      "game": "Houston Texans at Philadelphia Eagles",
+      "start": "2026-12-25T01:15:00Z",
+      "location": "Lincoln Financial Field, Philadelphia, Pennsylvania",
+      "awayRecord": "5-9",
+      "homeRecord": "4-10"
     }
   ],
-  "passed": [
-    {
-      "sport": "CBB",
-      "game": "St. John's Red Storm at Seton Hall Pirates",
-      "start": "2026-12-24T01:00Z",
-      "location": "Prudential Center, Newark, New Jersey",
-      "awayRecord": "11-2",
-      "homeRecord": "12-1"
-    },
-    {
-      "sport": "CFB",
-      "game": "Liberty Flames at New Mexico Lobos",
-      "start": "2026-12-24T02:00Z",
-      "location": "Ford Center At The Star, Frisco, Texas",
-      "awayRecord": "11-2",
-      "homeRecord": "11-2"
-    },
-    {
-      "sport": "CFB",
-      "game": "Louisiana Ragin' Cajuns at Jacksonville State Gamecocks",
-      "start": "2026-12-23T19:00Z",
-      "location": "Caesars Superdome, New Orleans, Louisiana",
-      "awayRecord": "9-3",
-      "homeRecord": "10-3"
-    },
-    {
-      "sport": "CFB",
-      "game": "Stanford Cardinal at Oregon State Beavers",
-      "start": "2026-12-24T00:30Z",
-      "location": "Snapdragon Stadium, San Diego, California",
-      "awayRecord": "7-5",
-      "homeRecord": "7-5"
-    },
-    {
-      "sport": "CFB",
-      "game": "UTSA Roadrunners at Air Force Falcons",
-      "start": "2026-12-23T22:30Z",
-      "location": "Amon G. Carter Stadium, Fort Worth, Texas",
-      "awayRecord": "11-2",
-      "homeRecord": "9-3"
-    },
-    {
-      "sport": "NBA",
-      "game": "Charlotte Hornets at Orlando Magic",
-      "start": "2026-12-24T00:00Z",
-      "location": "Kia Center, Orlando, Florida",
-      "awayRecord": "10-18",
-      "homeRecord": "15-13"
-    },
-    {
-      "sport": "NBA",
-      "game": "Chicago Bulls at Miami Heat",
-      "start": "2026-12-24T00:30Z",
-      "location": "Kaseya Center, Miami, Florida",
-      "awayRecord": "12-17",
-      "homeRecord": "20-9"
-    },
-    {
-      "sport": "NBA",
-      "game": "Cleveland Cavaliers at Washington Wizards",
-      "start": "2026-12-24T00:00Z",
-      "location": "Capital One Arena, Washington, District of Columbia",
-      "awayRecord": "13-17",
-      "homeRecord": "11-19"
-    },
-    {
-      "sport": "NBA",
-      "game": "Dallas Mavericks at Sacramento Kings",
-      "start": "2026-12-24T03:00Z",
-      "location": "Golden 1 Center, Sacramento, California",
-      "awayRecord": "17-11",
-      "homeRecord": "4-24"
-    },
-    {
-      "sport": "NBA",
-      "game": "Denver Nuggets at Los Angeles Lakers",
-      "start": "2026-12-24T03:00Z",
-      "location": "crypto.com Arena, Los Angeles, California",
-      "awayRecord": "15-12",
-      "homeRecord": "23-6"
-    },
-    {
-      "sport": "NBA",
-      "game": "Detroit Pistons at Atlanta Hawks",
-      "start": "2026-12-24T00:00Z",
-      "location": "State Farm Arena, Atlanta, Georgia",
-      "awayRecord": "17-12",
-      "homeRecord": "17-11"
-    },
-    {
-      "sport": "NBA",
-      "game": "Golden State Warriors at LA Clippers",
-      "start": "2026-12-24T03:30Z",
-      "location": "Intuit Dome, Inglewood, California",
-      "awayRecord": "15-14",
-      "homeRecord": "5-23"
-    },
-    {
-      "sport": "NBA",
-      "game": "Houston Rockets at Philadelphia 76ers",
-      "start": "2026-12-24T00:30Z",
-      "location": "Xfinity Mobile Arena, Philadelphia, Pennsylvania",
-      "awayRecord": "21-8",
-      "homeRecord": "19-10"
-    },
-    {
-      "sport": "NBA",
-      "game": "Indiana Pacers at Phoenix Suns",
-      "start": "2026-12-24T02:00Z",
-      "location": "Mortgage Matchup Center, Phoenix, Arizona",
-      "awayRecord": "12-17",
-      "homeRecord": "15-14"
-    },
-    {
-      "sport": "NBA",
-      "game": "Minnesota Timberwolves at Milwaukee Bucks",
-      "start": "2026-12-24T01:00Z",
-      "location": "Fiserv Forum, Milwaukee, Wisconsin",
-      "awayRecord": "20-10",
-      "homeRecord": "5-26"
-    },
-    {
-      "sport": "NBA",
-      "game": "Oklahoma City Thunder at New Orleans Pelicans",
-      "start": "2026-12-24T01:00Z",
-      "location": "Smoothie King Center, New Orleans, Louisiana",
-      "awayRecord": "15-14",
-      "homeRecord": "8-23"
-    },
-    {
-      "sport": "NBA",
-      "game": "Portland Trail Blazers at Boston Celtics",
-      "start": "2026-12-24T00:30Z",
-      "location": "TD Garden, Boston, Massachusetts",
-      "awayRecord": "17-12",
-      "homeRecord": "21-8"
-    },
-    {
-      "sport": "NBA",
-      "game": "San Antonio Spurs at Brooklyn Nets",
-      "start": "2026-12-24T00:30Z",
-      "location": "Barclays Center, Brooklyn, New York",
-      "awayRecord": "25-6",
-      "homeRecord": "11-18"
-    },
-    {
-      "sport": "NBA",
-      "game": "Toronto Raptors at Memphis Grizzlies",
-      "start": "2026-12-24T01:00Z",
-      "location": "FedExForum, Memphis, Tennessee",
-      "awayRecord": "12-17",
-      "homeRecord": "20-11"
-    },
-    {
-      "sport": "NBA",
-      "game": "Utah Jazz at New York Knicks",
-      "start": "2026-12-24T00:30Z",
-      "location": "Madison Square Garden, New York, New York",
-      "awayRecord": "7-23",
-      "homeRecord": "15-14"
-    }
-  ]
+  "passed": []
 }
