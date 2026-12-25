@@ -5968,6 +5968,104 @@
               }
             }
           }
+        },
+        {
+          "away": "Wyoming Cowboys",
+          "home": "Tulane Green Wave",
+          "commence": "2026-12-24T19:30Z",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": -1.5,
+                  "price": -108
+                },
+                "home": {
+                  "point": 1.5,
+                  "price": -112
+                }
+              },
+              "total": {
+                "point": 46.5,
+                "over": -108,
+                "under": -112
+              },
+              "h2h": {
+                "away": {
+                  "price": -122
+                },
+                "home": {
+                  "price": 102
+                }
+              }
+            }
+          }
+        },
+        {
+          "away": "San Diego State Aztecs",
+          "home": "UNLV Rebels",
+          "commence": "2026-12-25T00:00Z",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": 7.0,
+                  "price": -110
+                },
+                "home": {
+                  "point": -7.0,
+                  "price": -110
+                }
+              },
+              "total": {
+                "point": 50.5,
+                "over": -112,
+                "under": -108
+              },
+              "h2h": {
+                "away": {
+                  "price": 225
+                },
+                "home": {
+                  "price": -278
+                }
+              }
+            }
+          }
+        }
+      ],
+      "NFL": [
+        {
+          "away": "Houston Texans",
+          "home": "Philadelphia Eagles",
+          "commence": "2026-12-25T01:15Z",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": -6.5,
+                  "price": -105
+                },
+                "home": {
+                  "point": 6.5,
+                  "price": -114
+                }
+              },
+              "total": {
+                "point": 35.5,
+                "over": -114,
+                "under": -105
+              },
+              "h2h": {
+                "away": {
+                  "price": -300
+                },
+                "home": {
+                  "price": 244
+                }
+              }
+            }
+          }
         }
       ]
     }
