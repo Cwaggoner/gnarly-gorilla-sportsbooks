@@ -5938,38 +5938,6 @@
     "2026-12-24": {
       "CFB": [
         {
-          "away": "California Golden Bears",
-          "home": "Hawai'i Rainbow Warriors",
-          "commence": "2026-12-25T01:00Z",
-          "books": {
-            "DraftKings": {
-              "spread": {
-                "away": {
-                  "point": 1.5,
-                  "price": -110
-                },
-                "home": {
-                  "point": -1.5,
-                  "price": -110
-                }
-              },
-              "h2h": {
-                "away": {
-                  "price": -102
-                },
-                "home": {
-                  "price": -118
-                }
-              },
-              "total": {
-                "point": 50.5,
-                "over": -115,
-                "under": -105
-              }
-            }
-          }
-        },
-        {
           "away": "Wyoming Cowboys",
           "home": "Tulane Green Wave",
           "commence": "2026-12-24T19:30Z",
@@ -6009,11 +5977,11 @@
             "DraftKings": {
               "spread": {
                 "away": {
-                  "point": 7.0,
+                  "point": 7,
                   "price": -110
                 },
                 "home": {
-                  "point": -7.0,
+                  "point": -7,
                   "price": -110
                 }
               },
