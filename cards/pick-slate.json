@@ -1,31 +1,70 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "source": "ESPN scoreboard at 4:00 AM",
-  "passedNote": "Games being played that did not make the picks.",
   "games": [
     {
-      "sport": "CFB",
-      "game": "Wyoming Cowboys at Tulane Green Wave",
-      "start": "2026-12-24T19:30:00Z",
-      "location": "University Stadium (NM), Albuquerque, New Mexico",
-      "awayRecord": "7-5",
-      "homeRecord": "6-6"
+      "sport": "NBA",
+      "game": "Denver Nuggets at Golden State Warriors",
+      "start": "2026-12-26T03:30:00Z",
+      "location": "Chase Center, San Francisco, CA",
+      "awayRecord": "16-12",
+      "homeRecord": "15-15"
     },
     {
-      "sport": "CFB",
-      "game": "San Diego State Aztecs at UNLV Rebels",
-      "start": "2026-12-25T00:00:00Z",
-      "location": "Clarence T.C. Ching Athletics Complex, Honolulu, Hawaii",
-      "awayRecord": "6-7",
-      "homeRecord": "8-4"
+      "sport": "NBA",
+      "game": "Miami Heat at Boston Celtics",
+      "start": "2026-12-25T19:30:00Z",
+      "location": "TD Garden, Boston, MA",
+      "awayRecord": "20-10",
+      "homeRecord": "22-8"
+    },
+    {
+      "sport": "NBA",
+      "game": "Oklahoma City Thunder at Minnesota Timberwolves",
+      "start": "2026-12-26T01:00:00Z",
+      "location": "Target Center, Minneapolis, MN",
+      "awayRecord": "16-14",
+      "homeRecord": "21-10"
+    },
+    {
+      "sport": "NBA",
+      "game": "Philadelphia 76ers at Los Angeles Lakers",
+      "start": "2026-12-25T22:00:00Z",
+      "location": "crypto.com Arena, Los Angeles, CA",
+      "awayRecord": "19-11",
+      "homeRecord": "23-7"
+    },
+    {
+      "sport": "NBA",
+      "game": "San Antonio Spurs at New York Knicks",
+      "start": "2026-12-25T17:00:00Z",
+      "location": "Madison Square Garden, New York, NY",
+      "awayRecord": "26-6",
+      "homeRecord": "15-15"
     },
     {
       "sport": "NFL",
-      "game": "Houston Texans at Philadelphia Eagles",
-      "start": "2026-12-25T01:15:00Z",
-      "location": "Lincoln Financial Field, Philadelphia, Pennsylvania",
-      "awayRecord": "5-9",
-      "homeRecord": "4-10"
+      "game": "Buffalo Bills at Denver Broncos",
+      "start": "2026-12-25T21:30:00Z",
+      "location": "Empower Field at Mile High, Denver, CO",
+      "awayRecord": "12-2",
+      "homeRecord": "11-3"
+    },
+    {
+      "sport": "NFL",
+      "game": "Green Bay Packers at Chicago Bears",
+      "start": "2026-12-25T18:00:00Z",
+      "location": "Soldier Field, Chicago, IL",
+      "awayRecord": "8-6",
+      "homeRecord": "11-3"
+    },
+    {
+      "sport": "NFL",
+      "game": "Los Angeles Rams at Seattle Seahawks",
+      "start": "2026-12-26T01:15:00Z",
+      "location": "Lumen Field, Seattle, WA",
+      "awayRecord": "8-6",
+      "homeRecord": "9-5"
     }
   ],
   "passed": []
