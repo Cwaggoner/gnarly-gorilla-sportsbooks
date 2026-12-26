@@ -1,1 +1,135 @@
-PLACEHOLDER_WILL_REPLACE
+{
+  "days": {
+    "2026-12-25": {
+      "h2h": [],
+      "spreads": [],
+      "totals": [
+        {
+          "sport": "NFL",
+          "label": "Green Bay Packers at Chicago Bears",
+          "start": "2026-12-25T18:00Z",
+          "books": {
+            "BetMGM": "o47.5 -110 / u47.5 -108",
+            "Caesars": "o47.5 -114 / u47.5 -106",
+            "DraftKings": "o47.5 -114 / u47.5 -105",
+            "Fanatics": "o48 -105 / u48 -115",
+            "FanDuel": "o47.5 -112 / u47.5 -108",
+            "HardRock": "o48 -110 / u48 -110"
+          }
+        },
+        {
+          "sport": "NFL",
+          "label": "Buffalo Bills at Denver Broncos",
+          "start": "2026-12-25T21:30Z",
+          "books": {
+            "BetMGM": "o53 -108 / u53 -110",
+            "Caesars": "o52.5 -112 / u52.5 -108",
+            "DraftKings": "o52.5 -114 / u52.5 -105",
+            "Fanatics": "o53 -105 / u53 -115",
+            "FanDuel": "o52.5 -115 / u52.5 -105",
+            "HardRock": "o53 -110 / u53 -110"
+          }
+        },
+        {
+          "sport": "NFL",
+          "label": "Los Angeles Rams at Seattle Seahawks",
+          "start": "2026-12-26T01:15Z",
+          "books": {
+            "BetMGM": "o38.5 -110 / u38.5 -108",
+            "Caesars": "o38.5 -113 / u38.5 -107",
+            "DraftKings": "o38.5 -110 / u38.5 -109",
+            "Fanatics": "o39 -105 / u39 -115",
+            "FanDuel": "o38.5 -120 / u38.5 +100",
+            "HardRock": "o39 -110 / u39 -110"
+          }
+        }
+      ]
+    },
+    "2026-12-26": {
+      "h2h": [
+        {
+          "sport": "NBA",
+          "label": "Portland Trail Blazers at Washington Wizards",
+          "start": "2026-12-26T18:00Z",
+          "books": {
+            "BetMGM": "-220 / +180",
+            "Caesars": "-225 / +184",
+            "DraftKings": "-224 / +186",
+            "Fanatics": "-225 / +185",
+            "FanDuel": "-215 / +180",
+            "HardRock": "-220 / +180"
+          }
+        },
+        {
+          "sport": "NBA",
+          "label": "Charlotte Hornets at Atlanta Hawks",
+          "start": "2026-12-26T20:30Z",
+          "books": {
+            "BetMGM": "+170 / -210",
+            "Caesars": "+164 / -197",
+            "DraftKings": "+170 / -204",
+            "Fanatics": "+170 / -205",
+            "FanDuel": "+164 / -196",
+            "HardRock": "+165 / -200"
+          }
+        }
+      ],
+      "spreads": [
+        {
+          "sport": "NBA",
+          "label": "Portland Trail Blazers at Washington Wizards",
+          "start": "2026-12-26T18:00Z",
+          "books": {
+            "BetMGM": "-5.5 -112 / +5.5 -105",
+            "Caesars": "-5.5 -112 / +5.5 -108",
+            "DraftKings": "-5.5 -112 / +5.5 -108",
+            "Fanatics": "-5.5 -115 / +5.5 -105",
+            "FanDuel": "-5.5 -114 / +5.5 -106",
+            "HardRock": "-5.5 -110 / +5.5 -110"
+          }
+        }
+      ],
+      "totals": [
+        {
+          "sport": "NBA",
+          "label": "Portland Trail Blazers at Washington Wizards",
+          "start": "2026-12-26T18:00Z",
+          "books": {
+            "BetMGM": "o223.5 -108 / u223.5 -110",
+            "Caesars": "o223.5 -107 / u223.5 -113",
+            "DraftKings": "o223.5 -106 / u223.5 -115",
+            "Fanatics": "o223 -110 / u223 -110",
+            "FanDuel": "o223.5 -108 / u223.5 -112",
+            "HardRock": "o223.5 -110 / u223.5 -110"
+          }
+        },
+        {
+          "sport": "NFL",
+          "label": "Cincinnati Bengals at Indianapolis Colts",
+          "start": "2026-12-26T21:30Z",
+          "books": {
+            "BetMGM": "o54 -108 / u54 -110",
+            "Caesars": "o54 -107 / u54 -113",
+            "DraftKings": "o53.5 -115 / u53.5 -104",
+            "Fanatics": "o53.5 -110 / u53.5 -110",
+            "FanDuel": "o53.5 -116 / u53.5 -104",
+            "HardRock": "o53.5 -110 / u53.5 -110"
+          }
+        },
+        {
+          "sport": "NHL",
+          "label": "Tampa Bay Lightning at Florida Panthers",
+          "start": "2026-12-26T23:00Z",
+          "books": {
+            "BetMGM": "o6 -105 / u6 -115",
+            "Caesars": "o6 -102 / u6 -117",
+            "DraftKings": "o5.5 -125 / u5.5 +105",
+            "Fanatics": "o5.5 -135 / u5.5 +110",
+            "FanDuel": "o5.5 -132 / u5.5 +108",
+            "HardRock": "o5.5 -130 / u5.5 +105"
+          }
+        }
+      ]
+    }
+  }
+}
