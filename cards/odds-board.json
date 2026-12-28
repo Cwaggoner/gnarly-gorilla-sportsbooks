@@ -119,6 +119,144 @@
           }
         }
       ]
+    },
+    "2026-12-28": {
+      "h2h": [
+        {
+          "sport": "NBA",
+          "label": "New Orleans Pelicans at Toronto Raptors",
+          "start": "2026-12-29T00:30:00Z",
+          "books": {
+            "BetMGM": "+155 / -185",
+            "Caesars": "+158 / -190",
+            "DraftKings": "+155 / -184",
+            "Fanatics": "+155 / -190",
+            "FanDuel": "+150 / -180",
+            "HardRock": "+155 / -185"
+          }
+        },
+        {
+          "sport": "NBA",
+          "label": "Cleveland Cavaliers at Boston Celtics",
+          "start": "2026-12-29T01:00:00Z",
+          "books": {
+            "BetMGM": "+310 / -375",
+            "Caesars": "+320 / -420",
+            "DraftKings": "+311 / -394",
+            "Fanatics": "+310 / -400",
+            "FanDuel": "+315 / -400",
+            "HardRock": "+325 / -425"
+          }
+        },
+        {
+          "sport": "NFL",
+          "label": "New York Giants at Detroit Lions",
+          "start": "2026-12-29T01:15:00Z",
+          "books": {
+            "BetMGM": "+230 / -285",
+            "Caesars": "+220 / -275",
+            "DraftKings": "+238 / -292",
+            "Fanatics": "+225 / -280",
+            "FanDuel": "+240 / -295",
+            "HardRock": "+240 / -275"
+          }
+        },
+        {
+          "sport": "NHL",
+          "label": "Vegas Golden Knights at Minnesota Wild",
+          "start": "2026-12-28T19:00:00Z",
+          "books": {
+            "BetMGM": "+120 / -145",
+            "Caesars": "+120 / -141",
+            "DraftKings": "+120 / -142",
+            "Fanatics": "+120 / -145",
+            "FanDuel": "+122 / -146",
+            "HardRock": "-"
+          }
+        }
+      ],
+      "spreads": [
+        {
+          "sport": "NBA",
+          "label": "New Orleans Pelicans at Toronto Raptors",
+          "start": "2026-12-29T00:30:00Z",
+          "books": {
+            "BetMGM": "+4.5 -108 / -4.5 -110",
+            "Caesars": "+4.5 -104 / -4.5 -117",
+            "DraftKings": "+4.5 -110 / -4.5 -110",
+            "Fanatics": "+4.5 -105 / -4.5 -115",
+            "FanDuel": "+4.5 -106 / -4.5 -114",
+            "HardRock": "+4.5 -105 / -4.5 -115"
+          }
+        },
+        {
+          "sport": "NFL",
+          "label": "New York Giants at Detroit Lions",
+          "start": "2026-12-29T01:15:00Z",
+          "books": {
+            "BetMGM": "+6 -102 / -7 -102",
+            "Caesars": "+6.5 -104 / -6.5 -115",
+            "DraftKings": "+6.5 -105 / -6.5 -114",
+            "Fanatics": "+6.5 -105 / -6.5 -115",
+            "FanDuel": "+6.5 -108 / -6.5 -112",
+            "HardRock": "+6.5 -110 / -6.5 -110"
+          }
+        },
+        {
+          "sport": "NHL",
+          "label": "Vegas Golden Knights at Minnesota Wild",
+          "start": "2026-12-28T19:00:00Z",
+          "books": {
+            "BetMGM": "+1.5 -210 / -1.5 +170",
+            "Caesars": "-",
+            "DraftKings": "+1.5 -205 / -1.5 +170",
+            "Fanatics": "+1.5 -215 / -1.5 +170",
+            "FanDuel": "+1.5 -215 / -1.5 +172",
+            "HardRock": "+1.5 -210 / -1.5 +160"
+          }
+        }
+      ],
+      "totals": [
+        {
+          "sport": "NBA",
+          "label": "New Orleans Pelicans at Toronto Raptors",
+          "start": "2026-12-29T00:30:00Z",
+          "books": {
+            "BetMGM": "o223.5 -108 / u223.5 -110",
+            "Caesars": "o223.5 -109 / u223.5 -110",
+            "DraftKings": "o223.5 -111 / u223.5 -109",
+            "Fanatics": "o223.5 -110 / u223.5 -110",
+            "FanDuel": "o223.5 -110 / u223.5 -110",
+            "HardRock": "o223.5 -110 / u223.5 -110"
+          }
+        },
+        {
+          "sport": "NFL",
+          "label": "New York Giants at Detroit Lions",
+          "start": "2026-12-29T01:15:00Z",
+          "books": {
+            "BetMGM": "o50 -110 / u50 -108",
+            "Caesars": "o50.5 -109 / u50.5 -110",
+            "DraftKings": "o50.5 -106 / u50.5 -113",
+            "Fanatics": "o50 -110 / u50 -110",
+            "FanDuel": "o50.5 -105 / u50.5 -115",
+            "HardRock": "o50 -110 / u50 -110"
+          }
+        },
+        {
+          "sport": "NHL",
+          "label": "Vegas Golden Knights at Minnesota Wild",
+          "start": "2026-12-28T19:00:00Z",
+          "books": {
+            "BetMGM": "o6 -125 / u6 +105",
+            "Caesars": "o6.5 +101 / u6.5 -118",
+            "DraftKings": "o6.5 +102 / u6.5 -122",
+            "Fanatics": "o6.5 +105 / u6.5 -125",
+            "FanDuel": "o6.5 -105 / u6.5 -115",
+            "HardRock": "o6.5 +100 / u6.5 -120"
+          }
+        }
+      ]
     }
   }
 }
