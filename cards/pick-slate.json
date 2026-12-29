@@ -1,1 +1,114 @@
-{"date":"2026-12-29","source":"ESPN scoreboard at 4:00 AM","passedNote":"Games being played that did not make the picks.","games":[{"sport":"CBB","game":"Virginia Cavaliers at Clemson Tigers","startUTC":"2026-12-29T17:00Z","venue":"Littlejohn Coliseum","city":"Clemson","state":"South Carolina","awayRecord":"12-1","homeRecord":"7-7"},{"sport":"CFB","game":"East Carolina Pirates at South Carolina Gamecocks","startUTC":"2026-12-29T19:00Z","venue":"Protective Stadium","city":"Birmingham","state":"Alabama","awayRecord":"7-5","homeRecord":"6-6"},{"sport":"NBA","game":"Chicago Bulls at Atlanta Hawks","startUTC":"2026-12-30T00:00Z","venue":"State Farm Arena","city":"Atlanta","state":"Georgia","awayRecord":"13-18","homeRecord":"18-13"},{"sport":"NHL","game":"Carolina Hurricanes at Pittsburgh Penguins","startUTC":"2026-12-30T00:00Z","venue":"PPG Paints Arena","city":"Pittsburgh","state":"Pennsylvania","awayRecord":"29-6-3","homeRecord":"15-20-3"}],"passed":[]}
+{
+  "date": "2026-12-29",
+  "source": "ESPN scoreboard, no odds key",
+  "passedNote": "Games being played that did not make the picks.",
+  "games": [
+    {
+      "sport": "NBA",
+      "game": "Philadelphia 76ers at Sacramento Kings",
+      "start": "2026-12-30T03:00:00Z",
+      "location": "Golden 1 Center, Sacramento, California",
+      "records": "Philadelphia 76ers 21-11, Sacramento Kings 4-26"
+    }
+  ],
+  "passed": [
+    {
+      "sport": "CBB",
+      "game": "Texas A&M-Corpus Christi at Houston",
+      "start": "2026-12-29T19:00:00Z",
+      "location": "Fertitta Center, Houston, Texas",
+      "records": "Texas A&M-Corpus Christi 7-6, Houston 12-1"
+    },
+    {
+      "sport": "CBB",
+      "game": "Virginia at Clemson",
+      "start": "2026-12-29T17:00:00Z",
+      "location": "Littlejohn Coliseum, Clemson, South Carolina",
+      "records": "Virginia 12-1, Clemson 7-7"
+    },
+    {
+      "sport": "CFB",
+      "game": "East Carolina at South Carolina",
+      "start": "2026-12-29T19:00:00Z",
+      "location": "Protective Stadium, Birmingham, Alabama",
+      "records": "East Carolina 7-5, South Carolina 6-6"
+    },
+    {
+      "sport": "CFB",
+      "game": "Houston at Oregon",
+      "start": "2026-12-30T02:00:00Z",
+      "location": "Alamodome, San Antonio, Texas",
+      "records": "Houston 9-3, Oregon 8-4"
+    },
+    {
+      "sport": "CFB",
+      "game": "Oklahoma State at Clemson",
+      "start": "2026-12-29T22:30:00Z",
+      "location": "Camping World Stadium, Orlando, Florida",
+      "records": "Oklahoma State 8-4, Clemson 8-4"
+    },
+    {
+      "sport": "NBA",
+      "game": "Brooklyn Nets at Portland Trail Blazers",
+      "start": "2026-12-30T03:00:00Z",
+      "location": "Moda Center, Portland, Oregon",
+      "records": "Brooklyn Nets 12-20, Portland Trail Blazers 17-15"
+    },
+    {
+      "sport": "NBA",
+      "game": "Chicago Bulls at Atlanta Hawks",
+      "start": "2026-12-30T00:00:00Z",
+      "location": "State Farm Arena, Atlanta, Georgia",
+      "records": "Chicago Bulls 13-18, Atlanta Hawks 18-13"
+    },
+    {
+      "sport": "NBA",
+      "game": "Houston Rockets at Los Angeles Lakers",
+      "start": "2026-12-30T03:30:00Z",
+      "location": "crypto.com Arena, Los Angeles, California",
+      "records": "Houston Rockets 22-9, Los Angeles Lakers 24-8"
+    },
+    {
+      "sport": "NBA",
+      "game": "LA Clippers at Indiana Pacers",
+      "start": "2026-12-30T00:00:00Z",
+      "location": "Gainbridge Fieldhouse, Indianapolis, Indiana",
+      "records": "LA Clippers 6-25, Indiana Pacers 14-18"
+    },
+    {
+      "sport": "NBA",
+      "game": "Miami Heat at Dallas Mavericks",
+      "start": "2026-12-30T01:00:00Z",
+      "location": "American Airlines Center, Dallas, Texas",
+      "records": "Miami Heat 20-12, Dallas Mavericks 19-11"
+    },
+    {
+      "sport": "NBA",
+      "game": "Milwaukee Bucks at Oklahoma City Thunder",
+      "start": "2026-12-30T01:00:00Z",
+      "location": "Paycom Center, Oklahoma City, Oklahoma",
+      "records": "Milwaukee Bucks 5-28, Oklahoma City Thunder 18-14"
+    },
+    {
+      "sport": "NBA",
+      "game": "Orlando Magic at Charlotte Hornets",
+      "start": "2026-12-30T00:00:00Z",
+      "location": "Spectrum Center, Charlotte, North Carolina",
+      "records": "Orlando Magic 17-14, Charlotte Hornets 13-18"
+    },
+    {
+      "sport": "NBA",
+      "game": "San Antonio Spurs at Memphis Grizzlies",
+      "start": "2026-12-30T01:00:00Z",
+      "location": "FedExForum, Memphis, Tennessee",
+      "records": "San Antonio Spurs 28-6, Memphis Grizzlies 22-12"
+    },
+    {
+      "sport": "NHL",
+      "game": "Columbus Blue Jackets at Montreal Canadiens",
+      "start": "2026-12-30T05:00:00Z",
+      "location": "Bell Centre, Montreal, Quebec",
+      "records": "Columbus Blue Jackets 18-18-2, Montreal Canadiens 20-12-8"
+    }
+  ]
+}
