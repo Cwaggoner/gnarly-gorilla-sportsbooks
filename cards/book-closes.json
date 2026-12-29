@@ -6953,11 +6953,11 @@
             "DraftKings": {
               "spread": {
                 "away": {
-                  "point": 7.0,
+                  "point": 7,
                   "price": -107
                 },
                 "home": {
-                  "point": -7.0,
+                  "point": -7,
                   "price": -112
                 }
               },
@@ -7083,11 +7083,11 @@
             "DraftKings": {
               "spread": {
                 "away": {
-                  "point": -7.0,
+                  "point": -7,
                   "price": -110
                 },
                 "home": {
-                  "point": 7.0,
+                  "point": 7,
                   "price": -110
                 }
               },
@@ -7763,11 +7763,11 @@
             "DraftKings": {
               "spread": {
                 "away": {
-                  "point": -3.0,
+                  "point": -3,
                   "price": -116
                 },
                 "home": {
-                  "point": 3.0,
+                  "point": 3,
                   "price": -103
                 }
               },
@@ -7891,11 +7891,11 @@
             "DraftKings": {
               "spread": {
                 "away": {
-                  "point": -3.0,
+                  "point": -3,
                   "price": -108
                 },
                 "home": {
-                  "point": 3.0,
+                  "point": 3,
                   "price": -111
                 }
               },
@@ -8019,11 +8019,11 @@
             "DraftKings": {
               "spread": {
                 "away": {
-                  "point": -3.0,
+                  "point": -3,
                   "price": -111
                 },
                 "home": {
-                  "point": 3.0,
+                  "point": 3,
                   "price": -108
                 }
               },
@@ -8037,6 +8037,792 @@
               },
               "total": {
                 "point": 56.5,
+                "over": -109,
+                "under": -110
+              }
+            }
+          }
+        }
+      ]
+    },
+    "2026-12-29": {
+      "NBA": [
+        {
+          "away": "New Orleans Pelicans",
+          "home": "Toronto Raptors",
+          "commence": "2026-12-29T00:30Z",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": 4.5,
+                  "price": -106
+                },
+                "home": {
+                  "point": -4.5,
+                  "price": -114
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": 150
+                },
+                "home": {
+                  "price": -179
+                }
+              },
+              "total": {
+                "point": 223.5,
+                "over": -108,
+                "under": -112
+              }
+            }
+          }
+        },
+        {
+          "away": "Cleveland Cavaliers",
+          "home": "Boston Celtics",
+          "commence": "2026-12-29T01:00Z",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": 10.5,
+                  "price": -114
+                },
+                "home": {
+                  "point": -10.5,
+                  "price": -106
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": 311
+                },
+                "home": {
+                  "price": -394
+                }
+              },
+              "total": {
+                "point": 221.5,
+                "over": -120,
+                "under": -101
+              }
+            }
+          }
+        },
+        {
+          "away": "Golden State Warriors",
+          "home": "Phoenix Suns",
+          "commence": "2026-12-29T02:00Z",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": 8.5,
+                  "price": -108
+                },
+                "home": {
+                  "point": -8.5,
+                  "price": -112
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": 263
+                },
+                "home": {
+                  "price": -326
+                }
+              },
+              "total": {
+                "point": 219.5,
+                "over": -112,
+                "under": -108
+              }
+            }
+          }
+        }
+      ],
+      "NHL": [
+        {
+          "away": "Detroit Red Wings",
+          "home": "Buffalo Sabres",
+          "commence": "2026-12-29T00:00Z",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": 1.5,
+                  "price": -238
+                },
+                "home": {
+                  "point": -1.5,
+                  "price": 195
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": 105
+                },
+                "home": {
+                  "price": -125
+                }
+              },
+              "total": {
+                "point": 6.5,
+                "over": 102,
+                "under": -122
+              }
+            }
+          }
+        },
+        {
+          "away": "Nashville Predators",
+          "home": "Florida Panthers",
+          "commence": "2026-12-29T00:00Z",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": 1.5,
+                  "price": -175
+                },
+                "home": {
+                  "point": -1.5,
+                  "price": 145
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": 140
+                },
+                "home": {
+                  "price": -166
+                }
+              },
+              "total": {
+                "point": 6.5,
+                "over": -105,
+                "under": -115
+              }
+            }
+          }
+        },
+        {
+          "away": "Edmonton Oilers",
+          "home": "Washington Capitals",
+          "commence": "2026-12-29T00:00Z",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": 1.5,
+                  "price": -192
+                },
+                "home": {
+                  "point": -1.5,
+                  "price": 160
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": 142
+                },
+                "home": {
+                  "price": -170
+                }
+              },
+              "total": {
+                "point": 6.5,
+                "over": 105,
+                "under": -125
+              }
+            }
+          }
+        },
+        {
+          "away": "Tampa Bay Lightning",
+          "home": "Carolina Hurricanes",
+          "commence": "2026-12-29T00:00Z",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": 1.5,
+                  "price": -125
+                },
+                "home": {
+                  "point": -1.5,
+                  "price": 105
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": 205
+                },
+                "home": {
+                  "price": -250
+                }
+              },
+              "total": {
+                "point": 6.5,
+                "over": 114,
+                "under": -135
+              }
+            }
+          }
+        },
+        {
+          "away": "San Jose Sharks",
+          "home": "Winnipeg Jets",
+          "commence": "2026-12-29T01:00Z",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": 1.5,
+                  "price": -205
+                },
+                "home": {
+                  "point": -1.5,
+                  "price": 170
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": 120
+                },
+                "home": {
+                  "price": -142
+                }
+              },
+              "total": {
+                "point": 6.5,
+                "over": -108,
+                "under": -112
+              }
+            }
+          }
+        },
+        {
+          "away": "Los Angeles Kings",
+          "home": "Vancouver Canucks",
+          "commence": "2026-12-29T02:30Z",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": -1.5,
+                  "price": 110
+                },
+                "home": {
+                  "point": 1.5,
+                  "price": -130
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": -238
+                },
+                "home": {
+                  "price": 195
+                }
+              },
+              "total": {
+                "point": 6.5,
+                "over": 110,
+                "under": -130
+              }
+            }
+          }
+        }
+      ],
+      "NFL": [
+        {
+          "away": "New York Giants",
+          "home": "Detroit Lions",
+          "commence": "2026-12-29T01:15Z",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": 7.5,
+                  "price": -114
+                },
+                "home": {
+                  "point": -7.5,
+                  "price": -105
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": 289
+                },
+                "home": {
+                  "price": -361
+                }
+              },
+              "total": {
+                "point": 50.5,
+                "over": -112,
+                "under": -108
+              }
+            }
+          }
+        }
+      ],
+      "CBB": [
+        {
+          "away": "Washington State Cougars",
+          "home": "LSU Tigers",
+          "commence": "2026-12-29T01:00Z",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": 19.5,
+                  "price": -115
+                },
+                "home": {
+                  "point": -19.5,
+                  "price": -105
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": 1760
+                },
+                "home": {
+                  "price": -3500
+                }
+              },
+              "total": {
+                "point": 150.5,
+                "over": -115,
+                "under": -105
+              }
+            }
+          }
+        },
+        {
+          "away": "Incarnate Word Cardinals",
+          "home": "Arizona Wildcats",
+          "commence": "2026-12-29T02:00Z",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": 37.5,
+                  "price": -115
+                },
+                "home": {
+                  "point": -37.5,
+                  "price": -105
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": 10000
+                },
+                "home": {
+                  "price": null
+                }
+              },
+              "total": {
+                "point": 152.5,
+                "over": -114,
+                "under": -106
+              }
+            }
+          }
+        },
+        {
+          "away": "Mississippi Valley State Delta Devils",
+          "home": "Texas Tech Red Raiders",
+          "commence": "2026-12-29T00:30Z",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": 37.5,
+                  "price": -116
+                },
+                "home": {
+                  "point": -37.5,
+                  "price": -105
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": 9700
+                },
+                "home": {
+                  "price": null
+                }
+              },
+              "total": {
+                "point": 132.5,
+                "over": -114,
+                "under": -106
+              }
+            }
+          }
+        },
+        {
+          "away": "Jackson State Tigers",
+          "home": "Ole Miss Rebels",
+          "commence": "2026-12-29T00:00Z",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": 33.5,
+                  "price": -113
+                },
+                "home": {
+                  "point": -33.5,
+                  "price": -107
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": 7100
+                },
+                "home": {
+                  "price": null
+                }
+              },
+              "total": {
+                "point": 140.5,
+                "over": -105,
+                "under": -115
+              }
+            }
+          }
+        },
+        {
+          "away": "Gardner-Webb Runnin' Bulldogs",
+          "home": "Kentucky Wildcats",
+          "commence": "2026-12-29T00:00Z",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": 29.5,
+                  "price": -111
+                },
+                "home": {
+                  "point": -29.5,
+                  "price": -109
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": 5300
+                },
+                "home": {
+                  "price": null
+                }
+              },
+              "total": {
+                "point": 146.5,
+                "over": -108,
+                "under": -112
+              }
+            }
+          }
+        },
+        {
+          "away": "Stetson Hatters",
+          "home": "Central Arkansas Bears",
+          "commence": "2026-12-29T00:30Z",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": 13.5,
+                  "price": -117
+                },
+                "home": {
+                  "point": -13.5,
+                  "price": -103
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": 720
+                },
+                "home": {
+                  "price": -1040
+                }
+              },
+              "total": {
+                "point": 156.5,
+                "over": -109,
+                "under": -111
+              }
+            }
+          }
+        },
+        {
+          "away": "Campbell Fighting Camels",
+          "home": "Mississippi State Bulldogs",
+          "commence": "2026-12-29T00:30Z",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": 18.5,
+                  "price": -109
+                },
+                "home": {
+                  "point": -18.5,
+                  "price": -110
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": 1320
+                },
+                "home": {
+                  "price": -2300
+                }
+              },
+              "total": {
+                "point": 152.5,
+                "over": -110,
+                "under": -110
+              }
+            }
+          }
+        },
+        {
+          "away": "West Florida Argonauts",
+          "home": "Tarleton State Texans",
+          "commence": "2026-12-29T01:00Z",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": 7.5,
+                  "price": -113
+                },
+                "home": {
+                  "point": -7.5,
+                  "price": -107
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": 275
+                },
+                "home": {
+                  "price": -345
+                }
+              },
+              "total": {
+                "point": 138.5,
+                "over": -110,
+                "under": -110
+              }
+            }
+          }
+        },
+        {
+          "away": "UL Monroe Warhawks",
+          "home": "Oklahoma Sooners",
+          "commence": "2026-12-29T01:00Z",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": 27.5,
+                  "price": -107
+                },
+                "home": {
+                  "point": -27.5,
+                  "price": -113
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": 2600
+                },
+                "home": {
+                  "price": -7400
+                }
+              },
+              "total": {
+                "point": 142.5,
+                "over": -116,
+                "under": -105
+              }
+            }
+          }
+        },
+        {
+          "away": "Cornell Big Red",
+          "home": "Washington Huskies",
+          "commence": "2026-12-29T03:00Z",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": 16.5,
+                  "price": -113
+                },
+                "home": {
+                  "point": -16.5,
+                  "price": -107
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": 1020
+                },
+                "home": {
+                  "price": -1620
+                }
+              },
+              "total": {
+                "point": 163.5,
+                "over": -107,
+                "under": -113
+              }
+            }
+          }
+        }
+      ]
+    },
+    "2026-12-28": {
+      "NHL": [
+        {
+          "away": "Vegas Golden Knights",
+          "home": "Minnesota Wild",
+          "commence": "2026-12-28T19:00Z",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": 1.5,
+                  "price": -205
+                },
+                "home": {
+                  "point": -1.5,
+                  "price": 170
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": 130
+                },
+                "home": {
+                  "price": -155
+                }
+              },
+              "total": {
+                "point": 6.5,
+                "over": 105,
+                "under": -125
+              }
+            }
+          }
+        }
+      ],
+      "CFB": [
+        {
+          "away": "Duke Blue Devils",
+          "home": "Arizona Wildcats",
+          "commence": "2026-12-28T22:00Z",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": 12.5,
+                  "price": -108
+                },
+                "home": {
+                  "point": -12.5,
+                  "price": -112
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": 380
+                },
+                "home": {
+                  "price": -500
+                }
+              },
+              "total": {
+                "point": 50.5,
+                "over": -108,
+                "under": -112
+              }
+            }
+          }
+        },
+        {
+          "away": "Army Black Knights",
+          "home": "Virginia Tech Hokies",
+          "commence": "2026-12-28T19:00Z",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": -3.5,
+                  "price": -110
+                },
+                "home": {
+                  "point": 3.5,
+                  "price": -110
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": -185
+                },
+                "home": {
+                  "price": 154
+                }
+              },
+              "total": {
+                "point": 38.5,
+                "over": -108,
+                "under": -112
+              }
+            }
+          }
+        }
+      ],
+      "CBB": [
+        {
+          "away": "Charleston Southern Buccaneers",
+          "home": "Old Dominion Monarchs",
+          "commence": "2026-12-28T22:00Z",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": 11.5,
+                  "price": -116
+                },
+                "home": {
+                  "point": -11.5,
+                  "price": -104
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": 501
+                },
+                "home": {
+                  "price": -670
+                }
+              },
+              "total": {
+                "point": 146.5,
                 "over": -109,
                 "under": -110
               }
