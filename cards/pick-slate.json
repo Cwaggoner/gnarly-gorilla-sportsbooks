@@ -1,7 +1,192 @@
 {
   "date": "2026-12-31",
-  "source": "ESPN scoreboard at 4:00 AM. No odds key. Picks post at 9:00 AM.",
+  "source": "ESPN scoreboard, no odds key",
   "passedNote": "Games being played that did not make the picks.",
   "games": [],
-  "passed": []
+  "passed": [
+    {
+      "sport": "CBB",
+      "game": "UConn Huskies at Butler Bulldogs",
+      "startTimeUTC": "2027-01-01T00:00Z",
+      "location": "Hinkle Fieldhouse, Indianapolis, Indiana",
+      "awayRecord": "9-4",
+      "homeRecord": "8-6"
+    },
+    {
+      "sport": "CFB",
+      "game": "Baylor Bears at Missouri Tigers",
+      "startTimeUTC": "2027-01-01T00:30Z",
+      "location": "Reliant Stadium, Houston, Texas",
+      "awayRecord": "6-6",
+      "homeRecord": "7-5"
+    },
+    {
+      "sport": "CFB",
+      "game": "Florida Gators at Nebraska Cornhuskers",
+      "startTimeUTC": "2026-12-31T17:00Z",
+      "location": "Raymond James Stadium, Tampa, Florida",
+      "awayRecord": "8-4",
+      "homeRecord": "7-5"
+    },
+    {
+      "sport": "CFB",
+      "game": "SMU Mustangs at UCLA Bruins",
+      "startTimeUTC": "2026-12-31T19:00Z",
+      "location": "Sun Bowl, El Paso, Texas",
+      "awayRecord": "7-5",
+      "homeRecord": "10-3"
+    },
+    {
+      "sport": "CFB",
+      "game": "USC Trojans at Ole Miss Rebels",
+      "startTimeUTC": "2026-12-31T20:45Z",
+      "location": "Allegiant Stadium, Las Vegas, Nevada",
+      "awayRecord": "9-3",
+      "homeRecord": "8-4"
+    },
+    {
+      "sport": "NBA",
+      "game": "Brooklyn Nets at Sacramento Kings",
+      "startTimeUTC": "2026-12-31T23:00Z",
+      "location": "Golden 1 Center, Sacramento, California",
+      "awayRecord": "12-21",
+      "homeRecord": "4-27"
+    },
+    {
+      "sport": "NBA",
+      "game": "Denver Nuggets at Minnesota Timberwolves",
+      "startTimeUTC": "2026-12-31T21:00Z",
+      "location": "Target Center, Minneapolis, Minnesota",
+      "awayRecord": "18-13",
+      "homeRecord": "22-12"
+    },
+    {
+      "sport": "NBA",
+      "game": "LA Clippers at Cleveland Cavaliers",
+      "startTimeUTC": "2026-12-31T20:00Z",
+      "location": "Rocket Arena, Cleveland, Ohio",
+      "awayRecord": "6-26",
+      "homeRecord": "15-18"
+    },
+    {
+      "sport": "NBA",
+      "game": "Los Angeles Lakers at New Orleans Pelicans",
+      "startTimeUTC": "2027-01-01T01:00Z",
+      "location": "Smoothie King Center, New Orleans, Louisiana",
+      "awayRecord": "25-8",
+      "homeRecord": "8-27"
+    },
+    {
+      "sport": "NBA",
+      "game": "Miami Heat at Oklahoma City Thunder",
+      "startTimeUTC": "2027-01-01T01:00Z",
+      "location": "Paycom Center, Oklahoma City, Oklahoma",
+      "awayRecord": "20-13",
+      "homeRecord": "19-14"
+    },
+    {
+      "sport": "NBA",
+      "game": "Milwaukee Bucks at Atlanta Hawks",
+      "startTimeUTC": "2026-12-31T20:00Z",
+      "location": "State Farm Arena, Atlanta, Georgia",
+      "awayRecord": "5-29",
+      "homeRecord": "19-13"
+    },
+    {
+      "sport": "NBA",
+      "game": "New York Knicks at Phoenix Suns",
+      "startTimeUTC": "2027-01-01T02:00Z",
+      "location": "Mortgage Matchup Center, Phoenix, Arizona",
+      "awayRecord": "17-16",
+      "homeRecord": "17-16"
+    },
+    {
+      "sport": "NBA",
+      "game": "Orlando Magic at Indiana Pacers",
+      "startTimeUTC": "2026-12-31T20:00Z",
+      "location": "Gainbridge Fieldhouse, Indianapolis, Indiana",
+      "awayRecord": "17-15",
+      "homeRecord": "15-18"
+    },
+    {
+      "sport": "NBA",
+      "game": "San Antonio Spurs at Charlotte Hornets",
+      "startTimeUTC": "2026-12-31T18:00Z",
+      "location": "Spectrum Center, Charlotte, North Carolina",
+      "awayRecord": "29-6",
+      "homeRecord": "14-18"
+    },
+    {
+      "sport": "NFL",
+      "game": "Baltimore Ravens at Cincinnati Bengals",
+      "startTimeUTC": "2027-01-01T01:15Z",
+      "location": "Paycor Stadium, Cincinnati, Ohio",
+      "awayRecord": "5-9-1",
+      "homeRecord": "10-5"
+    },
+    {
+      "sport": "NHL",
+      "game": "Carolina Hurricanes at Detroit Red Wings",
+      "startTimeUTC": "2026-12-31T19:00Z",
+      "location": "Little Caesars Arena, Detroit, Michigan",
+      "awayRecord": "30-6-3",
+      "homeRecord": "15-20-5"
+    },
+    {
+      "sport": "NHL",
+      "game": "Colorado Avalanche at Utah Mammoth",
+      "startTimeUTC": "2026-12-31T23:00Z",
+      "location": "Rice-Eccles Stadium, Salt Lake City, Utah",
+      "awayRecord": "23-10-5",
+      "homeRecord": "21-15-5"
+    },
+    {
+      "sport": "NHL",
+      "game": "Montreal Canadiens at Tampa Bay Lightning",
+      "startTimeUTC": "2026-12-31T19:00Z",
+      "location": "Benchmark International Arena, Tampa, Florida",
+      "awayRecord": "20-13-8",
+      "homeRecord": "20-14-6"
+    },
+    {
+      "sport": "NHL",
+      "game": "New York Rangers at Dallas Stars",
+      "startTimeUTC": "2027-01-01T02:00Z",
+      "location": "American Airlines Center, Dallas, Texas",
+      "awayRecord": "21-16-3",
+      "homeRecord": "22-13-3"
+    },
+    {
+      "sport": "NHL",
+      "game": "Pittsburgh Penguins at Ottawa Senators",
+      "startTimeUTC": "2026-12-31T19:00Z",
+      "location": "Canadian Tire Centre, Ottawa, Ontario",
+      "awayRecord": "15-21-3",
+      "homeRecord": "24-11-5"
+    },
+    {
+      "sport": "NHL",
+      "game": "St. Louis Blues at Vegas Golden Knights",
+      "startTimeUTC": "2026-12-31T20:00Z",
+      "location": "T-Mobile Arena, Las Vegas, Nevada",
+      "awayRecord": "21-16-4",
+      "homeRecord": "21-9-11"
+    },
+    {
+      "sport": "NHL",
+      "game": "Washington Capitals at Columbus Blue Jackets",
+      "startTimeUTC": "2026-12-31T19:00Z",
+      "location": "Nationwide Arena, Columbus, Ohio",
+      "awayRecord": "22-15-0",
+      "homeRecord": "19-18-2"
+    },
+    {
+      "sport": "NHL",
+      "game": "Winnipeg Jets at Calgary Flames",
+      "startTimeUTC": "2027-01-01T01:00Z",
+      "location": "Scotiabank Saddledome, Calgary, Alberta",
+      "awayRecord": "20-16-5",
+      "homeRecord": "16-20-4"
+    }
+  ]
 }
