@@ -1,1 +1,40 @@
-TOO_LARGE_USE_FILE
+{
+  "source": "ESPN DraftKings close",
+  "days": {
+    "2026-12-30": {
+      "NBA": [
+        {
+          "away": "New Orleans Pelicans",
+          "home": "Detroit Pistons",
+          "books": {
+            "DraftKings": {
+              "spread": {
+                "away": {
+                  "point": 10.5,
+                  "price": -114
+                },
+                "home": {
+                  "point": -10.5,
+                  "price": -106
+                }
+              },
+              "h2h": {
+                "away": {
+                  "price": 348
+                },
+                "home": {
+                  "price": -448
+                }
+              },
+              "total": {
+                "point": 217.5,
+                "over": -107,
+                "under": -113
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
